@@ -76,6 +76,7 @@ Errors you can catch: `InvalidInputError` (bad arguments, raised before any down
 - **Mixing tasks is slow or uses too much RAM.** Models stay loaded between calls by default (fast). Set `lowMemory: true` on small machines; alternating tasks then reloads models each switch.
 - **`ModelNotCachedError` offline.** Run the suggested `builtin-ai pull` command once while online.
 - **`node_modules` is 1.2 GB.** The default install includes CUDA, Vulkan and ARM llama.cpp binaries you may not need; on Linux x64 use the [CPU-only recipe](#cpu-only-installation-recipe-linux-glibc-x64-preview), or install `builtin-ai-text`/`builtin-ai-tasks` if you only need one runtime.
+- **`npm install` fails with `EIDLETIMEOUT` or takes very long.** On slow connections the optional GPU binaries (~700 MB) can time out. Run the install again (finished packages are cached), or skip them with the [CPU-only recipe](#cpu-only-installation-recipe-linux-glibc-x64-preview).
 - **npm warns that install scripts were skipped** (npm 11+). That is fine: prebuilt binaries are used and nothing needs to run at install time.
 - **`npm audit` reports `tar`.** It comes from `node-llama-cpp → cmake-js`, used only when building llama.cpp from source, which this SDK disables offline and does not need with prebuilt binaries.
 - **Downloads keep stalling.** A download aborts after 60 s without data and resumes from where it stopped on the next call.
