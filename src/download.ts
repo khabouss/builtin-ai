@@ -1,9 +1,6 @@
 import { open, readdir, rm, stat, writeFile, readFile, mkdir, link, utimes } from 'node:fs/promises'
 import { randomUUID } from 'node:crypto'
-import { createWriteStream } from 'node:fs'
 import { basename, dirname, join } from 'node:path'
-import { Readable } from 'node:stream'
-import { pipeline } from 'node:stream/promises'
 
 export interface DownloadOptions {
   url:string
@@ -88,7 +85,8 @@ export async function downloadResumable(options:DownloadOptions):Promise<{path:s
   if(offset===maxBytes)return {path:partial,resumed:true}
   const idle=new AbortController()
   let timer:NodeJS.Timeout|undefined
-  const touch=()=>{clearTimeout(timer);timer=setTimeout(()=>idle.abort(new Error('Download stalled: no data for '+Math.round(idleMs/1000)+' s from '+new URL(url).host)),idleMs)}
+  const stallError=()=>new Error('Download stalled: no data for '+(idleMs/1000)+' s from '+new URL(url).host+'; it will resume on the next attempt')
+  const touch=()=>{clearTimeout(timer);timer=setTimeout(()=>idle.abort(stallError()),idleMs)}
   const combined=signal?AbortSignal.any([signal,idle.signal]):idle.signal
   touch()
   try{
@@ -100,18 +98,30 @@ export async function downloadResumable(options:DownloadOptions):Promise<{path:s
     if(!resumed)offset=0
     const declared=Number(response.headers.get('content-length'))||0
     if(offset+declared>maxBytes){await response.body.cancel();await rm(partial,{force:true});throw new DownloadLimitError('Model exceeds pinned byte count')}
-    let loaded=offset
+    let loaded=offset,stalled=false
     const total=declared?offset+declared:maxBytes
-    async function* count(source:AsyncIterable<Uint8Array>){
-      for await(const chunk of source){
-        touch()
-        loaded+=chunk.byteLength
-        if(loaded>maxBytes)throw new DownloadLimitError('Model exceeds pinned byte count')
+    // The idle abort covers connecting. While reading, each chunk is written before the next is read, and a stall
+    // stops reading cleanly, so every byte received is on disk before the error is reported.
+    clearTimeout(timer)
+    const reader=response.body.getReader()
+    const cancel=()=>{reader.cancel(signal?.reason).catch(()=>{})}
+    signal?.addEventListener('abort',cancel,{once:true})
+    const file=await open(partial,resumed?'a':'w')
+    try{
+      for(;;){
+        signal?.throwIfAborted()
+        let wait:NodeJS.Timeout|undefined
+        const next=await Promise.race([reader.read(),new Promise<'stall'>(resolve=>{wait=setTimeout(()=>resolve('stall'),idleMs)})]).finally(()=>clearTimeout(wait))
+        if(next==='stall'){stalled=true;cancel();break}
+        if(next.done)break
+        loaded+=next.value.byteLength
+        if(loaded>maxBytes){cancel();throw new DownloadLimitError('Model exceeds pinned byte count')}
+        await file.write(next.value)
         onProgress?.(loaded,total)
-        yield chunk
       }
-    }
-    await pipeline(Readable.fromWeb(response.body as import('node:stream/web').ReadableStream),count,createWriteStream(partial,{flags:resumed?'a':'w'}),{signal:combined})
+    }finally{signal?.removeEventListener('abort',cancel);await file.close()}
+    signal?.throwIfAborted()
+    if(stalled)throw stallError()
     if(declared&&loaded!==offset+declared)throw new Error('Incomplete download of '+basename(target)+'; it will resume on the next attempt')
     return {path:partial,resumed:Boolean(resumed)}
   }catch(e){

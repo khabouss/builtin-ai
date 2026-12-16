@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.4
+
+### Fixed
+- A stalled download now stops reading cleanly, so every byte already received is kept for the resume. Previously the last buffered bytes could be dropped (seen on Windows), and were downloaded again.
+
 ## 1.1.3
 
 ### Documentation
