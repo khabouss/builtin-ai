@@ -7,12 +7,13 @@ import {speakerManifest} from './verified.js'
 import { serve } from './server.js'
 import { readIndexJSON } from './semantic.js'
 import { requireRuntime } from './runtime.js'
-import { BuiltinAI, models, calculate } from './index.js'
-import type { Performance, Task, RoutingPolicy, RoutingGoal, GenerationTask, TaskDownloadProgress } from './index.js'
+import { BuiltinAI, models, calculate, ContextOverflowError } from './index.js'
+import type { Message, Performance, Task, RoutingPolicy, RoutingGoal, GenerationTask, TaskDownloadProgress } from './index.js'
 
 const help = `builtin-ai — AI as a native dependency
 Usage:
   builtin-ai generate "What is AI?"
+  builtin-ai chat ["system prompt"]  interactive conversation (/reset, /exit)
   builtin-ai calculate "12.5 * (3 + 1)"
   builtin-ai summarize --file notes.txt
   builtin-ai translate --to fr "Hello!"
@@ -72,7 +73,7 @@ Environment:
 const optionSpec={
   performance:{type:'string'},routing:{type:'string'},'routing-goal':{type:'string'},'min-calibration-accuracy':{type:'string'},'max-model-bytes':{type:'string'},'generation-task':{type:'string'},model:{type:'string'},offline:{type:'boolean'},gpu:{type:'boolean'},'low-memory':{type:'boolean'},file:{type:'string'},to:{type:'string'},'max-tokens':{type:'string'},help:{type:'boolean',short:'h'},version:{type:'boolean',short:'v'},from:{type:'string'},specialized:{type:'boolean'},'task-model':{type:'string'},labels:{type:'string'},'hypothesis-template':{type:'string'},schema:{type:'string'},speaker:{type:'string'},output:{type:'string'},port:{type:'string'},task:{type:'string'},threads:{type:'string'},'generation-threads':{type:'string'},limit:{type:'string'},'allow-unverified-model':{type:'boolean'},'allow-origin':{type:'string',multiple:true},json:{type:'boolean'}
 } as const
-const commands=['generate','calculate','summarize','translate','pull','models','embed','classify','describe','transcribe','extract','speak','serve','verify','doctor','index','search','ask','route']
+const commands=['chat','generate','calculate','summarize','translate','pull','models','embed','classify','describe','transcribe','extract','speak','serve','verify','doctor','index','search','ask','route']
 const textCommands=new Set(['generate','summarize','translate','embed','classify','extract','speak'])
 function distance(a:string,b:string){
   const row=Array.from({length:b.length+1},(_,i)=>i)
@@ -144,6 +145,7 @@ async function main(){
       if(!engine.store.offline)console.error('Models are downloaded in the background on first start; requests wait for them. Press Ctrl+C to stop.')
       await new Promise<void>(resolve=>controller.signal.addEventListener('abort',()=>resolve(),{once:true}));await instance.close();return
     }
+    if(command==='chat'){await chat(engine,values['max-tokens']===undefined?undefined:number(values['max-tokens'],'max-tokens'),args.join(' ')||undefined);return}
     const taskOptions={signal:controller.signal,model:values['task-model'],allowUnverifiedModel:values['allow-unverified-model']}
     if(command==='verify'){
       const store=new VerifiedStore(join(engine.store.directory,'onnx'),true)
@@ -209,5 +211,45 @@ async function main(){
     process.stdout.write('\n')
     if(finish==='length')console.error('[output stopped at the --max-tokens limit ('+(generation.maxTokens??256)+'); raise it for longer answers]')
   } finally {process.removeListener('SIGINT',stop);await engine.close()}
+}
+/** Interactive multi-turn chat; the oldest turns are dropped when the conversation outgrows the context. */
+async function chat(engine:BuiltinAI,maxTokens:number|undefined,system:string|undefined){
+  const {createInterface}=await import('node:readline')
+  const rl=createInterface({input:process.stdin,output:process.stdout,terminal:process.stdin.isTTY})
+  const history:Message[]=system?[{role:'system',content:system}]:[]
+  if(process.stdin.isTTY)console.log('Chatting with the local model. /reset clears the conversation, /exit or Ctrl+D quits.')
+  let current:AbortController|undefined
+  // Ctrl+C stops the answer being generated; a second Ctrl+C at the prompt quits.
+  rl.on('SIGINT',()=>{if(current)current.abort();else rl.close()})
+  rl.setPrompt('\n> ')
+  const prompt=()=>{if(process.stdin.isTTY)rl.prompt()}
+  prompt()
+  try{
+    // Iterating (rather than question()) buffers piped input, so scripted conversations keep every line.
+    for await(const raw of rl){
+      const line=raw.trim()
+      if(!line){prompt();continue}
+      if(line==='/exit'||line==='/quit')break
+      if(line==='/reset'){history.splice(system?1:0);console.log('(conversation cleared)');prompt();continue}
+      history.push({role:'user',content:line})
+      current=new AbortController()
+      let answer=''
+      for(;;){
+        try{
+          answer=await engine.chat(history,{maxTokens,signal:current.signal,onText:chunk=>process.stdout.write(chunk)})
+          break
+        }catch(e){
+          const first=history.findIndex(m=>m.role!=='system')
+          if(e instanceof ContextOverflowError&&first>=0&&history.length-first>2){history.splice(first,2);continue}
+          if(current.signal.aborted){answer='';break}
+          history.pop();throw e
+        }
+      }
+      current=undefined
+      process.stdout.write('\n')
+      if(answer)history.push({role:'assistant',content:answer});else history.pop()
+      prompt()
+    }
+  }finally{rl.close()}
 }
 main().catch(error=>{console.error(error instanceof Error ? error.message : String(error));process.exitCode=1})

@@ -58,7 +58,8 @@ test('explicit call validates generated arguments, rejects malicious expressions
 test('CLI calculation works with empty cache and transport blocked; invalid expressions fail',async t=>{
  const dir=await mkdtemp(join(tmpdir(),'calculator-cli-'))
  t.after(()=>rm(dir,{recursive:true,force:true}))
- const guard=fileURLToPath(new URL('./offline-guard.mjs',import.meta.url))
+ // --import needs a file:// URL; a bare Windows path (D:\...) is read as a URL scheme.
+ const guard=new URL('./offline-guard.mjs',import.meta.url).href
  const cli=fileURLToPath(new URL('../dist/cli.js',import.meta.url))
  const env={...process.env,BUILTIN_AI_OFFLINE:'1',BUILTIN_AI_CACHE_DIR:dir}
  const args=['--import',guard,cli,'calculate','--offline','--']

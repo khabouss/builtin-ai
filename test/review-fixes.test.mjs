@@ -59,8 +59,8 @@ test('auto profile uses the small model and the default engine is created lazily
 test('default cache directory is dedicated and honours XDG_CACHE_HOME',()=>{
  const saved={...process.env};delete process.env.BUILTIN_AI_CACHE_DIR
  try{
-  process.env.XDG_CACHE_HOME='/tmp/xdg-test'
-  assert.equal(cacheDirectory(),'/tmp/xdg-test/builtin-ai')
+  process.env.XDG_CACHE_HOME=join(tmpdir(),'xdg-test')
+  assert.equal(cacheDirectory(),join(tmpdir(),'xdg-test','builtin-ai'))
  }finally{process.env=saved}
 })
 
@@ -267,3 +267,53 @@ test('embeddings support base64 encoding (OpenAI SDK default)',async t=>{
  assert.deepEqual(Array.from(new Float32Array(bytes.buffer,bytes.byteOffset,bytes.length/4)),[Math.fround(0.6),Math.fround(0.8)])
  assert.equal((await post(server,'/v1/embeddings',{input:'x',encoding_format:'int8'})).status,400)
 })
+
+test('textChunks keeps paragraphs and sentences and restores the layout',async()=>{
+ const {textChunks}=await import('../dist/index.js')
+ const text='First sentence here. Second one follows.\n\nNew paragraph starts. And ends.'
+ const chunks=textChunks(text,25)
+ assert.ok(chunks.every(c=>c.text.length<=25))
+ assert.equal(chunks.map(c=>c.text+c.separator).join(''),text)
+})
+
+test('generative summarize falls back to summarizing parts when the text overflows the context',async t=>{
+ const {ContextOverflowError}=await import('../dist/index.js')
+ const calls=[]
+ const {ai}=await engine(t,async(_p,prompt,options)=>{
+  calls.push({len:prompt.length,maxTokens:options.maxTokens,streamed:!!options.onText})
+  const tokens=Math.ceil(prompt.length/4),max=options.maxTokens??256
+  if(tokens+max>2048)throw new ContextOverflowError(tokens,max,2048)
+  options.onText?.('final');return 'summary of '+prompt.length
+ })
+ const long=('Local inference keeps data on the device and avoids network calls. ').repeat(300)
+ const streamed=[]
+ const result=await ai.summarize(long,{onText:c=>streamed.push(c)})
+ assert.match(result,/^summary of/)
+ const parts=calls.filter(c=>c.maxTokens===200)
+ assert.ok(parts.length>1);assert.ok(parts.every(c=>!c.streamed&&Math.ceil(c.len/4)+200<=2048))
+ assert.deepEqual(streamed,['final'])
+})
+
+test('long translations are split so neither context nor maxTokens truncates them',async t=>{
+ const seen=[]
+ const {ai,calls}=await engine(t,async(_p,prompt,options)=>{seen.push({prompt,maxTokens:options.maxTokens});return 'T('+prompt.length+')'})
+ const para='This sentence is going to be translated into another language. '.repeat(30).trim()
+ const text=para+'\n\n'+para
+ const out=await ai.translate(text,{to:'French'})
+ assert.ok(seen.length>=4);assert.ok(seen.every(s=>s.prompt.length<=1200&&s.maxTokens>=256))
+ assert.match(out,/\n\n/)
+ const specialized=await ai.translate(text,{from:'en',to:'fr'})
+ assert.ok(calls.filter(c=>c==='translate').length>=8);assert.match(specialized,/\n\n/)
+})
+
+test('download progress is printed only for interactive terminals and can be silenced',()=>{
+ const tty=process.stderr.isTTY
+ try{
+  process.stderr.isTTY=true
+  assert.equal(typeof new LocalAIFor().store.onProgress,'function')
+  assert.equal(new LocalAIFor({quiet:true}).store.onProgress,undefined)
+  process.stderr.isTTY=false
+  assert.equal(new LocalAIFor().store.onProgress,undefined)
+ }finally{process.stderr.isTTY=tty}
+})
+function LocalAIFor(options={}){return new BuiltinAI({backend:{async generate(){return ''},async close(){}},...options})}

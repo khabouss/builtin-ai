@@ -16,6 +16,7 @@ Requires Node.js 22.18+ on a supported CPU platform. Plan for about **1.2 GB** o
 ONNXRUNTIME_NODE_INSTALL=skip npm install builtin-ai
 npx builtin-ai pull                                                  # ~0.5 GB chat model, resumable
 npx builtin-ai generate "Explain gravity in one sentence."
+npx builtin-ai chat                                                # interactive conversation
 ```
 
 ```ts
@@ -29,7 +30,7 @@ try {
 }
 ```
 
-The first call to each feature downloads its model. Downloads resume if interrupted; nothing is sent anywhere else. To build from source instead: `ONNXRUNTIME_NODE_INSTALL=skip npm ci && npm run build && npm link`.
+The first call to each feature downloads its model (progress is shown in interactive terminals; pass `quiet: true` to hide it). Downloads resume if interrupted; nothing is sent anywhere else. To build from source instead: `ONNXRUNTIME_NODE_INSTALL=skip npm ci && npm run build && npm link`.
 
 ## What each feature downloads
 
@@ -67,6 +68,7 @@ Errors you can catch: `InvalidInputError` (bad arguments, raised before any down
 ## Troubleshooting
 
 - **Output is cut off.** Raise `maxTokens` (CLI `--max-tokens`); the CLI prints a note when the limit was hit.
+- **Long documents.** `summarize` and `translate` split long input automatically (summaries of parts are combined; translations are rejoined with the original paragraphs). For `generate`/`chat`, chunk the input yourself or raise `contextSize`.
 - **`ContextOverflowError`.** The prompt plus `maxTokens` does not fit `contextSize`. Shorten or chunk the input, or raise `contextSize` (the Qwen models support up to 32768).
 - **Server returns 503 "Model is still downloading".** On first start the server downloads models in the background; retry after the `retry-after` seconds. Run `builtin-ai pull` beforehand to avoid it.
 - **Browser app gets 403.** Requests with an `Origin` header are rejected unless allowed: `builtin-ai serve --allow-origin http://localhost:5173` or `serve({ allowedOrigins: [...] })`.
@@ -436,6 +438,7 @@ builtin-ai pull --task translate --from en --to fr
 builtin-ai verify
 builtin-ai doctor
 builtin-ai generate --offline --performance fast "Who are you?"
+builtin-ai chat "You are a concise assistant."
 builtin-ai embed "hello"
 builtin-ai index --file documents.json --output knowledge.json
 builtin-ai search --file knowledge.json --limit 5 "question"

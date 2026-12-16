@@ -1,9 +1,17 @@
 # Changelog
 
-## 1.0.1
+## 1.1.0
+
+### Added
+- `builtin-ai chat`: interactive multi-turn chat in the terminal (`/reset`, `/exit`, Ctrl+C stops an answer). Old turns are dropped automatically when the conversation outgrows the context.
+- Long documents: generative `summarize` summarizes in parts when the text does not fit the context, then combines the part summaries; specialized `summarize` does the same beyond ~3,000 characters.
+- Long translations are translated in paragraph/sentence groups, so neither the model's input limit nor `maxTokens` truncates them (`maxTokens` applies per group).
+- Interactive scripts show first-run download progress on stderr when no progress callback is set (only on a TTY; `quiet: true` disables it).
 
 ### Fixed
+- The context check now counts the exact tokens the chat template produces. The previous estimate could undercount, letting the runtime silently drop input near the limit.
 - Server: `/v1/embeddings` accepts `encoding_format: "base64"`, which the official OpenAI SDKs request by default, so `client.embeddings.create()` works.
+- Tests: Windows path handling in two tests (CI).
 
 ## 1.0.0
 

@@ -18,14 +18,14 @@ import { requireRuntime, runtimeAvailable } from './runtime.js'
 export { RuntimeUnavailableError, runtimeStatus } from './runtime.js'
 import { InferenceQueue } from './queue.js'
 export { QueueFullError } from './queue.js'
-import { LlamaBackend } from './backend.js'
+import { LlamaBackend, defaultMaxTokens } from './backend.js'
 import type { Backend, GenerateOptions } from './backend.js'
 import { ModelStore, selectModel, cacheDirectory, availableModelRam, models } from './models.js'
 import type { DownloadProgress, Performance, Model } from './models.js'
 import { OnnxBackend, routes, embeddingModels, decodeWav, translationModel, languageCode, m2m100Languages } from './tasks.js'
 import type { Task, TaskBackend, TaskOptions, ClassificationOptions, Classification, Speech, TaskDownloadProgress } from './tasks.js'
 import { assertText, assertOptions, assertLocalFile, rejectMisspelledOptions } from './validate.js'
-import { InvalidInputError } from './errors.js'
+import { InvalidInputError, ContextOverflowError } from './errors.js'
 export { BuiltinAIError, ContextOverflowError, ModelNotCachedError, InvalidInputError } from './errors.js'
 import { parseStructured, validateSchema } from './structured.js'
 import type { Schema, SchemaResult, Tool } from './structured.js'
@@ -74,8 +74,23 @@ export interface BuiltinAIOptions {
    * tasks such as embed → generate reload models on every switch, which is several times slower.
    */
   lowMemory?: boolean
+  /**
+   * Suppress the one-line download progress the SDK prints to an interactive terminal (stderr TTY)
+   * when no progress callback is given. Never printed in non-interactive processes.
+   */
+  quiet?: boolean
 }
 const maxContextSize=131072
+/** First-run downloads take minutes; without this an interactive script looks hung. */
+function terminalProgress(){
+  const shown=new Map<string,number>()
+  return (label:string,loaded:number,total:number)=>{
+    const pct=Math.min(100,Math.floor(loaded/Math.max(total,1)*100))
+    if(shown.get(label)===pct)return
+    shown.set(label,pct)
+    process.stderr.write('\rbuiltin-ai: downloading '+label+' ('+Math.round(total/1e6)+' MB) '+pct+'%   '+(pct===100?'\n':''))
+  }
+}
 export class BuiltinAI {
   readonly model: Model
   readonly store: ModelStore
@@ -109,9 +124,12 @@ export class BuiltinAI {
     this.routingRam=availableModelRam()
     this.queue = new InferenceQueue(options.maxPending ?? 32)
     this.model = selectModel(options.performance,this.routingRam)
-    this.store = new ModelStore(options.cacheDir ?? cacheDirectory(), options.offline ?? process.env.BUILTIN_AI_OFFLINE === '1', options.onDownloadProgress)
+    const show=!options.quiet&&process.stderr.isTTY?terminalProgress():undefined
+    const onDownloadProgress=options.onDownloadProgress??(show&&(({model,downloaded,total}:DownloadProgress)=>show(model,downloaded,total)))
+    const onTaskDownloadProgress=options.onTaskDownloadProgress??(show&&((event:TaskDownloadProgress)=>{if(event.status==='downloading'&&'model' in event&&event.total)show(event.model+'/'+event.file,event.loaded??0,event.total)}))
+    this.store = new ModelStore(options.cacheDir ?? cacheDirectory(), options.offline ?? process.env.BUILTIN_AI_OFFLINE === '1', onDownloadProgress||undefined)
     this.backend = options.backend ?? new LlamaBackend(options.gpu ?? false, options.contextSize,this.store.offline,options.generationThreads)
-    this.tasks = options.taskBackend ?? new OnnxBackend(join(this.store.directory,"onnx"),this.store.offline,options.onTaskDownloadProgress,options.threads,options.lowMemory?1:4)
+    this.tasks = options.taskBackend ?? new OnnxBackend(join(this.store.directory,"onnx"),this.store.offline,onTaskDownloadProgress||undefined,options.threads,options.lowMemory?1:4)
   }
   get capabilities(){return {generation:!(this.backend instanceof LlamaBackend)||runtimeAvailable('llama'),tasks:!(this.tasks instanceof OnnxBackend)||runtimeAvailable('onnx')}}
   get queueStats(){return this.queue.stats}
@@ -335,8 +353,31 @@ export class BuiltinAI {
   summarize(text:string, options:GenerateOptions & SpecializedOptions={}):Promise<string>{
     // Specialized models hallucinate fluent text for empty input, so validate before any model work.
     try{assertText(text,'Text');assertOptions(options);rejectMisspelledOptions(options);checkStrategy(options.strategy)}catch(e){return Promise.reject(e)}
-    if(options.strategy==='specialized'||options.model)return this.task('summarize',text,{max_new_tokens:options.maxTokens??128,min_length:0,min_new_tokens:0,num_beams:4,early_stopping:true,no_repeat_ngram_size:3},options,value=>firstText(value,'summary_text').trim())
-    return this.generate(text,{...options,system:options.system??'Summarize the supplied text accurately and concisely. Return only the summary.'})
+    if(options.strategy==='specialized'||options.model)return this.summarizeSpecialized(text,options,0)
+    return this.summarizeGenerative(text,options,0)
+  }
+  // DistilBART reads ~1024 tokens; longer input is summarized in parts, then the joined part summaries are summarized.
+  private async summarizeSpecialized(text:string,options:GenerateOptions & SpecializedOptions,depth:number):Promise<string>{
+    const run=(input:string)=>this.task('summarize',input,{max_new_tokens:options.maxTokens??128,min_length:0,min_new_tokens:0,num_beams:4,early_stopping:true,no_repeat_ngram_size:3},options,value=>firstText(value,'summary_text').trim())
+    if(text.length<=specializedSummaryChars||depth>=3)return run(text)
+    const parts=[]
+    for(const chunk of textChunks(text,specializedSummaryChars))parts.push(await run(chunk.text))
+    return this.summarizeSpecialized(parts.join('\n\n'),options,depth+1)
+  }
+  // Text that does not fit the context is summarized in parts sized from the measured token ratio, then the part summaries are combined.
+  private async summarizeGenerative(text:string,options:GenerateOptions,depth:number):Promise<string>{
+    const system=options.system??'Summarize the supplied text accurately and concisely. Return only the summary.'
+    try{return await this.generate(text,{...options,system})}
+    catch(e){
+      if(!(e instanceof ContextOverflowError)||depth>=3)throw e
+      const usable=e.contextSize-partSummaryTokens-256
+      if(usable<128)throw e
+      const chars=Math.max(400,Math.floor(text.length/e.promptTokens*usable*0.85))
+      const {onText:_onText,onComplete:_onComplete,...quiet}=options
+      const parts=[]
+      for(const chunk of textChunks(text,chars))parts.push(await this.generate(chunk.text,{...quiet,maxTokens:partSummaryTokens,system:'Summarize this part of a longer document accurately and concisely, keeping key facts, names and numbers. Return only the summary.'}))
+      return this.summarizeGenerative(parts.join('\n\n'),options,depth+1)
+    }
   }
   translate(text:string,options:GenerateOptions & SpecializedOptions & {to:string;from?:string}):Promise<string>{
     if(this.closed)return Promise.reject(new Error('BuiltinAI is closed'))
@@ -356,9 +397,26 @@ export class BuiltinAI {
       const model=options.model??translationModel(source,target)
       // Check language codes before downloading the ~1 GB multilingual model.
       if(model===routes.translate.model)for(const [name,code] of [[from,source],[to,target]])if(!m2m100Languages.has(code))return Promise.reject(new InvalidInputError('Unsupported language "'+name+'". Use a language name such as "Japanese" or an ISO 639-1 code such as "ja"'))
-      return this.task('translate',text,{src_lang:source,tgt_lang:target,max_new_tokens:options.maxTokens??256,num_beams:4,early_stopping:true},{...options,model},value=>firstText(value,'translation_text').trim())
+      // Translation models read a few hundred tokens and drop the rest, so translate sentence groups and rejoin them.
+      const chunks=textChunks(text,specializedTranslationChars)
+      return (async()=>{
+        const parts=[]
+        for(const chunk of chunks)parts.push(await this.task('translate',chunk.text,{src_lang:source,tgt_lang:target,max_new_tokens:options.maxTokens??256,num_beams:4,early_stopping:true},{...options,model},value=>firstText(value,'translation_text').trim()))
+        return joinChunks(parts,chunks)
+      })()
     }
-    return this.generate(text,{...generation,system:generation.system??'Translate the supplied text into '+to+'. Preserve meaning and formatting. Return only the translation.'})
+    const system=generation.system??'Translate the supplied text into '+to+'. Preserve meaning and formatting. Return only the translation.'
+    const chunks=textChunks(text,generativeTranslationChars)
+    if(chunks.length===1)return this.generate(text,{...generation,system})
+    // Long text: translate paragraph/sentence groups so neither the context nor maxTokens cuts the output short.
+    return (async()=>{
+      const parts=[]
+      for(const chunk of chunks){
+        parts.push(await this.generate(chunk.text,{...generation,system,maxTokens:generation.maxTokens??Math.max(defaultMaxTokens,Math.ceil(chunk.text.length/2))}))
+        generation.onText?.(chunk.separator)
+      }
+      return joinChunks(parts,chunks)
+    })()
   }
   async describe(image:string|Uint8Array,options:TaskOptions={}):Promise<string>{
     if(typeof image==='string')await assertLocalFile(image,'Image')
@@ -437,12 +495,15 @@ function firstText(value:unknown,key:string):string{
   if(typeof x!=='string')throw new Error('Invalid model output for '+key)
   return x
 }
-const speechChunkChars=400
+const speechChunkChars=400,specializedSummaryChars=3000,specializedTranslationChars=400,generativeTranslationChars=1200,partSummaryTokens=200
 /** Split at sentence ends (or spaces, for very long sentences) into pieces SpeechT5 can read completely. */
 export function speechChunks(text:string,max=speechChunkChars):string[]{
+  return sentenceChunks(text.trim(),max)
+}
+function sentenceChunks(text:string,max:number):string[]{
   const chunks:string[]=[]
   let current=''
-  for(const sentence of text.trim().split(/(?<=[.!?;:])\s+/)){
+  for(const sentence of text.split(/(?<=[.!?;:。！？])\s+/)){
     // Over-long sentences break at spaces; an unbroken run (URL, base64) is cut at the limit instead of being dropped.
     for(const piece of sentence.length<=max?[sentence]:sentence.match(new RegExp('.{1,'+max+'}(?:\\s|$)|.{1,'+max+'}','gs'))??[sentence]){
       if(current&&current.length+1+piece.length>max){chunks.push(current);current=''}
@@ -452,6 +513,17 @@ export function speechChunks(text:string,max=speechChunkChars):string[]{
   if(current)chunks.push(current)
   return chunks
 }
+/** Split into pieces of at most `max` characters at paragraph, then sentence boundaries; `separator` restores the layout when joining. */
+export function textChunks(text:string,max:number):{text:string;separator:string}[]{
+  const out:{text:string;separator:string}[]=[]
+  const paragraphs=text.trim().split(/\n\s*\n/).map(p=>p.trim()).filter(Boolean)
+  paragraphs.forEach((paragraph,p)=>{
+    const pieces=sentenceChunks(paragraph,max)
+    pieces.forEach((piece,i)=>out.push({text:piece,separator:i<pieces.length-1?' ':p<paragraphs.length-1?'\n\n':''}))
+  })
+  return out
+}
+const joinChunks=(parts:string[],chunks:{separator:string}[])=>parts.map((part,i)=>part+chunks[i].separator).join('')
 function checkStrategy(strategy:unknown){
   if(strategy!==undefined&&strategy!=='generative'&&strategy!=='specialized')throw new InvalidInputError('strategy must be "generative" or "specialized"')
 }

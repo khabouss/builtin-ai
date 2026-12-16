@@ -59,8 +59,10 @@ export class LlamaBackend implements Backend {
     // setChatHistory replaces the session system prompt, so a system item in history is not counted twice.
     const history=options.history??[]
     const texts=[history.some(item=>item.type==='system')?'':options.system??'',prompt,...history.map(item=>item.type==='model'?item.response.filter(x=>typeof x==='string').join(''):typeof item.text==='string'?item.text:'')].filter(Boolean)
-    const promptTokens=templateTokensBase+texts.reduce((sum,text)=>sum+model.tokenize(text).length+templateTokensPerMessage,0)
-    if(promptTokens+maxTokens>contextSize)throw new ContextOverflowError(promptTokens,maxTokens,contextSize)
+    // Cheap lower bound first: obviously oversized input fails before a context is created.
+    const estimate=templateTokensBase+texts.reduce((sum,text)=>sum+model.tokenize(text).length+templateTokensPerMessage,0)
+    const lowerBound=texts.reduce((sum,text)=>sum+model.tokenize(text).length,0)
+    if(lowerBound+maxTokens>contextSize)throw new ContextOverflowError(estimate,maxTokens,contextSize)
     if(!this.context||!this.sequence){
       this.context = await model.createContext({contextSize, ...(this.generationThreads===undefined ? {} : {threads:this.generationThreads})})
       this.sequence = this.context.getSequence()
@@ -72,6 +74,13 @@ export class LlamaBackend implements Backend {
       const session = new LlamaChatSession({contextSequence: sequence, systemPrompt: options.system, autoDisposeSequence: false})
       try {
         if(options.history) session.setChatHistory(options.history)
+        // Count exactly what the chat template will feed the model; node-llama-cpp would otherwise drop the oldest input silently.
+        let promptTokens:number
+        try{
+          const {contextText}=session.chatWrapper.generateContextState({chatHistory:[...session.getChatHistory(),{type:'user',text:prompt},{type:'model',response:[]}]})
+          promptTokens=contextText.tokenize(model.tokenizer).length
+        }catch{promptTokens=estimate}
+        if(promptTokens+maxTokens>contextSize){healthy=true;throw new ContextOverflowError(promptTokens,maxTokens,contextSize)}
         let grammar
         try{
           grammar=options.grammar!==undefined ? await this.llama.createGrammar({grammar:options.grammar})
