@@ -1,0 +1,17 @@
+{
+  model: 'Xenova/nli-deberta-v3-xsmall',
+  revision: '2a4f614a701367a02d51389039afc998faeda637',
+  modelBytes: 95904560,
+  template: 'The sentiment expressed in this review is {}.',
+  threads: 2,
+  node: 'v24.24.0',
+  platform: 'linux',
+  arch: 'x64',
+  warmupMs: 2651.9058379999997,
+  startRss: 48963584,
+  maxSampledRss: 704860160,
+  correct: 89,
+  total: 100,
+  errors: 0,
+  meanMs: 47.79335712000002
+}

@@ -1,0 +1,2 @@
+news 100 Counter({'science and technology': 25, 'world': 25, 'sports': 25, 'business': 25})
+trec 500 Counter({'DESC': 138, 'NUM': 113, 'ENTY': 94, 'LOC': 81, 'HUM': 65, 'ABBR': 9})

@@ -1,0 +1,514 @@
+{
+  "source": "https://raw.githubusercontent.com/mhjabreel/CharCnn_Keras/master/data/ag_news_csv/test.csv",
+  "sha256": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699",
+  "rows": 7600,
+  "labels": [
+    "world",
+    "sports",
+    "business",
+    "science and technology"
+  ],
+  "selection": "25 per class, lowest SHA256(local-ai-agnews-v2:<index>), excluding v0.20 indices, sorted by index",
+  "cases": [
+    {
+      "index": 12,
+      "expected": "science and technology",
+      "sha256": "70c44cc62fc6304bc71238fd3ac6342b3a6d2a6e89f2bc45f2216d8eb43d8316"
+    },
+    {
+      "index": 144,
+      "expected": "world",
+      "sha256": "0471abc69cec362ed02ec421bc8a67af69478c7f334b53c155411a4e837157f9"
+    },
+    {
+      "index": 195,
+      "expected": "business",
+      "sha256": "15967471b4153afd232ce13658849aa3c249ee294514c620606ea658fbad98e0"
+    },
+    {
+      "index": 260,
+      "expected": "sports",
+      "sha256": "bd0557f23f7dd7064b58907861c8ef466b6e8353cc3576b3b5ff8c861dec7965"
+    },
+    {
+      "index": 261,
+      "expected": "world",
+      "sha256": "fdcf63296fca9f6e1d26ebc66001a558d6b5d949c6a92a657153cea5d4a94840"
+    },
+    {
+      "index": 343,
+      "expected": "sports",
+      "sha256": "16dc596b9c940fae835d1a12d38350fdddf4ca93590c13fd0891cbbc41d0515d"
+    },
+    {
+      "index": 461,
+      "expected": "sports",
+      "sha256": "d1762c183312f86036ebee120947c1a84f10abdfcdc61d4c4a26c77dcbfb2856"
+    },
+    {
+      "index": 503,
+      "expected": "world",
+      "sha256": "43fb34cceab467f8e243381d3e1315e205217573d5688e9e6c638774dd84fbc6"
+    },
+    {
+      "index": 645,
+      "expected": "science and technology",
+      "sha256": "56473c352f75c946d4657220882e58f6d7b6a10cbd4501de6463e6c405382ebd"
+    },
+    {
+      "index": 779,
+      "expected": "sports",
+      "sha256": "bab20ce836f01ee085c830b4f60015145b54c65ea6005e2c3f3499c8e7741538"
+    },
+    {
+      "index": 1035,
+      "expected": "science and technology",
+      "sha256": "2c170e9377a807b3097f7dec32d5b0a45013d34403d9b62f98dbf3e00d338ccd"
+    },
+    {
+      "index": 1170,
+      "expected": "sports",
+      "sha256": "bb05e064dffd0529223999f471313645811c9509b48e7eaea556e31ac4a5a930"
+    },
+    {
+      "index": 1227,
+      "expected": "world",
+      "sha256": "e124680044461fd8c6780d7a11a6ae2be6b7079a13aac97413df03908c8c2442"
+    },
+    {
+      "index": 1734,
+      "expected": "sports",
+      "sha256": "c8deab95c5518ca7b633aab5194a4fa30d84f916d8eaa5925ea923ea56a6bbba"
+    },
+    {
+      "index": 1756,
+      "expected": "world",
+      "sha256": "44b03a12904d4cbec1dd163123c7e606d43b17002db02ce99e64cdc35e9ee413"
+    },
+    {
+      "index": 1827,
+      "expected": "world",
+      "sha256": "6de124dc964c5d8474c16c8eca30e0fe07746baf4bf0a5fbc67b8c9addd1a663"
+    },
+    {
+      "index": 2134,
+      "expected": "world",
+      "sha256": "157278fae4ac0cabdb1e21db39e93b9017fd21b161f5f4984231f226d80df3c1"
+    },
+    {
+      "index": 2201,
+      "expected": "sports",
+      "sha256": "dbf861162c218c402e1ab39f6014b3abdfb0874fe0f7f332f68cad8b71dcb432"
+    },
+    {
+      "index": 2348,
+      "expected": "science and technology",
+      "sha256": "6a4eb260d0327f01ad59569bd9aee8dbf49d1f2899c6cca7c330498785753a81"
+    },
+    {
+      "index": 2409,
+      "expected": "sports",
+      "sha256": "bed44f9d2cc4b3f42f5f4067177145daba92b72dfba1403b122bfa99fd642b8c"
+    },
+    {
+      "index": 2569,
+      "expected": "sports",
+      "sha256": "52153c7944b448f2dd195ede0078a10f6e4cc67dd649423c87f80b55a17c802e"
+    },
+    {
+      "index": 2601,
+      "expected": "science and technology",
+      "sha256": "1a810c3fd3ee56fa0b6203405f9d2c6fd3019d23cc780a71ae3dc507bbaf683b"
+    },
+    {
+      "index": 2609,
+      "expected": "business",
+      "sha256": "156db53fb528dc426783a8385574c01f48f4213026b0f1391d57a43262968a6e"
+    },
+    {
+      "index": 2666,
+      "expected": "business",
+      "sha256": "b59e6556c4fe91c7825cd4466aa07fdad5b6976b82207b9d686d573a96230286"
+    },
+    {
+      "index": 2669,
+      "expected": "science and technology",
+      "sha256": "7cd7034386629598983b956b29cf8dc590dfb3443dc705e1bd98d432cb2fefb1"
+    },
+    {
+      "index": 2686,
+      "expected": "world",
+      "sha256": "c0c7ac0f20779b24ee83d2b1099fa908884b27f5dfd64e0bc52f4adc81bd1caf"
+    },
+    {
+      "index": 2691,
+      "expected": "sports",
+      "sha256": "b38c05be303de61e5a18b18249fb484ec61f08cc7afd790ca124a043d00066c5"
+    },
+    {
+      "index": 2706,
+      "expected": "business",
+      "sha256": "7bbc6c0852d21a9d47ba55600fb980a5da85af822ae6755165411b49e832d307"
+    },
+    {
+      "index": 2753,
+      "expected": "science and technology",
+      "sha256": "49abef639dba53678c3d61cec94c1e5d0a8026270b9f58ded90a3fe182c670af"
+    },
+    {
+      "index": 2819,
+      "expected": "world",
+      "sha256": "f32d0700c93fbd65ccbb9b7cd2c38e072fc90afcfcbdd02dfe619a5be666ac12"
+    },
+    {
+      "index": 2895,
+      "expected": "sports",
+      "sha256": "5b2e0db96efe2c89a6ddb3f18d7bc828af1cbdd821945e5f7ac23ff5c5b086d6"
+    },
+    {
+      "index": 2901,
+      "expected": "world",
+      "sha256": "325352bbe026a59de830c1629c019ee9fb448cda768cba178a35be20ab118da3"
+    },
+    {
+      "index": 3001,
+      "expected": "business",
+      "sha256": "eae9c1878e6feddf54f2b9fe81c6f70fd26a0780e3604f83ede8f1f1f0533df8"
+    },
+    {
+      "index": 3082,
+      "expected": "world",
+      "sha256": "63468fd20d330af71e3540d82335acba50a776919a5328f8d95edb18deedf01f"
+    },
+    {
+      "index": 3195,
+      "expected": "world",
+      "sha256": "b43e8eeca3c4f2388d322c9b034e0bd8195326cfb64e95154e9ec05b3d1001af"
+    },
+    {
+      "index": 3200,
+      "expected": "sports",
+      "sha256": "e827655a0037123d38121651482a402c929c1ae0c990f92a94da06fd512007ad"
+    },
+    {
+      "index": 3218,
+      "expected": "business",
+      "sha256": "916b7ee1c91abff456cb6533f9f9036c2d14f7369137b8e7bc5f4785a9fa3b20"
+    },
+    {
+      "index": 3451,
+      "expected": "world",
+      "sha256": "3b7b819e657175c8fd6aba164e4a2d11086d1b95f5ac23f7b074161fa82f0d38"
+    },
+    {
+      "index": 3462,
+      "expected": "sports",
+      "sha256": "15bdca148a6880db1373b4e51eca02cca16dbf0c115f8063762d2c679665e4e6"
+    },
+    {
+      "index": 3516,
+      "expected": "world",
+      "sha256": "1aca217257d08d758ad0ee58ff2815429827bd679d951ded929498c3aa3e682e"
+    },
+    {
+      "index": 3584,
+      "expected": "sports",
+      "sha256": "7837ffb9f6f2a858caf7e05bd2f492decdd7b32273f31a0a9f4e51fd08e53099"
+    },
+    {
+      "index": 3666,
+      "expected": "sports",
+      "sha256": "2909485b5a53419116c71f4b1bb14c3c5508ee5f947beab39cf71d7eb9d3254a"
+    },
+    {
+      "index": 3880,
+      "expected": "business",
+      "sha256": "0175b75637169563cee78ca3ec14d4f7a25b5480f663e092f5c0eab53eaaca0f"
+    },
+    {
+      "index": 4005,
+      "expected": "science and technology",
+      "sha256": "551fc62d5cfa196016347791f43654b4186720bf7052bfb907667157d727e350"
+    },
+    {
+      "index": 4014,
+      "expected": "business",
+      "sha256": "ce3e75ceb36601f6c941d0cf45e6210b6a338234030bb1495a608b4c6ae0b6e0"
+    },
+    {
+      "index": 4020,
+      "expected": "business",
+      "sha256": "4d983bb8b1cdadcb281e1f1bc460761e98ea94a14b77aa2ba495f728d7b2fa48"
+    },
+    {
+      "index": 4093,
+      "expected": "business",
+      "sha256": "976cae6953ae34e2c52bf6a8ad70e4216522ddb42dfa968624997b41040b738b"
+    },
+    {
+      "index": 4113,
+      "expected": "sports",
+      "sha256": "daf994ef83f1aed03b323a4f2f3c6afe28d4315607c45a18a9cc385b0cc6323f"
+    },
+    {
+      "index": 4218,
+      "expected": "science and technology",
+      "sha256": "b8cfd183ccde5f7b5487ad42f014711f1a5f5f6b107910eee2d49006ea4696e4"
+    },
+    {
+      "index": 4276,
+      "expected": "sports",
+      "sha256": "3b3894ed5afac846042be2a99702f79b63ffeaa9adb18910f1d6b1f37db4799c"
+    },
+    {
+      "index": 4321,
+      "expected": "sports",
+      "sha256": "ce7796893520477a8ea21c017f279124cb016cd90c2f29aed63d7a040a8b7131"
+    },
+    {
+      "index": 4386,
+      "expected": "world",
+      "sha256": "460d742ef930904820731710dc1900ea95eff59ffe362bc2b0b4fa0d6c61bb7f"
+    },
+    {
+      "index": 4396,
+      "expected": "world",
+      "sha256": "9795d77885b144ba100880db2648ffa6320ecaad3a3ecb09a0d398d1d23f9985"
+    },
+    {
+      "index": 4467,
+      "expected": "science and technology",
+      "sha256": "1e37318753116c6b38a1193c0d593ece3c7e1cefa51c0685bdbcf1629089716f"
+    },
+    {
+      "index": 4519,
+      "expected": "world",
+      "sha256": "4914e1ad5f77afd14ef37f26bece33c1352e6bd30b337d243c2535eadd1d701c"
+    },
+    {
+      "index": 4546,
+      "expected": "science and technology",
+      "sha256": "718d3414ad05fedf3e448e0f72c0c249ff9049ce16bbe5e62b9513059775b6ff"
+    },
+    {
+      "index": 4717,
+      "expected": "business",
+      "sha256": "b552f2b9559e87e1e45745ef0d11bbf1f20453313bf6d6013e9b05436d72fe06"
+    },
+    {
+      "index": 4732,
+      "expected": "sports",
+      "sha256": "c294736d1e13f5b65a8764ceadd064000c8b6b68ceb08c39180ad293fcd0e03b"
+    },
+    {
+      "index": 4802,
+      "expected": "world",
+      "sha256": "92d79d246c525190c8d351aed10c4ce57b21d3407cd3ce3152c2b567c667511f"
+    },
+    {
+      "index": 4822,
+      "expected": "business",
+      "sha256": "b8f7e72758a92c24f4626fb1cebf4b74dccb6618ba38c0856bb5ba5a48b947f7"
+    },
+    {
+      "index": 4824,
+      "expected": "business",
+      "sha256": "f7f480854e6c531fcf64afdab7dd17c1df59ee413ac5a65a57c819e3bb8d412e"
+    },
+    {
+      "index": 4906,
+      "expected": "business",
+      "sha256": "bf493806d0735e8b453f54d2390b2a92f265b62bca4cdcebb95b74e1366f5fb4"
+    },
+    {
+      "index": 5000,
+      "expected": "business",
+      "sha256": "0ca64941755a14524bde8eae26b75ee443bf7b5b6208df11cf1795a3068cb4cd"
+    },
+    {
+      "index": 5144,
+      "expected": "science and technology",
+      "sha256": "9f953e7c4f6b2df570352ea31503f92c190572401cda3e537932892df516a5e0"
+    },
+    {
+      "index": 5187,
+      "expected": "science and technology",
+      "sha256": "33c05b9c7f8d199d8e9d88cfa667eb5806f82830390d39c5063236b41ab7fb20"
+    },
+    {
+      "index": 5204,
+      "expected": "business",
+      "sha256": "17dddd5eff145f08f3ed2e91c0b4b975e88344958340faeae56d7b8a1a9587a4"
+    },
+    {
+      "index": 5261,
+      "expected": "sports",
+      "sha256": "dc6305290597fde5d4a646591c8cc60ce3314aa6d47a6258ddbb286cffbcb068"
+    },
+    {
+      "index": 5275,
+      "expected": "science and technology",
+      "sha256": "723c4825bd15d5c817b845c981be9f14c3623ece3320fb7745b1ba46b502a643"
+    },
+    {
+      "index": 5553,
+      "expected": "world",
+      "sha256": "517db30cca7846bf98b0335cd77e7b7299901c7d9782b6f11e796004ee4fb1b9"
+    },
+    {
+      "index": 5562,
+      "expected": "business",
+      "sha256": "ea9ce96a43c0d2ea5bbd85c9158790262461eecf25f0213ebc462296dc228e27"
+    },
+    {
+      "index": 5644,
+      "expected": "world",
+      "sha256": "47d7d9ecc046e9a8b564a2e0f36597116f1eee844d3211bc71fac355b0bcc0cc"
+    },
+    {
+      "index": 5675,
+      "expected": "sports",
+      "sha256": "bad67c878e1ebb98f3ac81236c42db7996b073a098cfcb3b9d866f924e333869"
+    },
+    {
+      "index": 5679,
+      "expected": "sports",
+      "sha256": "f026623373cad8aa408911bb582f043580353c352acf30530cc2c6e80cf0ecd0"
+    },
+    {
+      "index": 5737,
+      "expected": "science and technology",
+      "sha256": "45b8dc75b418de9e803a2e910d84fdacd7aba8fa5cb2f30092b190ceafa29e7f"
+    },
+    {
+      "index": 5964,
+      "expected": "science and technology",
+      "sha256": "40de23f25ab312df1bb937580fd61157ce0fec4890e23f31428739a6121e05b9"
+    },
+    {
+      "index": 5992,
+      "expected": "world",
+      "sha256": "5488b50637a883d651314908ba3d2c1b51a39e8fb214760a7a4be95263e70ebc"
+    },
+    {
+      "index": 6246,
+      "expected": "science and technology",
+      "sha256": "392dd9a19e5e80543ff8b82f04e90b706295b753563376c3d12f9988d63e9ed2"
+    },
+    {
+      "index": 6256,
+      "expected": "business",
+      "sha256": "3c6992a8d811f2d06a25a3b764634d9a3d361d9ea10cb76e4920212e08dc115d"
+    },
+    {
+      "index": 6294,
+      "expected": "science and technology",
+      "sha256": "a827d375182f055da5652b6965b52ba006b1324365c73ded9ad38921a93558ba"
+    },
+    {
+      "index": 6401,
+      "expected": "world",
+      "sha256": "fc73fe22d20a32446124f2180ad640bcfa98821d927e77c4925a78264b2befd0"
+    },
+    {
+      "index": 6567,
+      "expected": "science and technology",
+      "sha256": "18bbafc13e5aaeb41b020c3410b9aa7b038d23ece653aa55de4e6fde4674a819"
+    },
+    {
+      "index": 6604,
+      "expected": "science and technology",
+      "sha256": "1ce4ca08cdca8c86caf82fa8eb196f895f3dcf3b41f725d9fd9b471c5ef9f8fa"
+    },
+    {
+      "index": 6650,
+      "expected": "world",
+      "sha256": "86cddfba4b2d0da1308e6162e2291e0f235587102bf0d445e8e12dd6a2d135ac"
+    },
+    {
+      "index": 6676,
+      "expected": "sports",
+      "sha256": "1de29c6cc26554de0cc0013e2e5cf01fda697d64be319022bdf8aa0de7c52aba"
+    },
+    {
+      "index": 6693,
+      "expected": "business",
+      "sha256": "f9ba4822c5edc65b004a16c0b208b06ae112693b4621c26d2b657107740d6288"
+    },
+    {
+      "index": 6725,
+      "expected": "business",
+      "sha256": "4e7595e30ea277762e7e5916e236f9d4b94a2f936ab856d7b36802991f3dad68"
+    },
+    {
+      "index": 6774,
+      "expected": "science and technology",
+      "sha256": "7f675ac896f7ca44f6cda72c1619abb629bbe5dcf627e18cc3552a80af278fbe"
+    },
+    {
+      "index": 6782,
+      "expected": "science and technology",
+      "sha256": "7508b593e570d545532a8125b3685082fb120856fd4f11d82a1c6cd31498c562"
+    },
+    {
+      "index": 6794,
+      "expected": "world",
+      "sha256": "85b3485e8bacd1e8654f27253284c85278895280183829688df8bd0516e22b7b"
+    },
+    {
+      "index": 6860,
+      "expected": "business",
+      "sha256": "d00c36c1c8fe47d3d6de7458256d2148758345a19645680a1e47678c62da89aa"
+    },
+    {
+      "index": 6970,
+      "expected": "business",
+      "sha256": "5c698850e6f64c16bfaf013a957b0779b196774a86a9929df7aacd898a7bb090"
+    },
+    {
+      "index": 7027,
+      "expected": "science and technology",
+      "sha256": "fb22cf9ffef94951d96ac7f0e5630da143efb5429cbf984780ab6e457be31a96"
+    },
+    {
+      "index": 7081,
+      "expected": "business",
+      "sha256": "53f6d27c77169d6bee142c08cc27b4d647e7bd1e5f6cefa4a278ef9bba37b96d"
+    },
+    {
+      "index": 7245,
+      "expected": "world",
+      "sha256": "ce442cd1a2f1951ff7622f151fd82953d2bfccbe974865cb6392d401ef945ead"
+    },
+    {
+      "index": 7293,
+      "expected": "science and technology",
+      "sha256": "75546f49f57a70c4e7f19db2ba84cbcde836e83a1fbf1d16045e15ef5c97721f"
+    },
+    {
+      "index": 7346,
+      "expected": "science and technology",
+      "sha256": "cdb6f7502e544463bfbc5c534dd5aff4778a1125dea230903223d94ab7d24c70"
+    },
+    {
+      "index": 7425,
+      "expected": "business",
+      "sha256": "30088a04daddb20011ff2a0760dd028109d19eee53ccdf3c862e8bb2da45cc21"
+    },
+    {
+      "index": 7438,
+      "expected": "business",
+      "sha256": "a3eaa24c6b2ef506a58d03ce75c4f8b417dc209ff981d872db6eaae915473b80"
+    },
+    {
+      "index": 7576,
+      "expected": "sports",
+      "sha256": "95a3fa06750d25dbb9c88202f2f574bfc4190441ba321bf1dbb8e95230d73d05"
+    },
+    {
+      "index": 7586,
+      "expected": "sports",
+      "sha256": "d832a9332e30700a34ee6a31e7f2e10f850c4050b2fb71df0e9ed71c1a3f45f0"
+    }
+  ]
+}

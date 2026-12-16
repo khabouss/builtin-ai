@@ -1,0 +1,1258 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "note": "Predeclared synthetic English prompts. Separate processes for each model, one warmup; exact normalized generation strings and exact schema field values. Peak RSS is whole child process, not model-only memory; single host. Holdout not used in selection.",
+  "summary": [
+    {
+      "model": "qwen2.5-0.5b",
+      "weightBytes": 491400032,
+      "peakRssBytes": 1042137088,
+      "coldMs": 9399.063370999998,
+      "groups": [
+        {
+          "task": "generate",
+          "split": "calibration",
+          "correct": 5,
+          "total": 8,
+          "meanMs": 852.4947951250001
+        },
+        {
+          "task": "generate",
+          "split": "holdout",
+          "correct": 4,
+          "total": 6,
+          "meanMs": 419.959975666666
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "correct": 7,
+          "total": 8,
+          "meanMs": 934.4176773750005
+        },
+        {
+          "task": "extract",
+          "split": "holdout",
+          "correct": 6,
+          "total": 6,
+          "meanMs": 833.0831338333337
+        }
+      ]
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "weightBytes": 1117320736,
+      "peakRssBytes": 2182135808,
+      "coldMs": 3975.2813279999996,
+      "groups": [
+        {
+          "task": "generate",
+          "split": "calibration",
+          "correct": 4,
+          "total": 8,
+          "meanMs": 1008.5128596250004
+        },
+        {
+          "task": "generate",
+          "split": "holdout",
+          "correct": 3,
+          "total": 6,
+          "meanMs": 1396.373711166673
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "correct": 8,
+          "total": 8,
+          "meanMs": 10730.676782124998
+        },
+        {
+          "task": "extract",
+          "split": "holdout",
+          "correct": 6,
+          "total": 6,
+          "meanMs": 1440.9510484999992
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "profile": "fast",
+      "model": "qwen2.5-0.5b",
+      "weightBytes": 491400032,
+      "coldMs": 9399.063370999998,
+      "elapsedMs": 32527.894217,
+      "peakRssBytes": 1042137088,
+      "records": [
+        {
+          "task": "generate",
+          "split": "calibration",
+          "input": "What is the capital of Japan? Reply with only the answer.",
+          "expected": "Tokyo",
+          "output": "Tokyo",
+          "pass": true,
+          "ms": 3185.276658999999
+        },
+        {
+          "task": "generate",
+          "split": "calibration",
+          "input": "Calculate 18 minus 7. Reply with only the answer.",
+          "expected": "11",
+          "output": "11",
+          "pass": true,
+          "ms": 465.1490130000002
+        },
+        {
+          "task": "generate",
+          "split": "calibration",
+          "input": "What is the plural of mouse? Reply with only the answer.",
+          "expected": "mice",
+          "output": "Mice",
+          "pass": true,
+          "ms": 534.7774290000016
+        },
+        {
+          "task": "generate",
+          "split": "calibration",
+          "input": "Is 23 an even number? Answer yes or no. Reply with only the answer.",
+          "expected": "no",
+          "output": "Yes.",
+          "pass": false,
+          "ms": 503.372988000001
+        },
+        {
+          "task": "generate",
+          "split": "calibration",
+          "input": "Which is larger, 0.7 or 0.65? Reply with only the answer.",
+          "expected": "0.7",
+          "output": "0.7 is larger than 0.65.",
+          "pass": false,
+          "ms": 714.3652050000001
+        },
+        {
+          "task": "generate",
+          "split": "calibration",
+          "input": "If a meeting is on Monday and is moved two days later, what day is it? Reply with only the answer.",
+          "expected": "Wednesday",
+          "output": "Wednesday",
+          "pass": true,
+          "ms": 486.6856050000006
+        },
+        {
+          "task": "generate",
+          "split": "calibration",
+          "input": "Sort 14, 2, 8 from smallest to largest, separated by commas. Reply with only the answer.",
+          "expected": "2,8,14",
+          "output": "8, 14, 2",
+          "pass": false,
+          "ms": 519.8330219999989
+        },
+        {
+          "task": "generate",
+          "split": "calibration",
+          "input": "What is 9 multiplied by 8? Reply with only the answer.",
+          "expected": "72",
+          "output": "72",
+          "pass": true,
+          "ms": 410.4984399999994
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "input": "Order: 4 red mugs for Maya.",
+          "expected": {
+            "quantity": 4,
+            "color": "red",
+            "customer": "Maya"
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "quantity": {
+                "type": "integer"
+              },
+              "color": {
+                "type": "string"
+              },
+              "customer": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "quantity",
+              "color",
+              "customer"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "quantity": 4,
+            "color": "red",
+            "customer": "Maya"
+          },
+          "pass": true,
+          "ms": 1162.273640000003
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "input": "The flight is delayed, not cancelled.",
+          "expected": {
+            "delayed": true,
+            "cancelled": false
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "delayed": {
+                "type": "boolean"
+              },
+              "cancelled": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "delayed",
+              "cancelled"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "delayed": true,
+            "cancelled": false
+          },
+          "pass": true,
+          "ms": 818.3709689999996
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "input": "Invoice 71 totals 125 dollars.",
+          "expected": {
+            "invoice": 71,
+            "total": 125
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "invoice": {
+                "type": "integer"
+              },
+              "total": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "invoice",
+              "total"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "invoice": 71,
+            "total": 125
+          },
+          "pass": true,
+          "ms": 784.6043790000003
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "input": "The package weighs 8 kilograms and is fragile.",
+          "expected": {
+            "weight": 8,
+            "fragile": true
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "weight": {
+                "type": "integer"
+              },
+              "fragile": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "weight",
+              "fragile"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "weight": 8,
+            "fragile": true
+          },
+          "pass": true,
+          "ms": 757.3896330000025
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "input": "Meeting with Omar, room 203, at 14:30.",
+          "expected": {
+            "name": "Omar",
+            "room": 203,
+            "time": "14:30"
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "room": {
+                "type": "integer"
+              },
+              "time": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "name",
+              "room",
+              "time"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "name": "Meeting with Omar",
+            "room": 203,
+            "time": "14:30"
+          },
+          "pass": false,
+          "ms": 1235.184824
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "input": "Membership: basic. Auto-renewal disabled.",
+          "expected": {
+            "plan": "basic",
+            "autoRenew": false
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "plan": {
+                "type": "string"
+              },
+              "autoRenew": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "plan",
+              "autoRenew"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "plan": "basic",
+            "autoRenew": false
+          },
+          "pass": true,
+          "ms": 823.9096979999995
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "input": "Destination: Lisbon. Passengers: 3.",
+          "expected": {
+            "destination": "Lisbon",
+            "passengers": 3
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "destination": {
+                "type": "string"
+              },
+              "passengers": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "destination",
+              "passengers"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "destination": "Lisbon",
+            "passengers": 3
+          },
+          "pass": true,
+          "ms": 882.0603249999986
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "input": "Ticket ID 99. Status: unresolved.",
+          "expected": {
+            "id": 99,
+            "status": "unresolved"
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "integer"
+              },
+              "status": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "status"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "id": 99,
+            "status": "unresolved"
+          },
+          "pass": true,
+          "ms": 1011.5479510000005
+        },
+        {
+          "task": "generate",
+          "split": "holdout",
+          "input": "What is the capital of Canada? Reply with only the answer.",
+          "expected": "Ottawa",
+          "output": " Ottawa",
+          "pass": true,
+          "ms": 425.7578790000007
+        },
+        {
+          "task": "generate",
+          "split": "holdout",
+          "input": "Calculate 36 divided by 4. Reply with only the answer.",
+          "expected": "9",
+          "output": "9",
+          "pass": true,
+          "ms": 390.97816500000044
+        },
+        {
+          "task": "generate",
+          "split": "holdout",
+          "input": "What is the past tense of go? Reply with only the answer.",
+          "expected": "went",
+          "output": "goes",
+          "pass": false,
+          "ms": 375.82888699999967
+        },
+        {
+          "task": "generate",
+          "split": "holdout",
+          "input": "If every triangle has three sides, does a triangle have four sides? Answer yes or no. Reply with only the answer.",
+          "expected": "no",
+          "output": "Yes.",
+          "pass": false,
+          "ms": 455.888254999998
+        },
+        {
+          "task": "generate",
+          "split": "holdout",
+          "input": "Which is smaller, 0.09 or 0.1? Reply with only the answer.",
+          "expected": "0.09",
+          "output": "0.09",
+          "pass": true,
+          "ms": 505.7241589999976
+        },
+        {
+          "task": "generate",
+          "split": "holdout",
+          "input": "What day comes immediately before Thursday? Reply with only the answer.",
+          "expected": "Wednesday",
+          "output": "Wednesday",
+          "pass": true,
+          "ms": 365.58250899999985
+        },
+        {
+          "task": "extract",
+          "split": "holdout",
+          "input": "Purchase: 12 green pens for Lina.",
+          "expected": {
+            "quantity": 12,
+            "color": "green",
+            "customer": "Lina"
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "quantity": {
+                "type": "integer"
+              },
+              "color": {
+                "type": "string"
+              },
+              "customer": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "quantity",
+              "color",
+              "customer"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "quantity": 12,
+            "color": "green",
+            "customer": "Lina"
+          },
+          "pass": true,
+          "ms": 1076.483110000001
+        },
+        {
+          "task": "extract",
+          "split": "holdout",
+          "input": "The parcel was delivered; signature not required.",
+          "expected": {
+            "delivered": true,
+            "signatureRequired": false
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "delivered": {
+                "type": "boolean"
+              },
+              "signatureRequired": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "delivered",
+              "signatureRequired"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "delivered": true,
+            "signatureRequired": false
+          },
+          "pass": true,
+          "ms": 650.8308030000007
+        },
+        {
+          "task": "extract",
+          "split": "holdout",
+          "input": "Receipt 48, total 93 dollars.",
+          "expected": {
+            "receipt": 48,
+            "total": 93
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "receipt": {
+                "type": "integer"
+              },
+              "total": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "receipt",
+              "total"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "receipt": 48,
+            "total": 93
+          },
+          "pass": true,
+          "ms": 813.613268000001
+        },
+        {
+          "task": "extract",
+          "split": "holdout",
+          "input": "Room 12 is occupied by two guests.",
+          "expected": {
+            "room": 12,
+            "guests": 2
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "room": {
+                "type": "integer"
+              },
+              "guests": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "room",
+              "guests"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "room": 12,
+            "guests": 2
+          },
+          "pass": true,
+          "ms": 871.4147830000002
+        },
+        {
+          "task": "extract",
+          "split": "holdout",
+          "input": "Name: Karim. Email: k@example.test.",
+          "expected": {
+            "name": "Karim",
+            "email": "k@example.test"
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "email": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "name",
+              "email"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "name": "Karim",
+            "email": "k@example.test"
+          },
+          "pass": true,
+          "ms": 824.796108999999
+        },
+        {
+          "task": "extract",
+          "split": "holdout",
+          "input": "The repair is complete; payment is pending.",
+          "expected": {
+            "complete": true,
+            "paid": false
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "complete": {
+                "type": "boolean"
+              },
+              "paid": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "complete",
+              "paid"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "complete": true,
+            "paid": false
+          },
+          "pass": true,
+          "ms": 761.3607300000003
+        }
+      ]
+    },
+    {
+      "profile": "quality",
+      "model": "qwen2.5-1.5b",
+      "weightBytes": 1117320736,
+      "coldMs": 3975.2813279999996,
+      "elapsedMs": 116442.442564,
+      "peakRssBytes": 2182135808,
+      "records": [
+        {
+          "task": "generate",
+          "split": "calibration",
+          "input": "What is the capital of Japan? Reply with only the answer.",
+          "expected": "Tokyo",
+          "output": "Tokyo",
+          "pass": true,
+          "ms": 719.2235300000002
+        },
+        {
+          "task": "generate",
+          "split": "calibration",
+          "input": "Calculate 18 minus 7. Reply with only the answer.",
+          "expected": "11",
+          "output": "11",
+          "pass": true,
+          "ms": 867.8184839999994
+        },
+        {
+          "task": "generate",
+          "split": "calibration",
+          "input": "What is the plural of mouse? Reply with only the answer.",
+          "expected": "mice",
+          "output": "The plural of mouse is mice.",
+          "pass": false,
+          "ms": 885.6208080000006
+        },
+        {
+          "task": "generate",
+          "split": "calibration",
+          "input": "Is 23 an even number? Answer yes or no. Reply with only the answer.",
+          "expected": "no",
+          "output": "Yes.",
+          "pass": false,
+          "ms": 839.1931720000011
+        },
+        {
+          "task": "generate",
+          "split": "calibration",
+          "input": "Which is larger, 0.7 or 0.65? Reply with only the answer.",
+          "expected": "0.7",
+          "output": "0.7 is larger than 0.65.",
+          "pass": false,
+          "ms": 1403.4606970000004
+        },
+        {
+          "task": "generate",
+          "split": "calibration",
+          "input": "If a meeting is on Monday and is moved two days later, what day is it? Reply with only the answer.",
+          "expected": "Wednesday",
+          "output": "Thursday",
+          "pass": false,
+          "ms": 947.587587
+        },
+        {
+          "task": "generate",
+          "split": "calibration",
+          "input": "Sort 14, 2, 8 from smallest to largest, separated by commas. Reply with only the answer.",
+          "expected": "2,8,14",
+          "output": "2, 8, 14",
+          "pass": true,
+          "ms": 1302.1719300000004
+        },
+        {
+          "task": "generate",
+          "split": "calibration",
+          "input": "What is 9 multiplied by 8? Reply with only the answer.",
+          "expected": "72",
+          "output": "72",
+          "pass": true,
+          "ms": 1103.0266690000008
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "input": "Order: 4 red mugs for Maya.",
+          "expected": {
+            "quantity": 4,
+            "color": "red",
+            "customer": "Maya"
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "quantity": {
+                "type": "integer"
+              },
+              "color": {
+                "type": "string"
+              },
+              "customer": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "quantity",
+              "color",
+              "customer"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "quantity": 4,
+            "color": "red",
+            "customer": "Maya"
+          },
+          "pass": true,
+          "ms": 2102.555321
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "input": "The flight is delayed, not cancelled.",
+          "expected": {
+            "delayed": true,
+            "cancelled": false
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "delayed": {
+                "type": "boolean"
+              },
+              "cancelled": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "delayed",
+              "cancelled"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "delayed": true,
+            "cancelled": false
+          },
+          "pass": true,
+          "ms": 5215.669229000001
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "input": "Invoice 71 totals 125 dollars.",
+          "expected": {
+            "invoice": 71,
+            "total": 125
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "invoice": {
+                "type": "integer"
+              },
+              "total": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "invoice",
+              "total"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "invoice": 71,
+            "total": 125
+          },
+          "pass": true,
+          "ms": 1478.871737999998
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "input": "The package weighs 8 kilograms and is fragile.",
+          "expected": {
+            "weight": 8,
+            "fragile": true
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "weight": {
+                "type": "integer"
+              },
+              "fragile": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "weight",
+              "fragile"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "weight": 8,
+            "fragile": true
+          },
+          "pass": true,
+          "ms": 1563.4829580000005
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "input": "Meeting with Omar, room 203, at 14:30.",
+          "expected": {
+            "name": "Omar",
+            "room": 203,
+            "time": "14:30"
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "room": {
+                "type": "integer"
+              },
+              "time": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "name",
+              "room",
+              "time"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "name": "Omar",
+            "room": 203,
+            "time": "14:30"
+          },
+          "pass": true,
+          "ms": 51115.797554000004
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "input": "Membership: basic. Auto-renewal disabled.",
+          "expected": {
+            "plan": "basic",
+            "autoRenew": false
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "plan": {
+                "type": "string"
+              },
+              "autoRenew": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "plan",
+              "autoRenew"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "plan": "basic",
+            "autoRenew": false
+          },
+          "pass": true,
+          "ms": 16408.713202999992
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "input": "Destination: Lisbon. Passengers: 3.",
+          "expected": {
+            "destination": "Lisbon",
+            "passengers": 3
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "destination": {
+                "type": "string"
+              },
+              "passengers": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "destination",
+              "passengers"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "destination": "Lisbon",
+            "passengers": 3
+          },
+          "pass": true,
+          "ms": 6173.904777999996
+        },
+        {
+          "task": "extract",
+          "split": "calibration",
+          "input": "Ticket ID 99. Status: unresolved.",
+          "expected": {
+            "id": 99,
+            "status": "unresolved"
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "integer"
+              },
+              "status": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "status"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "id": 99,
+            "status": "unresolved"
+          },
+          "pass": true,
+          "ms": 1786.4194759999955
+        },
+        {
+          "task": "generate",
+          "split": "holdout",
+          "input": "What is the capital of Canada? Reply with only the answer.",
+          "expected": "Ottawa",
+          "output": "The capital of Canada is Ottawa.",
+          "pass": false,
+          "ms": 1252.498225999996
+        },
+        {
+          "task": "generate",
+          "split": "holdout",
+          "input": "Calculate 36 divided by 4. Reply with only the answer.",
+          "expected": "9",
+          "output": "9",
+          "pass": true,
+          "ms": 1332.5225600000122
+        },
+        {
+          "task": "generate",
+          "split": "holdout",
+          "input": "What is the past tense of go? Reply with only the answer.",
+          "expected": "went",
+          "output": "The past tense of go is went.",
+          "pass": false,
+          "ms": 2284.046609000012
+        },
+        {
+          "task": "generate",
+          "split": "holdout",
+          "input": "If every triangle has three sides, does a triangle have four sides? Answer yes or no. Reply with only the answer.",
+          "expected": "no",
+          "output": "No.",
+          "pass": true,
+          "ms": 1353.0161200000002
+        },
+        {
+          "task": "generate",
+          "split": "holdout",
+          "input": "Which is smaller, 0.09 or 0.1? Reply with only the answer.",
+          "expected": "0.09",
+          "output": "0.09 is smaller.",
+          "pass": false,
+          "ms": 1170.2846430000063
+        },
+        {
+          "task": "generate",
+          "split": "holdout",
+          "input": "What day comes immediately before Thursday? Reply with only the answer.",
+          "expected": "Wednesday",
+          "output": "Wednesday",
+          "pass": true,
+          "ms": 985.8741090000112
+        },
+        {
+          "task": "extract",
+          "split": "holdout",
+          "input": "Purchase: 12 green pens for Lina.",
+          "expected": {
+            "quantity": 12,
+            "color": "green",
+            "customer": "Lina"
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "quantity": {
+                "type": "integer"
+              },
+              "color": {
+                "type": "string"
+              },
+              "customer": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "quantity",
+              "color",
+              "customer"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "quantity": 12,
+            "color": "green",
+            "customer": "Lina"
+          },
+          "pass": true,
+          "ms": 1784.2565540000069
+        },
+        {
+          "task": "extract",
+          "split": "holdout",
+          "input": "The parcel was delivered; signature not required.",
+          "expected": {
+            "delivered": true,
+            "signatureRequired": false
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "delivered": {
+                "type": "boolean"
+              },
+              "signatureRequired": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "delivered",
+              "signatureRequired"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "delivered": true,
+            "signatureRequired": false
+          },
+          "pass": true,
+          "ms": 1141.355991999997
+        },
+        {
+          "task": "extract",
+          "split": "holdout",
+          "input": "Receipt 48, total 93 dollars.",
+          "expected": {
+            "receipt": 48,
+            "total": 93
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "receipt": {
+                "type": "integer"
+              },
+              "total": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "receipt",
+              "total"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "receipt": 48,
+            "total": 93
+          },
+          "pass": true,
+          "ms": 1552.4608940000035
+        },
+        {
+          "task": "extract",
+          "split": "holdout",
+          "input": "Room 12 is occupied by two guests.",
+          "expected": {
+            "room": 12,
+            "guests": 2
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "room": {
+                "type": "integer"
+              },
+              "guests": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "room",
+              "guests"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "room": 12,
+            "guests": 2
+          },
+          "pass": true,
+          "ms": 1348.5613299999968
+        },
+        {
+          "task": "extract",
+          "split": "holdout",
+          "input": "Name: Karim. Email: k@example.test.",
+          "expected": {
+            "name": "Karim",
+            "email": "k@example.test"
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "email": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "name",
+              "email"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "name": "Karim",
+            "email": "k@example.test"
+          },
+          "pass": true,
+          "ms": 1476.161076999997
+        },
+        {
+          "task": "extract",
+          "split": "holdout",
+          "input": "The repair is complete; payment is pending.",
+          "expected": {
+            "complete": true,
+            "paid": false
+          },
+          "schema": {
+            "type": "object",
+            "properties": {
+              "complete": {
+                "type": "boolean"
+              },
+              "paid": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "complete",
+              "paid"
+            ],
+            "additionalProperties": false
+          },
+          "output": {
+            "complete": true,
+            "paid": false
+          },
+          "pass": true,
+          "ms": 1342.9104439999937
+        }
+      ]
+    }
+  ]
+}

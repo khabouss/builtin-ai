@@ -1,0 +1,51 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> local-ai@0.8.0 test
+> npm run build && node --test test/*.test.mjs
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> local-ai@0.8.0 build
+> tsc -p tsconfig.json
+
+✔ gguf shared download: first caller cancellation does not cancel other waiter (17.86686ms)
+✔ gguf shared download: last cancellation aborts transport; new caller can retry (4.883097ms)
+✔ onnx shared download: first caller cancellation does not cancel other waiter (7.00126ms)
+✔ onnx shared download: last cancellation aborts transport; new caller can retry (6.296444ms)
+✔ GGUF oversized response stops before publishing a file (5.762655ms)
+✔ routes all specialized tasks and preserves SDK return shapes (12.105287ms)
+✔ structured extraction, explicit tool invocation, invalid schema result rejected (36.124968ms)
+✔ chat history, plugin registration and runtime switching (2.679665ms)
+✔ WAV encode/decode and resampling (0.850254ms)
+✔ loopback OpenAI subset: auth, embeddings, chat, SSE, unsupported requests (56.268358ms)
+✔ task-only API uses specialized translation and summary, never LLM fallback (2.203391ms)
+✔ queue bounded, queued cancellation resolves before active job, FIFO and close drain (15.565112ms)
+✔ zero-wait queue can be reused immediately after success or failure (3.278221ms)
+✔ HTTP rejects unsafe host, browser origin, content type, bad JSON, oversized fixed/chunked body (58.817839ms)
+✔ HTTP returns overload promptly and deadline even for non-cooperative backend; recovers (169.43599ms)
+✔ HTTP forwards true finish reason and usage; stream reports length, close idempotent (13.679726ms)
+✔ HTTP disconnect aborts active request (5.304218ms)
+✔ active non-cooperative SDK backend discards results after cancellation (1.394559ms)
+✔ slow HTTP streaming client cannot accumulate unlimited pending writes (28.021886ms)
+✔ Florence-2 is explicit, pinned q4 only and not routed to unrelated tasks (0.681592ms)
+✔ CPU-oriented model selection (1.363794ms)
+✔ offline cache never downloads (13.936807ms)
+✔ SDK passes requests to the backend and streams chunks (6.619509ms)
+✔ concurrent requests are serialized; failure does not poison the queue (39.591476ms)
+✔ stream propagates backend failure (2.286106ms)
+✔ model download caches atomically and deduplicates (14.766034ms)
+✔ pinned model SHA-256 rejects altered downloads and cached files (8.020422ms)
+✔ verified store pins revision, deduplicates downloads and verifies both hash algorithms (30.372818ms)
+✔ corrupted downloads fail closed and leave no partial weights (7.222001ms)
+✔ offline legacy migration verifies old files before copying (12.609433ms)
+✔ oversized assets and path traversal are rejected (5.420692ms)
+✔ unknown models require explicit trust and invalid threads are rejected (2.51628ms)
+✔ translation routing promotes only measured language pairs (0.237837ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 463.831767

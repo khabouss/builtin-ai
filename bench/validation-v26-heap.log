@@ -1,0 +1,132 @@
+{
+  count: 100,
+  dimension: 384,
+  limit: 1,
+  queries: 60,
+  exactParity: 60,
+  oldMeanMs: 0.1935454000000007,
+  newMeanMs: 0.18053178333333478,
+  oldMedianMs: 0.1589890000000196,
+  newMedianMs: 0.1094760000000008
+}
+{
+  count: 100,
+  dimension: 384,
+  limit: 5,
+  queries: 60,
+  exactParity: 60,
+  oldMeanMs: 0.19782778333333179,
+  newMeanMs: 0.17442436666666813,
+  oldMedianMs: 0.1387499999999875,
+  newMedianMs: 0.21349600000002056
+}
+{
+  count: 100,
+  dimension: 384,
+  limit: 100,
+  queries: 60,
+  exactParity: 60,
+  oldMeanMs: 0.1629798499999988,
+  newMeanMs: 0.1441190833333304,
+  oldMedianMs: 0.12378599999999551,
+  newMedianMs: 0.11452300000001969
+}
+{
+  count: 1000,
+  dimension: 384,
+  limit: 1,
+  queries: 60,
+  exactParity: 60,
+  oldMeanMs: 1.3249107000000047,
+  newMeanMs: 0.6072551166666671,
+  oldMedianMs: 1.1904010000000653,
+  newMedianMs: 0.5252709999999752
+}
+{
+  count: 1000,
+  dimension: 384,
+  limit: 5,
+  queries: 60,
+  exactParity: 60,
+  oldMeanMs: 1.2429724500000021,
+  newMeanMs: 0.5713922499999986,
+  oldMedianMs: 1.1817290000000185,
+  newMedianMs: 0.5307269999999562
+}
+{
+  count: 1000,
+  dimension: 384,
+  limit: 100,
+  queries: 60,
+  exactParity: 60,
+  oldMeanMs: 1.8528965000000028,
+  newMeanMs: 0.8546790499999929,
+  oldMedianMs: 1.205989000000045,
+  newMedianMs: 0.5833930000000009
+}
+{
+  count: 5000,
+  dimension: 384,
+  limit: 1,
+  queries: 60,
+  exactParity: 60,
+  oldMeanMs: 8.495093799999996,
+  newMeanMs: 3.2278489500000207,
+  oldMedianMs: 6.907542999999805,
+  newMedianMs: 3.089279999999917
+}
+{
+  count: 5000,
+  dimension: 384,
+  limit: 5,
+  queries: 60,
+  exactParity: 60,
+  oldMeanMs: 7.2970791999999545,
+  newMeanMs: 3.5596620666666543,
+  oldMedianMs: 6.639691999999741,
+  newMedianMs: 3.1911320000003798
+}
+{
+  count: 5000,
+  dimension: 384,
+  limit: 100,
+  queries: 60,
+  exactParity: 60,
+  oldMeanMs: 7.283351433333337,
+  newMeanMs: 4.628199300000044,
+  oldMedianMs: 6.928482000000258,
+  newMedianMs: 3.358821000000262
+}
+{
+  count: 10000,
+  dimension: 384,
+  limit: 1,
+  queries: 60,
+  exactParity: 60,
+  oldMeanMs: 20.009655633333328,
+  newMeanMs: 8.736719966666639,
+  oldMedianMs: 17.824754000000212,
+  newMedianMs: 7.9953080000004775
+}
+{
+  count: 10000,
+  dimension: 384,
+  limit: 5,
+  queries: 60,
+  exactParity: 60,
+  oldMeanMs: 19.978058183333086,
+  newMeanMs: 9.034258133333273,
+  oldMedianMs: 19.108925999998974,
+  newMedianMs: 8.86993799999982
+}
+{
+  count: 10000,
+  dimension: 384,
+  limit: 100,
+  queries: 60,
+  exactParity: 60,
+  oldMeanMs: 20.483861649999746,
+  newMeanMs: 9.439720633333309,
+  oldMedianMs: 19.960283000000345,
+  newMedianMs: 8.860074000000168
+}

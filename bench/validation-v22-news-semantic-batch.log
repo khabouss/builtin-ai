@@ -1,0 +1,19 @@
+{
+  domain: 'news',
+  mode: 'semantic-batch',
+  model: 'Xenova/all-MiniLM-L6-v2',
+  revision: '751bff37182d3f1213fa05d7196b954e230abad9',
+  modelBytes: 23685047,
+  threads: 2,
+  batchSize: 8,
+  node: 'v24.24.0',
+  platform: 'linux',
+  arch: 'x64',
+  warmupMs: 403.83963600000004,
+  rssStart: 48926720,
+  rssMaxSampled: 262815744,
+  correct: 69,
+  total: 100,
+  errors: 0,
+  meanMsPerExample: 13.495528449999993
+}

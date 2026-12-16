@@ -1,0 +1,19 @@
+{
+  domain: 'news',
+  mode: 'nli',
+  model: 'Xenova/nli-deberta-v3-xsmall',
+  revision: '2a4f614a701367a02d51389039afc998faeda637',
+  modelBytes: 95904560,
+  threads: 2,
+  batchSize: 1,
+  node: 'v24.24.0',
+  platform: 'linux',
+  arch: 'x64',
+  warmupMs: 1885.702017,
+  rssStart: 48885760,
+  rssMaxSampled: 667377664,
+  correct: 54,
+  total: 100,
+  errors: 0,
+  meanMsPerExample: 92.87342636000002
+}

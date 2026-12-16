@@ -1,0 +1,5 @@
+1 observed [1] cold_ms 2324.39 warm_median_ms 771.61 warm_min/max 745.17 928.45
+2 observed [2] cold_ms 1782.96 warm_median_ms 461.97 warm_min/max 449.2 543.88
+4 observed [4] cold_ms 1585.87 warm_median_ms 278.69 warm_min/max 266.05 300.42
+default observed [4] cold_ms 1604.17 warm_median_ms 270.63 warm_min/max 257.66 337.14
+Verified 48 native responses and paired order

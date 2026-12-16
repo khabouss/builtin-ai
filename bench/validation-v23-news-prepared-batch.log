@@ -1,0 +1,21 @@
+{
+  domain: 'news',
+  mode: 'prepared-batch',
+  model: 'Xenova/all-MiniLM-L6-v2',
+  revision: '751bff37182d3f1213fa05d7196b954e230abad9',
+  threads: 2,
+  batchSize: 8,
+  node: 'v24.24.0',
+  platform: 'linux',
+  arch: 'x64',
+  modelWarmupMs: 336.699215,
+  prepareMs: 12.694397000000038,
+  queryWarmupMs: 4.659310000000005,
+  maxSampledRss: 216457216,
+  correct: 75,
+  total: 100,
+  errors: 0,
+  meanMsPerExample: 8.69624418000001,
+  meanMsWithPreparation: 8.82318815000001,
+  repeatMaxScoreDelta: 0
+}

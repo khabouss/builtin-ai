@@ -1,0 +1,19 @@
+{
+  domain: 'sentiment',
+  mode: 'semantic-batch',
+  model: 'Xenova/all-MiniLM-L6-v2',
+  revision: '751bff37182d3f1213fa05d7196b954e230abad9',
+  modelBytes: 23685047,
+  threads: 2,
+  batchSize: 8,
+  node: 'v24.24.0',
+  platform: 'linux',
+  arch: 'x64',
+  warmupMs: 324.935599,
+  rssStart: 48369664,
+  rssMaxSampled: 190291968,
+  correct: 72,
+  total: 100,
+  errors: 0,
+  meanMsPerExample: 3.5240246100000037
+}

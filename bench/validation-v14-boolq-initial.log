@@ -1,0 +1,40 @@
+fast 11 true "No." 
+fast 37 true "Yes." 
+fast 111 true "Yes." 
+fast 292 true "Yes." 
+fast 296 true "Yes." 
+fast 542 true "Yes." 
+fast 663 true "Yes." 
+fast 705 false "Yes." 
+fast 810 false "No." 
+fast 949 true "Yes." 
+fast 1087 true "No." 
+fast 1125 false "Yes." 
+fast 1254 true "Yes." 
+fast 1405 true "No." 
+fast 1564 false "No." 
+fast 1853 true "No." 
+fast 1990 false "Yes." 
+fast 1997 true "No" 
+fast 2122 false "No." 
+fast 2367 false "Yes." 
+fast 2489 true "Yes." 
+fast 2603 false "No." 
+fast 2666 true "Yes." 
+fast 2766 false "No" 
+file:///workspace/scratch/758bbf1fa28e/local-ai/bench/boolq.mjs:23
+  if(!await ai.store.cached(ai.model))throw Error('Verified model missing '+ai.model.id)
+                                            ^
+
+Error: Verified model missing qwen2.5-1.5b
+    at file:///workspace/scratch/758bbf1fa28e/local-ai/bench/boolq.mjs:23:45
+
+Node.js v24.24.0
+file:///workspace/scratch/758bbf1fa28e/local-ai/bench/boolq.mjs:45
+  if(r.status!==0)throw Error('Benchmark child failed '+p+' '+(r.error??r.signal??r.status)+'; partial JSONL retained')
+                        ^
+
+Error: Benchmark child failed quality 1; partial JSONL retained
+    at file:///workspace/scratch/758bbf1fa28e/local-ai/bench/boolq.mjs:45:25
+
+Node.js v24.24.0

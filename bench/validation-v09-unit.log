@@ -1,0 +1,63 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> local-ai@0.9.0 test
+> npm run build && node --test test/*.test.mjs
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> local-ai@0.9.0 build
+> tsc -p tsconfig.json
+
+✔ gguf shared download: first caller cancellation does not cancel other waiter (44.502646ms)
+✔ gguf shared download: last cancellation aborts transport; new caller can retry (19.973763ms)
+✔ onnx shared download: first caller cancellation does not cancel other waiter (12.050562ms)
+✔ onnx shared download: last cancellation aborts transport; new caller can retry (19.040857ms)
+✔ GGUF oversized response stops before publishing a file (8.591794ms)
+✔ routes all specialized tasks and preserves SDK return shapes (20.510867ms)
+✔ structured extraction, explicit tool invocation, invalid schema result rejected (106.95437ms)
+✔ chat history, plugin registration and runtime switching (28.148434ms)
+✔ WAV encode/decode and resampling (0.924853ms)
+✔ loopback OpenAI subset: auth, embeddings, chat, SSE, unsupported requests (139.614379ms)
+✔ task-only API uses specialized translation and summary, never LLM fallback (2.306409ms)
+✔ queue bounded, queued cancellation resolves before active job, FIFO and close drain (24.670768ms)
+✔ zero-wait queue can be reused immediately after success or failure (7.036084ms)
+✔ HTTP rejects unsafe host, browser origin, content type, bad JSON, oversized fixed/chunked body (185.766907ms)
+✔ HTTP returns overload promptly and deadline even for non-cooperative backend; recovers (220.216791ms)
+✔ HTTP forwards true finish reason and usage; stream reports length, close idempotent (27.604699ms)
+✔ HTTP disconnect aborts active request (11.667785ms)
+✔ active non-cooperative SDK backend discards results after cancellation (1.790292ms)
+✔ slow HTTP streaming client cannot accumulate unlimited pending writes (92.404077ms)
+✔ Florence-2 is explicit, pinned q4 only and not routed to unrelated tasks (0.948266ms)
+✔ CPU-oriented model selection (1.60835ms)
+✔ offline cache never downloads (32.776034ms)
+✔ SDK passes requests to the backend and streams chunks (12.35903ms)
+✔ concurrent requests are serialized; failure does not poison the queue (59.991358ms)
+✔ stream propagates backend failure (3.663558ms)
+✔ model download caches atomically and deduplicates (22.265248ms)
+✔ pinned model SHA-256 rejects altered downloads and cached files (17.772988ms)
+✔ chunk offsets preserve source and do not split Unicode surrogate pairs (4.942638ms)
+✔ cosine retrieval, deterministic ties, thresholds, source titles and offsets (1.854484ms)
+✔ update replaces all old chunks, delete by document, empty index needs no embedder (0.469483ms)
+✔ persistence round trip, mismatched embedding identity and chunk config rejected (44.377074ms)
+✔ corrupt index rejects malformed dimensions, offsets, duplicate entries, unsupported version (28.342448ms)
+✔ invalid or failed embeddings cannot mutate existing index (0.583606ms)
+✔ upsert commits atomically across batches and queued mutation order; abort discards changes (0.358403ms)
+✔ capacity checks and pathological overlap fail before model calls (4.966936ms)
+✔ SDK built-in identity and explicit custom task embedding identity (1.081571ms)
+✔ atomic replacement can persist a second committed snapshot and an empty snapshot (7.177168ms)
+✔ oversize snapshot is rejected before parse or embedding (1.516631ms)
+✔ search rejects mismatched embedding dimension and cancellation (0.346636ms)
+✔ verified store pins revision, deduplicates downloads and verifies both hash algorithms (103.874978ms)
+✔ corrupted downloads fail closed and leave no partial weights (20.691111ms)
+✔ offline legacy migration verifies old files before copying (83.41545ms)
+✔ oversized assets and path traversal are rejected (4.016012ms)
+✔ unknown models require explicit trust and invalid threads are rejected (13.733525ms)
+✔ translation routing promotes only measured language pairs (0.392135ms)
+ℹ tests 45
+ℹ suites 0
+ℹ pass 45
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1033.390261

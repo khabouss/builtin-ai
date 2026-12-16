@@ -1,0 +1,2623 @@
+{
+  "summary": {
+    "domain": "news",
+    "mode": "nli",
+    "model": "Xenova/nli-deberta-v3-xsmall",
+    "revision": "2a4f614a701367a02d51389039afc998faeda637",
+    "modelBytes": 95904560,
+    "threads": 2,
+    "batchSize": 1,
+    "node": "v24.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "warmupMs": 1885.702017,
+    "rssStart": 48885760,
+    "rssMaxSampled": 667377664,
+    "correct": 54,
+    "total": 100,
+    "errors": 0,
+    "meanMsPerExample": 92.87342636000002
+  },
+  "rows": [
+    {
+      "index": 49,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.6619862588301432
+        },
+        {
+          "label": "world",
+          "score": 0.1976441056308089
+        },
+        {
+          "label": "business",
+          "score": 0.10341645420683791
+        },
+        {
+          "label": "science and technology",
+          "score": 0.03695318133221
+        }
+      ],
+      "error": null,
+      "batch": 0,
+      "batchSize": 1,
+      "batchMs": 79.34327300000018
+    },
+    {
+      "index": 64,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.5734854646724122
+        },
+        {
+          "label": "business",
+          "score": 0.27501679715275396
+        },
+        {
+          "label": "science and technology",
+          "score": 0.11991526920200912
+        },
+        {
+          "label": "sports",
+          "score": 0.0315824689728248
+        }
+      ],
+      "error": null,
+      "batch": 1,
+      "batchSize": 1,
+      "batchMs": 92.8428829999998
+    },
+    {
+      "index": 75,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.3664725400957012
+        },
+        {
+          "label": "world",
+          "score": 0.3372885678301326
+        },
+        {
+          "label": "business",
+          "score": 0.28680544151040893
+        },
+        {
+          "label": "science and technology",
+          "score": 0.009433450563757264
+        }
+      ],
+      "error": null,
+      "batch": 2,
+      "batchSize": 1,
+      "batchMs": 85.18119700000034
+    },
+    {
+      "index": 112,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.5425961932951092
+        },
+        {
+          "label": "world",
+          "score": 0.32996685856482205
+        },
+        {
+          "label": "science and technology",
+          "score": 0.10512220557958164
+        },
+        {
+          "label": "sports",
+          "score": 0.022314742560487037
+        }
+      ],
+      "error": null,
+      "batch": 3,
+      "batchSize": 1,
+      "batchMs": 70.99659400000019
+    },
+    {
+      "index": 174,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.39441771672730924
+        },
+        {
+          "label": "business",
+          "score": 0.3534259057199339
+        },
+        {
+          "label": "science and technology",
+          "score": 0.1870260903810935
+        },
+        {
+          "label": "sports",
+          "score": 0.06513028717166341
+        }
+      ],
+      "error": null,
+      "batch": 4,
+      "batchSize": 1,
+      "batchMs": 95.99524799999972
+    },
+    {
+      "index": 560,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.5007910847453617
+        },
+        {
+          "label": "business",
+          "score": 0.407285948402562
+        },
+        {
+          "label": "science and technology",
+          "score": 0.05398844266070688
+        },
+        {
+          "label": "sports",
+          "score": 0.03793452419136932
+        }
+      ],
+      "error": null,
+      "batch": 5,
+      "batchSize": 1,
+      "batchMs": 78.87761499999988
+    },
+    {
+      "index": 578,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.7294932835821344
+        },
+        {
+          "label": "business",
+          "score": 0.13687728891504333
+        },
+        {
+          "label": "science and technology",
+          "score": 0.0862503580408067
+        },
+        {
+          "label": "sports",
+          "score": 0.04737906946201553
+        }
+      ],
+      "error": null,
+      "batch": 6,
+      "batchSize": 1,
+      "batchMs": 72.86778099999992
+    },
+    {
+      "index": 653,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.7043484875594366
+        },
+        {
+          "label": "business",
+          "score": 0.2566058847441004
+        },
+        {
+          "label": "science and technology",
+          "score": 0.020237771243361628
+        },
+        {
+          "label": "sports",
+          "score": 0.018807856453101436
+        }
+      ],
+      "error": null,
+      "batch": 7,
+      "batchSize": 1,
+      "batchMs": 102.64618199999995
+    },
+    {
+      "index": 712,
+      "expected": "business",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.49703339270959157
+        },
+        {
+          "label": "business",
+          "score": 0.4084632373166058
+        },
+        {
+          "label": "sports",
+          "score": 0.06055152656064245
+        },
+        {
+          "label": "science and technology",
+          "score": 0.03395184341316036
+        }
+      ],
+      "error": null,
+      "batch": 8,
+      "batchSize": 1,
+      "batchMs": 117.19338400000015
+    },
+    {
+      "index": 882,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.7282619175127224
+        },
+        {
+          "label": "business",
+          "score": 0.20808105858439827
+        },
+        {
+          "label": "sports",
+          "score": 0.03621103628208775
+        },
+        {
+          "label": "science and technology",
+          "score": 0.02744598762079157
+        }
+      ],
+      "error": null,
+      "batch": 9,
+      "batchSize": 1,
+      "batchMs": 141.01020299999982
+    },
+    {
+      "index": 1048,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.8165231495524168
+        },
+        {
+          "label": "world",
+          "score": 0.12081736076867262
+        },
+        {
+          "label": "business",
+          "score": 0.05797063450003528
+        },
+        {
+          "label": "science and technology",
+          "score": 0.004688855178875274
+        }
+      ],
+      "error": null,
+      "batch": 10,
+      "batchSize": 1,
+      "batchMs": 129.79459899999983
+    },
+    {
+      "index": 1183,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.4845962429843343
+        },
+        {
+          "label": "business",
+          "score": 0.3816100595808269
+        },
+        {
+          "label": "science and technology",
+          "score": 0.08140560811686427
+        },
+        {
+          "label": "sports",
+          "score": 0.052388089317974604
+        }
+      ],
+      "error": null,
+      "batch": 11,
+      "batchSize": 1,
+      "batchMs": 106.64039500000035
+    },
+    {
+      "index": 1223,
+      "expected": "business",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.45123579990576085
+        },
+        {
+          "label": "world",
+          "score": 0.4222252621182949
+        },
+        {
+          "label": "science and technology",
+          "score": 0.08720058166964453
+        },
+        {
+          "label": "sports",
+          "score": 0.03933835630629981
+        }
+      ],
+      "error": null,
+      "batch": 12,
+      "batchSize": 1,
+      "batchMs": 136.2528699999998
+    },
+    {
+      "index": 1230,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.28319311668766484
+        },
+        {
+          "label": "business",
+          "score": 0.2554394420224913
+        },
+        {
+          "label": "science and technology",
+          "score": 0.24634144473201763
+        },
+        {
+          "label": "sports",
+          "score": 0.21502599655782625
+        }
+      ],
+      "error": null,
+      "batch": 13,
+      "batchSize": 1,
+      "batchMs": 403.9440920000002
+    },
+    {
+      "index": 1315,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.6716125218441406
+        },
+        {
+          "label": "world",
+          "score": 0.21426361383972906
+        },
+        {
+          "label": "science and technology",
+          "score": 0.10098109881849035
+        },
+        {
+          "label": "sports",
+          "score": 0.013142765497640072
+        }
+      ],
+      "error": null,
+      "batch": 14,
+      "batchSize": 1,
+      "batchMs": 81.37366500000007
+    },
+    {
+      "index": 1318,
+      "expected": "business",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.5540983077832937
+        },
+        {
+          "label": "business",
+          "score": 0.30926625826874393
+        },
+        {
+          "label": "sports",
+          "score": 0.07390985338204409
+        },
+        {
+          "label": "science and technology",
+          "score": 0.0627255805659182
+        }
+      ],
+      "error": null,
+      "batch": 15,
+      "batchSize": 1,
+      "batchMs": 92.21408100000008
+    },
+    {
+      "index": 1345,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.5287900434389577
+        },
+        {
+          "label": "world",
+          "score": 0.3891986541836052
+        },
+        {
+          "label": "science and technology",
+          "score": 0.06517573321609922
+        },
+        {
+          "label": "sports",
+          "score": 0.016835569161337795
+        }
+      ],
+      "error": null,
+      "batch": 16,
+      "batchSize": 1,
+      "batchMs": 89.59465899999987
+    },
+    {
+      "index": 1419,
+      "expected": "business",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.4181173799516828
+        },
+        {
+          "label": "business",
+          "score": 0.41473618664334044
+        },
+        {
+          "label": "sports",
+          "score": 0.10523756648801662
+        },
+        {
+          "label": "science and technology",
+          "score": 0.06190886691696006
+        }
+      ],
+      "error": null,
+      "batch": 17,
+      "batchSize": 1,
+      "batchMs": 82.37094300000035
+    },
+    {
+      "index": 1480,
+      "expected": "business",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.46231271825903836
+        },
+        {
+          "label": "business",
+          "score": 0.45703675654346754
+        },
+        {
+          "label": "sports",
+          "score": 0.06377407832576053
+        },
+        {
+          "label": "science and technology",
+          "score": 0.0168764468717335
+        }
+      ],
+      "error": null,
+      "batch": 18,
+      "batchSize": 1,
+      "batchMs": 81.19357599999967
+    },
+    {
+      "index": 1566,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.6573993172526049
+        },
+        {
+          "label": "world",
+          "score": 0.19765474447392226
+        },
+        {
+          "label": "business",
+          "score": 0.0996373990641545
+        },
+        {
+          "label": "science and technology",
+          "score": 0.04530853920931825
+        }
+      ],
+      "error": null,
+      "batch": 19,
+      "batchSize": 1,
+      "batchMs": 68.38946399999986
+    },
+    {
+      "index": 1589,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.745718993536227
+        },
+        {
+          "label": "business",
+          "score": 0.1616808055334506
+        },
+        {
+          "label": "science and technology",
+          "score": 0.061879335102360454
+        },
+        {
+          "label": "sports",
+          "score": 0.030720865827961904
+        }
+      ],
+      "error": null,
+      "batch": 20,
+      "batchSize": 1,
+      "batchMs": 92.38299000000006
+    },
+    {
+      "index": 1614,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.9724296804688939
+        },
+        {
+          "label": "world",
+          "score": 0.01836755347078195
+        },
+        {
+          "label": "business",
+          "score": 0.007152189259975115
+        },
+        {
+          "label": "science and technology",
+          "score": 0.0020505768003489197
+        }
+      ],
+      "error": null,
+      "batch": 21,
+      "batchSize": 1,
+      "batchMs": 67.34087199999976
+    },
+    {
+      "index": 1700,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.4567296989228039
+        },
+        {
+          "label": "science and technology",
+          "score": 0.36933380208047933
+        },
+        {
+          "label": "business",
+          "score": 0.144685705280674
+        },
+        {
+          "label": "sports",
+          "score": 0.029250793716042563
+        }
+      ],
+      "error": null,
+      "batch": 22,
+      "batchSize": 1,
+      "batchMs": 113.3751000000002
+    },
+    {
+      "index": 1705,
+      "expected": "business",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.6040025086384972
+        },
+        {
+          "label": "business",
+          "score": 0.35697165493823263
+        },
+        {
+          "label": "science and technology",
+          "score": 0.026228010722885563
+        },
+        {
+          "label": "sports",
+          "score": 0.012797825700384582
+        }
+      ],
+      "error": null,
+      "batch": 23,
+      "batchSize": 1,
+      "batchMs": 68.14947800000027
+    },
+    {
+      "index": 1790,
+      "expected": "business",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.5560122589591576
+        },
+        {
+          "label": "world",
+          "score": 0.3570877661789813
+        },
+        {
+          "label": "sports",
+          "score": 0.047694996273908295
+        },
+        {
+          "label": "science and technology",
+          "score": 0.03920497858795283
+        }
+      ],
+      "error": null,
+      "batch": 24,
+      "batchSize": 1,
+      "batchMs": 85.52629799999977
+    },
+    {
+      "index": 1862,
+      "expected": "business",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.5569784783726666
+        },
+        {
+          "label": "world",
+          "score": 0.380866507847431
+        },
+        {
+          "label": "sports",
+          "score": 0.046897553291838444
+        },
+        {
+          "label": "science and technology",
+          "score": 0.015257460488063928
+        }
+      ],
+      "error": null,
+      "batch": 25,
+      "batchSize": 1,
+      "batchMs": 82.9772640000001
+    },
+    {
+      "index": 1863,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.37341593648835625
+        },
+        {
+          "label": "business",
+          "score": 0.2983116093964011
+        },
+        {
+          "label": "science and technology",
+          "score": 0.20892584890518673
+        },
+        {
+          "label": "sports",
+          "score": 0.11934660521005586
+        }
+      ],
+      "error": null,
+      "batch": 26,
+      "batchSize": 1,
+      "batchMs": 87.91602700000021
+    },
+    {
+      "index": 1909,
+      "expected": "world",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.5928507370650866
+        },
+        {
+          "label": "world",
+          "score": 0.3697948613303801
+        },
+        {
+          "label": "sports",
+          "score": 0.02591413186644957
+        },
+        {
+          "label": "science and technology",
+          "score": 0.011440269738083658
+        }
+      ],
+      "error": null,
+      "batch": 27,
+      "batchSize": 1,
+      "batchMs": 97.53457200000048
+    },
+    {
+      "index": 1936,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.6022079779982398
+        },
+        {
+          "label": "business",
+          "score": 0.15331009629141013
+        },
+        {
+          "label": "science and technology",
+          "score": 0.1281658559880975
+        },
+        {
+          "label": "sports",
+          "score": 0.1163160697222526
+        }
+      ],
+      "error": null,
+      "batch": 28,
+      "batchSize": 1,
+      "batchMs": 65.53813300000002
+    },
+    {
+      "index": 1954,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.40213463015599227
+        },
+        {
+          "label": "business",
+          "score": 0.36329221328981687
+        },
+        {
+          "label": "science and technology",
+          "score": 0.18040066219340578
+        },
+        {
+          "label": "sports",
+          "score": 0.054172494360785035
+        }
+      ],
+      "error": null,
+      "batch": 29,
+      "batchSize": 1,
+      "batchMs": 75.61903400000028
+    },
+    {
+      "index": 2101,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.5145272644821051
+        },
+        {
+          "label": "business",
+          "score": 0.22770622777029825
+        },
+        {
+          "label": "science and technology",
+          "score": 0.20157581024937626
+        },
+        {
+          "label": "sports",
+          "score": 0.05619069749822041
+        }
+      ],
+      "error": null,
+      "batch": 30,
+      "batchSize": 1,
+      "batchMs": 100.16998299999977
+    },
+    {
+      "index": 2183,
+      "expected": "world",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.5765396360795491
+        },
+        {
+          "label": "world",
+          "score": 0.4032122014244459
+        },
+        {
+          "label": "sports",
+          "score": 0.012734587353734011
+        },
+        {
+          "label": "science and technology",
+          "score": 0.00751357514227104
+        }
+      ],
+      "error": null,
+      "batch": 31,
+      "batchSize": 1,
+      "batchMs": 225.46533100000033
+    },
+    {
+      "index": 2253,
+      "expected": "business",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.39297450721496124
+        },
+        {
+          "label": "business",
+          "score": 0.35466666665496527
+        },
+        {
+          "label": "science and technology",
+          "score": 0.2020527683518616
+        },
+        {
+          "label": "sports",
+          "score": 0.0503060577782119
+        }
+      ],
+      "error": null,
+      "batch": 32,
+      "batchSize": 1,
+      "batchMs": 67.07487899999978
+    },
+    {
+      "index": 2267,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.7886167594299054
+        },
+        {
+          "label": "world",
+          "score": 0.13116209904506465
+        },
+        {
+          "label": "business",
+          "score": 0.06553064351516777
+        },
+        {
+          "label": "science and technology",
+          "score": 0.014690498009862206
+        }
+      ],
+      "error": null,
+      "batch": 33,
+      "batchSize": 1,
+      "batchMs": 76.047235
+    },
+    {
+      "index": 2395,
+      "expected": "business",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.5456160533585321
+        },
+        {
+          "label": "business",
+          "score": 0.38934245487332564
+        },
+        {
+          "label": "science and technology",
+          "score": 0.04333002443165673
+        },
+        {
+          "label": "sports",
+          "score": 0.021711467336485445
+        }
+      ],
+      "error": null,
+      "batch": 34,
+      "batchSize": 1,
+      "batchMs": 94.70811799999956
+    },
+    {
+      "index": 2406,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.60547488905697
+        },
+        {
+          "label": "business",
+          "score": 0.3158963292854238
+        },
+        {
+          "label": "sports",
+          "score": 0.04903830891394319
+        },
+        {
+          "label": "science and technology",
+          "score": 0.029590472743662978
+        }
+      ],
+      "error": null,
+      "batch": 35,
+      "batchSize": 1,
+      "batchMs": 88.11443899999995
+    },
+    {
+      "index": 2408,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.524153348617969
+        },
+        {
+          "label": "business",
+          "score": 0.2662001632490757
+        },
+        {
+          "label": "science and technology",
+          "score": 0.15746247096350438
+        },
+        {
+          "label": "sports",
+          "score": 0.05218401716945075
+        }
+      ],
+      "error": null,
+      "batch": 36,
+      "batchSize": 1,
+      "batchMs": 74.2042249999995
+    },
+    {
+      "index": 2424,
+      "expected": "business",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.4631786069457405
+        },
+        {
+          "label": "world",
+          "score": 0.3339752876424316
+        },
+        {
+          "label": "sports",
+          "score": 0.13457428005838584
+        },
+        {
+          "label": "science and technology",
+          "score": 0.0682718253534422
+        }
+      ],
+      "error": null,
+      "batch": 37,
+      "batchSize": 1,
+      "batchMs": 95.89835099999982
+    },
+    {
+      "index": 2443,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.5776004403952766
+        },
+        {
+          "label": "business",
+          "score": 0.30118440125078016
+        },
+        {
+          "label": "science and technology",
+          "score": 0.06244498748184161
+        },
+        {
+          "label": "sports",
+          "score": 0.05877017087210154
+        }
+      ],
+      "error": null,
+      "batch": 38,
+      "batchSize": 1,
+      "batchMs": 90.01507600000059
+    },
+    {
+      "index": 2465,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.8878806924521214
+        },
+        {
+          "label": "world",
+          "score": 0.06288787938947149
+        },
+        {
+          "label": "business",
+          "score": 0.048066542837136
+        },
+        {
+          "label": "science and technology",
+          "score": 0.001164885321270988
+        }
+      ],
+      "error": null,
+      "batch": 39,
+      "batchSize": 1,
+      "batchMs": 71.13175000000047
+    },
+    {
+      "index": 2467,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.6876059739340623
+        },
+        {
+          "label": "business",
+          "score": 0.15466122470197285
+        },
+        {
+          "label": "world",
+          "score": 0.15039722137174932
+        },
+        {
+          "label": "science and technology",
+          "score": 0.0073355799922155355
+        }
+      ],
+      "error": null,
+      "batch": 40,
+      "batchSize": 1,
+      "batchMs": 75.16640699999971
+    },
+    {
+      "index": 2484,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.6792922603489513
+        },
+        {
+          "label": "world",
+          "score": 0.1807137650448187
+        },
+        {
+          "label": "business",
+          "score": 0.10983643537569271
+        },
+        {
+          "label": "science and technology",
+          "score": 0.030157539230537204
+        }
+      ],
+      "error": null,
+      "batch": 41,
+      "batchSize": 1,
+      "batchMs": 68.33921699999973
+    },
+    {
+      "index": 2540,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.6193111044698294
+        },
+        {
+          "label": "business",
+          "score": 0.3238832999152507
+        },
+        {
+          "label": "sports",
+          "score": 0.03249050485502585
+        },
+        {
+          "label": "science and technology",
+          "score": 0.02431509075989415
+        }
+      ],
+      "error": null,
+      "batch": 42,
+      "batchSize": 1,
+      "batchMs": 75.08650799999941
+    },
+    {
+      "index": 2579,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.4844365262023765
+        },
+        {
+          "label": "business",
+          "score": 0.35563234857180176
+        },
+        {
+          "label": "science and technology",
+          "score": 0.08614607066115436
+        },
+        {
+          "label": "sports",
+          "score": 0.07378505456466747
+        }
+      ],
+      "error": null,
+      "batch": 43,
+      "batchSize": 1,
+      "batchMs": 87.18001800000002
+    },
+    {
+      "index": 2675,
+      "expected": "business",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.4997946992836008
+        },
+        {
+          "label": "business",
+          "score": 0.44518189526694996
+        },
+        {
+          "label": "science and technology",
+          "score": 0.03551369016222787
+        },
+        {
+          "label": "sports",
+          "score": 0.019509715287221445
+        }
+      ],
+      "error": null,
+      "batch": 44,
+      "batchSize": 1,
+      "batchMs": 156.59155499999997
+    },
+    {
+      "index": 2713,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.29168549292166807
+        },
+        {
+          "label": "world",
+          "score": 0.2612745008172963
+        },
+        {
+          "label": "sports",
+          "score": 0.2554983079221063
+        },
+        {
+          "label": "science and technology",
+          "score": 0.19154169833892923
+        }
+      ],
+      "error": null,
+      "batch": 45,
+      "batchSize": 1,
+      "batchMs": 81.79636499999924
+    },
+    {
+      "index": 2732,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.7141357225556342
+        },
+        {
+          "label": "business",
+          "score": 0.16512011151954292
+        },
+        {
+          "label": "science and technology",
+          "score": 0.1010210533564044
+        },
+        {
+          "label": "sports",
+          "score": 0.019723112568418487
+        }
+      ],
+      "error": null,
+      "batch": 46,
+      "batchSize": 1,
+      "batchMs": 89.29536000000007
+    },
+    {
+      "index": 2831,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.5138376722174561
+        },
+        {
+          "label": "world",
+          "score": 0.27844200620932386
+        },
+        {
+          "label": "sports",
+          "score": 0.13093180691946488
+        },
+        {
+          "label": "science and technology",
+          "score": 0.07678851465375515
+        }
+      ],
+      "error": null,
+      "batch": 47,
+      "batchSize": 1,
+      "batchMs": 93.9354659999999
+    },
+    {
+      "index": 3220,
+      "expected": "business",
+      "result": [
+        {
+          "label": "science and technology",
+          "score": 0.5765480817678953
+        },
+        {
+          "label": "business",
+          "score": 0.25895745051444424
+        },
+        {
+          "label": "world",
+          "score": 0.15273386572789163
+        },
+        {
+          "label": "sports",
+          "score": 0.0117606019897687
+        }
+      ],
+      "error": null,
+      "batch": 48,
+      "batchSize": 1,
+      "batchMs": 81.4192579999999
+    },
+    {
+      "index": 3266,
+      "expected": "business",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.7301259855690408
+        },
+        {
+          "label": "business",
+          "score": 0.20679848515312743
+        },
+        {
+          "label": "science and technology",
+          "score": 0.04709540238303482
+        },
+        {
+          "label": "sports",
+          "score": 0.015980126894797005
+        }
+      ],
+      "error": null,
+      "batch": 49,
+      "batchSize": 1,
+      "batchMs": 88.62289899999996
+    },
+    {
+      "index": 3290,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.8162690856542638
+        },
+        {
+          "label": "world",
+          "score": 0.1500666250739619
+        },
+        {
+          "label": "science and technology",
+          "score": 0.02409562412009989
+        },
+        {
+          "label": "sports",
+          "score": 0.009568665151674462
+        }
+      ],
+      "error": null,
+      "batch": 50,
+      "batchSize": 1,
+      "batchMs": 88.4831180000001
+    },
+    {
+      "index": 3424,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.3877234812768779
+        },
+        {
+          "label": "world",
+          "score": 0.28834699892425114
+        },
+        {
+          "label": "business",
+          "score": 0.19815583123962924
+        },
+        {
+          "label": "science and technology",
+          "score": 0.1257736885592417
+        }
+      ],
+      "error": null,
+      "batch": 51,
+      "batchSize": 1,
+      "batchMs": 188.41433299999971
+    },
+    {
+      "index": 3464,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.742959443855888
+        },
+        {
+          "label": "world",
+          "score": 0.12005185714252704
+        },
+        {
+          "label": "business",
+          "score": 0.10419355001743008
+        },
+        {
+          "label": "science and technology",
+          "score": 0.03279514898415498
+        }
+      ],
+      "error": null,
+      "batch": 52,
+      "batchSize": 1,
+      "batchMs": 82.62819800000034
+    },
+    {
+      "index": 3754,
+      "expected": "business",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.8501038261802405
+        },
+        {
+          "label": "business",
+          "score": 0.09309698033796825
+        },
+        {
+          "label": "world",
+          "score": 0.05529692720990407
+        },
+        {
+          "label": "science and technology",
+          "score": 0.0015022662718873283
+        }
+      ],
+      "error": null,
+      "batch": 53,
+      "batchSize": 1,
+      "batchMs": 82.92963200000031
+    },
+    {
+      "index": 3817,
+      "expected": "business",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.42056514317654126
+        },
+        {
+          "label": "business",
+          "score": 0.4045021488125976
+        },
+        {
+          "label": "science and technology",
+          "score": 0.15687758853157396
+        },
+        {
+          "label": "sports",
+          "score": 0.018055119479287125
+        }
+      ],
+      "error": null,
+      "batch": 54,
+      "batchSize": 1,
+      "batchMs": 92.77550900000006
+    },
+    {
+      "index": 3869,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.46246265121788677
+        },
+        {
+          "label": "world",
+          "score": 0.36429305190206923
+        },
+        {
+          "label": "science and technology",
+          "score": 0.1006529515142304
+        },
+        {
+          "label": "sports",
+          "score": 0.07259134536581367
+        }
+      ],
+      "error": null,
+      "batch": 55,
+      "batchSize": 1,
+      "batchMs": 130.24935300000016
+    },
+    {
+      "index": 3876,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.7107228751974656
+        },
+        {
+          "label": "business",
+          "score": 0.242754383872792
+        },
+        {
+          "label": "sports",
+          "score": 0.0253798849286972
+        },
+        {
+          "label": "science and technology",
+          "score": 0.02114285600104527
+        }
+      ],
+      "error": null,
+      "batch": 56,
+      "batchSize": 1,
+      "batchMs": 126.1066550000005
+    },
+    {
+      "index": 3900,
+      "expected": "world",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.9535362974285453
+        },
+        {
+          "label": "world",
+          "score": 0.037289247309487086
+        },
+        {
+          "label": "business",
+          "score": 0.007038021265664747
+        },
+        {
+          "label": "science and technology",
+          "score": 0.0021364339963028506
+        }
+      ],
+      "error": null,
+      "batch": 57,
+      "batchSize": 1,
+      "batchMs": 63.7064449999998
+    },
+    {
+      "index": 3938,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.9297821028098797
+        },
+        {
+          "label": "world",
+          "score": 0.04553068469163642
+        },
+        {
+          "label": "business",
+          "score": 0.02352438904044216
+        },
+        {
+          "label": "science and technology",
+          "score": 0.0011628234580417793
+        }
+      ],
+      "error": null,
+      "batch": 58,
+      "batchSize": 1,
+      "batchMs": 111.03522399999929
+    },
+    {
+      "index": 4091,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.5218273601115722
+        },
+        {
+          "label": "world",
+          "score": 0.2463216590623029
+        },
+        {
+          "label": "business",
+          "score": 0.2146504211228838
+        },
+        {
+          "label": "science and technology",
+          "score": 0.01720055970324102
+        }
+      ],
+      "error": null,
+      "batch": 59,
+      "batchSize": 1,
+      "batchMs": 71.88301599999977
+    },
+    {
+      "index": 4116,
+      "expected": "business",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.5238384135989737
+        },
+        {
+          "label": "business",
+          "score": 0.4558655887039679
+        },
+        {
+          "label": "sports",
+          "score": 0.013715145025127455
+        },
+        {
+          "label": "science and technology",
+          "score": 0.006580852671931005
+        }
+      ],
+      "error": null,
+      "batch": 60,
+      "batchSize": 1,
+      "batchMs": 89.48532599999999
+    },
+    {
+      "index": 4127,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.8451764802598928
+        },
+        {
+          "label": "business",
+          "score": 0.06890881751973221
+        },
+        {
+          "label": "sports",
+          "score": 0.05286346803583741
+        },
+        {
+          "label": "science and technology",
+          "score": 0.03305123418453773
+        }
+      ],
+      "error": null,
+      "batch": 61,
+      "batchSize": 1,
+      "batchMs": 88.22512599999936
+    },
+    {
+      "index": 4191,
+      "expected": "business",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.4828880735622167
+        },
+        {
+          "label": "world",
+          "score": 0.4536002168567099
+        },
+        {
+          "label": "sports",
+          "score": 0.03947332340377735
+        },
+        {
+          "label": "science and technology",
+          "score": 0.02403838617729619
+        }
+      ],
+      "error": null,
+      "batch": 62,
+      "batchSize": 1,
+      "batchMs": 107.68516499999896
+    },
+    {
+      "index": 4246,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.5129399524123732
+        },
+        {
+          "label": "business",
+          "score": 0.2814938505638046
+        },
+        {
+          "label": "science and technology",
+          "score": 0.15513994908467013
+        },
+        {
+          "label": "sports",
+          "score": 0.050426247939152166
+        }
+      ],
+      "error": null,
+      "batch": 63,
+      "batchSize": 1,
+      "batchMs": 84.47415700000056
+    },
+    {
+      "index": 4283,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.5537109591388905
+        },
+        {
+          "label": "world",
+          "score": 0.2437129954880337
+        },
+        {
+          "label": "business",
+          "score": 0.17767514392246953
+        },
+        {
+          "label": "science and technology",
+          "score": 0.024900901450606302
+        }
+      ],
+      "error": null,
+      "batch": 64,
+      "batchSize": 1,
+      "batchMs": 90.70407599999999
+    },
+    {
+      "index": 4310,
+      "expected": "business",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.4328538434657081
+        },
+        {
+          "label": "world",
+          "score": 0.3455696960300072
+        },
+        {
+          "label": "science and technology",
+          "score": 0.14543195619021293
+        },
+        {
+          "label": "sports",
+          "score": 0.0761445043140719
+        }
+      ],
+      "error": null,
+      "batch": 65,
+      "batchSize": 1,
+      "batchMs": 150.40464000000065
+    },
+    {
+      "index": 4407,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.6161007313103646
+        },
+        {
+          "label": "business",
+          "score": 0.19993715798017164
+        },
+        {
+          "label": "world",
+          "score": 0.17370714999712067
+        },
+        {
+          "label": "science and technology",
+          "score": 0.010254960712343247
+        }
+      ],
+      "error": null,
+      "batch": 66,
+      "batchSize": 1,
+      "batchMs": 102.96015200000147
+    },
+    {
+      "index": 4506,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.43075393922028693
+        },
+        {
+          "label": "science and technology",
+          "score": 0.25481253133140963
+        },
+        {
+          "label": "business",
+          "score": 0.20873568555576544
+        },
+        {
+          "label": "sports",
+          "score": 0.10569784389253782
+        }
+      ],
+      "error": null,
+      "batch": 67,
+      "batchSize": 1,
+      "batchMs": 78.02107200000137
+    },
+    {
+      "index": 4539,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.40143880729077497
+        },
+        {
+          "label": "business",
+          "score": 0.3243900634308859
+        },
+        {
+          "label": "world",
+          "score": 0.2453470886708848
+        },
+        {
+          "label": "science and technology",
+          "score": 0.0288240406074543
+        }
+      ],
+      "error": null,
+      "batch": 68,
+      "batchSize": 1,
+      "batchMs": 66.40815900000052
+    },
+    {
+      "index": 4557,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.5645654520634383
+        },
+        {
+          "label": "world",
+          "score": 0.398963905555152
+        },
+        {
+          "label": "science and technology",
+          "score": 0.023886986096761147
+        },
+        {
+          "label": "sports",
+          "score": 0.0125836562846484
+        }
+      ],
+      "error": null,
+      "batch": 69,
+      "batchSize": 1,
+      "batchMs": 87.88928899999883
+    },
+    {
+      "index": 4721,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.3900686845475519
+        },
+        {
+          "label": "world",
+          "score": 0.3365535766496886
+        },
+        {
+          "label": "science and technology",
+          "score": 0.2439346249913791
+        },
+        {
+          "label": "sports",
+          "score": 0.029443113811380428
+        }
+      ],
+      "error": null,
+      "batch": 70,
+      "batchSize": 1,
+      "batchMs": 128.15113500000007
+    },
+    {
+      "index": 4725,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.35179920438679047
+        },
+        {
+          "label": "world",
+          "score": 0.30461199562593005
+        },
+        {
+          "label": "science and technology",
+          "score": 0.20093131128878453
+        },
+        {
+          "label": "business",
+          "score": 0.14265748869849482
+        }
+      ],
+      "error": null,
+      "batch": 71,
+      "batchSize": 1,
+      "batchMs": 65.1409730000014
+    },
+    {
+      "index": 4779,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.6249741203964017
+        },
+        {
+          "label": "science and technology",
+          "score": 0.24595130893227327
+        },
+        {
+          "label": "business",
+          "score": 0.09073871544535182
+        },
+        {
+          "label": "sports",
+          "score": 0.03833585522597318
+        }
+      ],
+      "error": null,
+      "batch": 72,
+      "batchSize": 1,
+      "batchMs": 74.62691199999972
+    },
+    {
+      "index": 4900,
+      "expected": "world",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.3443814703671687
+        },
+        {
+          "label": "world",
+          "score": 0.31037954636295806
+        },
+        {
+          "label": "business",
+          "score": 0.23522763573689925
+        },
+        {
+          "label": "science and technology",
+          "score": 0.11001134753297392
+        }
+      ],
+      "error": null,
+      "batch": 73,
+      "batchSize": 1,
+      "batchMs": 72.44179900000017
+    },
+    {
+      "index": 5049,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.46053696806207445
+        },
+        {
+          "label": "business",
+          "score": 0.30632319454263923
+        },
+        {
+          "label": "sports",
+          "score": 0.1965832911984345
+        },
+        {
+          "label": "science and technology",
+          "score": 0.03655654619685167
+        }
+      ],
+      "error": null,
+      "batch": 74,
+      "batchSize": 1,
+      "batchMs": 60.88205299999936
+    },
+    {
+      "index": 5086,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.49792464227043515
+        },
+        {
+          "label": "business",
+          "score": 0.24594223145835364
+        },
+        {
+          "label": "sports",
+          "score": 0.1494586492825645
+        },
+        {
+          "label": "science and technology",
+          "score": 0.10667447698864663
+        }
+      ],
+      "error": null,
+      "batch": 75,
+      "batchSize": 1,
+      "batchMs": 86.73107600000003
+    },
+    {
+      "index": 5146,
+      "expected": "business",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.6006669047882998
+        },
+        {
+          "label": "world",
+          "score": 0.3167221855731615
+        },
+        {
+          "label": "science and technology",
+          "score": 0.0668824820057769
+        },
+        {
+          "label": "sports",
+          "score": 0.015728427632761884
+        }
+      ],
+      "error": null,
+      "batch": 76,
+      "batchSize": 1,
+      "batchMs": 69.38883800000076
+    },
+    {
+      "index": 5160,
+      "expected": "business",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.5282110061725647
+        },
+        {
+          "label": "business",
+          "score": 0.36852175863234277
+        },
+        {
+          "label": "sports",
+          "score": 0.052053935079733944
+        },
+        {
+          "label": "science and technology",
+          "score": 0.05121330011535866
+        }
+      ],
+      "error": null,
+      "batch": 77,
+      "batchSize": 1,
+      "batchMs": 86.49504900000102
+    },
+    {
+      "index": 5269,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.6235970904324921
+        },
+        {
+          "label": "world",
+          "score": 0.23678750504470267
+        },
+        {
+          "label": "business",
+          "score": 0.13532696032446362
+        },
+        {
+          "label": "science and technology",
+          "score": 0.004288444198341745
+        }
+      ],
+      "error": null,
+      "batch": 78,
+      "batchSize": 1,
+      "batchMs": 75.24616699999933
+    },
+    {
+      "index": 5272,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.503827980922599
+        },
+        {
+          "label": "business",
+          "score": 0.3517912853532245
+        },
+        {
+          "label": "science and technology",
+          "score": 0.07368683222257728
+        },
+        {
+          "label": "sports",
+          "score": 0.07069390150159927
+        }
+      ],
+      "error": null,
+      "batch": 79,
+      "batchSize": 1,
+      "batchMs": 84.70437599999968
+    },
+    {
+      "index": 5514,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.7747361597696608
+        },
+        {
+          "label": "science and technology",
+          "score": 0.1336527055661682
+        },
+        {
+          "label": "business",
+          "score": 0.0670778115174661
+        },
+        {
+          "label": "sports",
+          "score": 0.024533323146704894
+        }
+      ],
+      "error": null,
+      "batch": 80,
+      "batchSize": 1,
+      "batchMs": 72.2163529999998
+    },
+    {
+      "index": 5738,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "science and technology",
+          "score": 0.42627879091480736
+        },
+        {
+          "label": "business",
+          "score": 0.3439676067726408
+        },
+        {
+          "label": "world",
+          "score": 0.1928281503628532
+        },
+        {
+          "label": "sports",
+          "score": 0.0369254519496986
+        }
+      ],
+      "error": null,
+      "batch": 81,
+      "batchSize": 1,
+      "batchMs": 83.9439229999989
+    },
+    {
+      "index": 5849,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "science and technology",
+          "score": 0.5816055552424934
+        },
+        {
+          "label": "world",
+          "score": 0.3084976462300882
+        },
+        {
+          "label": "business",
+          "score": 0.08100814396327227
+        },
+        {
+          "label": "sports",
+          "score": 0.028888654564146233
+        }
+      ],
+      "error": null,
+      "batch": 82,
+      "batchSize": 1,
+      "batchMs": 80.22950700000001
+    },
+    {
+      "index": 6120,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.4897961633167176
+        },
+        {
+          "label": "business",
+          "score": 0.38376096464732
+        },
+        {
+          "label": "sports",
+          "score": 0.06771278999049944
+        },
+        {
+          "label": "science and technology",
+          "score": 0.058730082045462956
+        }
+      ],
+      "error": null,
+      "batch": 83,
+      "batchSize": 1,
+      "batchMs": 56.03381900000022
+    },
+    {
+      "index": 6191,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.5469331850868403
+        },
+        {
+          "label": "business",
+          "score": 0.37499069593943163
+        },
+        {
+          "label": "sports",
+          "score": 0.05016494998088486
+        },
+        {
+          "label": "science and technology",
+          "score": 0.02791116899284321
+        }
+      ],
+      "error": null,
+      "batch": 84,
+      "batchSize": 1,
+      "batchMs": 76.3443100000004
+    },
+    {
+      "index": 6313,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.395131572907159
+        },
+        {
+          "label": "business",
+          "score": 0.3757226400106996
+        },
+        {
+          "label": "science and technology",
+          "score": 0.17817118924571546
+        },
+        {
+          "label": "sports",
+          "score": 0.050974597836426064
+        }
+      ],
+      "error": null,
+      "batch": 85,
+      "batchSize": 1,
+      "batchMs": 78.79815699999926
+    },
+    {
+      "index": 6342,
+      "expected": "business",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.7718356815111349
+        },
+        {
+          "label": "business",
+          "score": 0.19200756615386105
+        },
+        {
+          "label": "sports",
+          "score": 0.01876246286794614
+        },
+        {
+          "label": "science and technology",
+          "score": 0.017394289467057827
+        }
+      ],
+      "error": null,
+      "batch": 86,
+      "batchSize": 1,
+      "batchMs": 82.3968189999996
+    },
+    {
+      "index": 6506,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "science and technology",
+          "score": 0.4837234449404902
+        },
+        {
+          "label": "business",
+          "score": 0.3073379601649421
+        },
+        {
+          "label": "world",
+          "score": 0.14096012782134149
+        },
+        {
+          "label": "sports",
+          "score": 0.06797846707322619
+        }
+      ],
+      "error": null,
+      "batch": 87,
+      "batchSize": 1,
+      "batchMs": 78.83520599999974
+    },
+    {
+      "index": 6591,
+      "expected": "business",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.5947024207789386
+        },
+        {
+          "label": "world",
+          "score": 0.34525160099151453
+        },
+        {
+          "label": "sports",
+          "score": 0.031112729527456574
+        },
+        {
+          "label": "science and technology",
+          "score": 0.028933248702090335
+        }
+      ],
+      "error": null,
+      "batch": 88,
+      "batchSize": 1,
+      "batchMs": 78.17612499999996
+    },
+    {
+      "index": 6645,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.6541158731195502
+        },
+        {
+          "label": "world",
+          "score": 0.2083675383908741
+        },
+        {
+          "label": "business",
+          "score": 0.13026621809652028
+        },
+        {
+          "label": "science and technology",
+          "score": 0.007250370393055413
+        }
+      ],
+      "error": null,
+      "batch": 89,
+      "batchSize": 1,
+      "batchMs": 65.19242499999928
+    },
+    {
+      "index": 6771,
+      "expected": "world",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.5466385178596338
+        },
+        {
+          "label": "world",
+          "score": 0.356436719274944
+        },
+        {
+          "label": "sports",
+          "score": 0.06039948334842432
+        },
+        {
+          "label": "science and technology",
+          "score": 0.036525279516997786
+        }
+      ],
+      "error": null,
+      "batch": 90,
+      "batchSize": 1,
+      "batchMs": 110.46429499999977
+    },
+    {
+      "index": 6812,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.5631051972069143
+        },
+        {
+          "label": "business",
+          "score": 0.3552440191963745
+        },
+        {
+          "label": "science and technology",
+          "score": 0.041778311529360644
+        },
+        {
+          "label": "sports",
+          "score": 0.039872472067350534
+        }
+      ],
+      "error": null,
+      "batch": 91,
+      "batchSize": 1,
+      "batchMs": 111.08474500000011
+    },
+    {
+      "index": 6863,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.7211284733410029
+        },
+        {
+          "label": "world",
+          "score": 0.1359478059135138
+        },
+        {
+          "label": "business",
+          "score": 0.12557129830981273
+        },
+        {
+          "label": "science and technology",
+          "score": 0.01735242243567036
+        }
+      ],
+      "error": null,
+      "batch": 92,
+      "batchSize": 1,
+      "batchMs": 97.95664399999987
+    },
+    {
+      "index": 7039,
+      "expected": "business",
+      "result": [
+        {
+          "label": "business",
+          "score": 0.5518930642865536
+        },
+        {
+          "label": "world",
+          "score": 0.4052968764423546
+        },
+        {
+          "label": "sports",
+          "score": 0.026794250073963084
+        },
+        {
+          "label": "science and technology",
+          "score": 0.016015809197128656
+        }
+      ],
+      "error": null,
+      "batch": 93,
+      "batchSize": 1,
+      "batchMs": 89.51329400000031
+    },
+    {
+      "index": 7053,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.5860928954877488
+        },
+        {
+          "label": "business",
+          "score": 0.3330465878516335
+        },
+        {
+          "label": "science and technology",
+          "score": 0.041519508271524085
+        },
+        {
+          "label": "sports",
+          "score": 0.03934100838909352
+        }
+      ],
+      "error": null,
+      "batch": 94,
+      "batchSize": 1,
+      "batchMs": 75.72380200000043
+    },
+    {
+      "index": 7161,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.5559583402549109
+        },
+        {
+          "label": "world",
+          "score": 0.240287630640214
+        },
+        {
+          "label": "business",
+          "score": 0.18281199857218083
+        },
+        {
+          "label": "science and technology",
+          "score": 0.020942030532694195
+        }
+      ],
+      "error": null,
+      "batch": 95,
+      "batchSize": 1,
+      "batchMs": 67.36004300000059
+    },
+    {
+      "index": 7228,
+      "expected": "business",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.5611841596288526
+        },
+        {
+          "label": "business",
+          "score": 0.2906803264498035
+        },
+        {
+          "label": "science and technology",
+          "score": 0.1084382271242037
+        },
+        {
+          "label": "sports",
+          "score": 0.03969728679714016
+        }
+      ],
+      "error": null,
+      "batch": 96,
+      "batchSize": 1,
+      "batchMs": 60.46615300000121
+    },
+    {
+      "index": 7253,
+      "expected": "world",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.49385461418468574
+        },
+        {
+          "label": "business",
+          "score": 0.37936194018987607
+        },
+        {
+          "label": "sports",
+          "score": 0.07581307576263831
+        },
+        {
+          "label": "science and technology",
+          "score": 0.05097036986279985
+        }
+      ],
+      "error": null,
+      "batch": 97,
+      "batchSize": 1,
+      "batchMs": 74.38358400000106
+    },
+    {
+      "index": 7354,
+      "expected": "sports",
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.9427891829381888
+        },
+        {
+          "label": "world",
+          "score": 0.04263503721060465
+        },
+        {
+          "label": "business",
+          "score": 0.013623158610051072
+        },
+        {
+          "label": "science and technology",
+          "score": 0.00095262124115541
+        }
+      ],
+      "error": null,
+      "batch": 98,
+      "batchSize": 1,
+      "batchMs": 75.82544899999994
+    },
+    {
+      "index": 7440,
+      "expected": "science and technology",
+      "result": [
+        {
+          "label": "world",
+          "score": 0.5374388269566176
+        },
+        {
+          "label": "business",
+          "score": 0.29439663463591437
+        },
+        {
+          "label": "science and technology",
+          "score": 0.09037317725333087
+        },
+        {
+          "label": "sports",
+          "score": 0.07779136115413707
+        }
+      ],
+      "error": null,
+      "batch": 99,
+      "batchSize": 1,
+      "batchMs": 58.77604799999972
+    }
+  ]
+}

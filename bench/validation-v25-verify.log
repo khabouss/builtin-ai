@@ -1,0 +1,10 @@
+compact ('en-fr', 'en', 'fr') 54 100 recall5 73 MRR 0.6434068047414147
+compact ('en-fr', 'fr', 'en') 58 100 recall5 72 MRR 0.6467391986146503
+compact ('ar-en', 'ar', 'en') 10 99 recall5 12 MRR 0.13368739721517256
+compact ('ar-en', 'en', 'ar') 9 99 recall5 15 MRR 0.13656836313936344
+compact micro recall@1 131 398 0.32914572864321606
+multilingual ('en-fr', 'en', 'fr') 93 100 recall5 97 MRR 0.9482106782106783
+multilingual ('en-fr', 'fr', 'en') 93 100 recall5 96 MRR 0.9448730158730159
+multilingual ('ar-en', 'ar', 'en') 82 99 recall5 92 MRR 0.8742311708889249
+multilingual ('ar-en', 'en', 'ar') 86 99 recall5 95 MRR 0.9086096087211383
+multilingual micro recall@1 354 398 0.8894472361809045

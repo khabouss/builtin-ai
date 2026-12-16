@@ -1,0 +1,21 @@
+Cached tokenizer_config.json
+Cached config.json
+Cached onnx/model_quantized.onnx
+Cached tokenizer.json
+{"documents":2,"chunks":2,"dimension":384,"embeddingId":"Xenova/paraphrase-multilingual-MiniLM-L12-v2@2c4055b12046f11709e9df2c122e59ffbdc2f900:q8:mean-normalized-v1"}
+Cached config.json
+Cached onnx/model_quantized.onnx
+Cached tokenizer_config.json
+Cached tokenizer.json
+[
+  {
+    "documentId": "rail",
+    "text": "The railway train departs from the station.",
+    "index": 0,
+    "start": 0,
+    "end": 43,
+    "score": 0.9723158410292574
+  }
+]
+Embedding model identity mismatch
+Index CLI requires a pinned embedding model

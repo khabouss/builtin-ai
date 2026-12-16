@@ -1,0 +1,24 @@
+{"index":11,"expected":"no","normalized":"no","response":"No.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":210,"evaluatedOutputTokens":3},"pass":true,"ms":1228.7949869999993}
+{"index":37,"expected":"yes","normalized":"yes","response":"Yes.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":270,"evaluatedOutputTokens":3},"pass":true,"ms":1585.135456}
+{"index":111,"expected":"yes","normalized":"yes","response":"Yes.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":258,"evaluatedOutputTokens":3},"pass":true,"ms":1638.1531130000003}
+{"index":292,"expected":"yes","normalized":"yes","response":"Yes.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":234,"evaluatedOutputTokens":3},"pass":true,"ms":1688.7374049999999}
+{"index":296,"expected":"yes","normalized":"yes","response":"Yes.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":209,"evaluatedOutputTokens":3},"pass":true,"ms":1289.0138939999997}
+{"index":542,"expected":"yes","normalized":"yes","response":"Yes.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":310,"evaluatedOutputTokens":3},"pass":true,"ms":1789.0410599999996}
+{"index":663,"expected":"yes","normalized":"yes","response":"Yes.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":171,"evaluatedOutputTokens":3},"pass":true,"ms":1167.6658270000007}
+{"index":705,"expected":"no","normalized":"yes","response":"Yes.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":175,"evaluatedOutputTokens":3},"pass":false,"ms":1040.6610770000007}
+{"index":810,"expected":"yes","normalized":"yes","response":"Yes.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":209,"evaluatedOutputTokens":3},"pass":true,"ms":1255.1207509999986}
+{"index":949,"expected":"yes","normalized":"yes","response":"Yes.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":213,"evaluatedOutputTokens":3},"pass":true,"ms":1443.4957700000014}
+{"index":1087,"expected":"no","normalized":"no","response":"No.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":161,"evaluatedOutputTokens":3},"pass":true,"ms":1094.5387659999978}
+{"index":1125,"expected":"no","normalized":"no","response":"No.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":233,"evaluatedOutputTokens":3},"pass":true,"ms":1418.9822449999992}
+{"index":1254,"expected":"yes","normalized":"yes","response":"Yes.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":240,"evaluatedOutputTokens":3},"pass":true,"ms":1444.8209459999998}
+{"index":1405,"expected":"no","normalized":"no","response":"No.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":131,"evaluatedOutputTokens":3},"pass":true,"ms":834.2696189999988}
+{"index":1564,"expected":"yes","normalized":"yes","response":"Yes.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":203,"evaluatedOutputTokens":3},"pass":true,"ms":1264.7557820000002}
+{"index":1853,"expected":"no","normalized":"no","response":"No.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":164,"evaluatedOutputTokens":3},"pass":true,"ms":1022.5344719999994}
+{"index":1990,"expected":"no","normalized":"yes","response":"Yes.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":193,"evaluatedOutputTokens":3},"pass":false,"ms":1228.6356779999987}
+{"index":1997,"expected":"no","normalized":"no","response":"No.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":250,"evaluatedOutputTokens":3},"pass":true,"ms":1476.6966279999979}
+{"index":2122,"expected":"yes","normalized":"no","response":"No.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":157,"evaluatedOutputTokens":3},"pass":false,"ms":1224.0302330000013}
+{"index":2367,"expected":"no","normalized":"yes","response":"Yes.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":331,"evaluatedOutputTokens":3},"pass":false,"ms":1921.3038390000002}
+{"index":2489,"expected":"yes","normalized":"yes","response":"Yes.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":227,"evaluatedOutputTokens":3},"pass":true,"ms":1507.9510429999973}
+{"index":2603,"expected":"yes","normalized":"no","response":"No.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":182,"evaluatedOutputTokens":3},"pass":false,"ms":1138.7577290000045}
+{"index":2666,"expected":"yes","normalized":"yes","response":"Yes.","error":null,"metadata":{"finishReason":"stop","evaluatedInputTokens":240,"evaluatedOutputTokens":3},"pass":true,"ms":1505.5251310000021}
+{"index":2766,"expected":"yes","normalized":null,"response":"Yes. The Spanish alphabet has 2","error":null,"metadata":{"finishReason":"length","evaluatedInputTokens":290,"evaluatedOutputTokens":8},"pass":false,"ms":1882.982020000003}

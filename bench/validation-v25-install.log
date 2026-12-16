@@ -1,0 +1,30 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn deprecated @tinyhttp/content-disposition@2.2.4: No longer maintained. Use content-disposition@3 instead.
+npm error code 1
+npm error path /workspace/scratch/758bbf1fa28e/local-ai/node_modules/onnxruntime-node
+npm error command failed
+npm error command sh -c node ./script/install
+npm error Downloading https://api.nuget.org/v3-flatcontainer/microsoft.ml.onnxruntime.gpu.linux/1.30.0/microsoft.ml.onnxruntime.gpu.linux.1.30.0.nupkg
+npm error node:https:413
+npm error       const err = new ERR_PROXY_TUNNEL(`Connection to establish proxy tunnel timed out after ${proxyTunnelTimeout}ms`);
+npm error                   ^
+npm error
+npm error Error [ERR_PROXY_TUNNEL]: Connection to establish proxy tunnel timed out after 5000ms
+npm error     at Socket.onTimeout (node:https:413:19)
+npm error     at Socket.wrapper (node:events:639:12)
+npm error     at Socket.emit (node:events:526:24)
+npm error     at Socket._onTimeout (node:net:886:8)
+npm error     at Timeout.onStreamTimeout (node:internal/stream_base_commons:242:10)
+npm error     at listOnTimeout (node:internal/timers:687:11)
+npm error     at process.processTimers (node:internal/timers:618:7) {
+npm error   code: 'ERR_PROXY_TUNNEL',
+npm error   proxyTunnelTimeout: 5000
+npm error }
+npm error
+npm error Node.js v24.24.0
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+npm error A complete log of this run can be found in: /home/agent/.npm/_logs/2026-12-14T08_37_11_511Z-debug-0.log

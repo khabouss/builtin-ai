@@ -1,0 +1,156 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> local-ai@0.18.0 bench:gsm8k:constrained
+> npm run build && node bench/gsm8k-constrained.mjs
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> local-ai@0.18.0 build
+> tsc -p tsconfig.json
+
+fast legacy 47 false {"response":null,"expression":"2 * 40 + 40 = 120","normalized":null,"error":"Unsupported expression character"}
+fast legacy 157 false {"response":null,"expression":null,"normalized":null,"error":"Model did not return valid JSON (possibly truncated)"}
+fast legacy 200 true {"response":null,"expression":"5 * 5 + 6 * 5","normalized":"55","error":null}
+fast legacy 209 false {"response":null,"expression":"20 * 1200 + 6000 = 120000","normalized":null,"error":"Unsupported expression character"}
+fast legacy 268 true {"response":null,"expression":"5 * 50 + 75 * 15","normalized":"1375","error":null}
+fast legacy 283 false {"response":null,"expression":"8 * (1/4) * 25}","normalized":null,"error":"Unsupported expression character"}
+fast legacy 415 false {"response":null,"expression":"30 + (1/2 * 30) + (30 + 30) / 2 = 500","normalized":null,"error":"Unsupported expression character"}
+fast legacy 444 false {"response":null,"expression":"1.25 * 1000 + 5 * 1000 - 1.25 * 1000 / 4 = 1250","normalized":null,"error":"Unsupported expression character"}
+fast legacy 478 false {"response":null,"expression":"3 * 200 * 7","normalized":"4200","error":null}
+fast legacy 523 true {"response":null,"expression":"200 - 93 - 39 + 6","normalized":"74","error":null}
+fast legacy 663 false {"response":null,"expression":"600 - 198 + 209}","normalized":null,"error":"Unsupported expression character"}
+fast legacy 698 false {"response":null,"expression":"2400 * 0.5 + 2400 * 0.2 = 1440","normalized":null,"error":"Unsupported expression character"}
+fast legacy 710 false {"response":null,"expression":"5*3 + 4*2.5 + 3*4 + 13*1 = 49.50","normalized":null,"error":"Unsupported expression character"}
+fast legacy 862 false {"response":null,"expression":"2 * 8 * 50}","normalized":null,"error":"Unsupported expression character"}
+fast legacy 982 false {"response":null,"expression":"20% of 30 students are football players, 25% of the remaining students are cheerleaders or part of band, and the total number of students is 30. The number of students leaving early is the sum of football players, cheerleaders, and band members.","normalized":null,"error":"Unsupported expression character"}
+fast legacy 1017 false {"response":null,"expression":"8 * 3 + 2 * 2 = 28","normalized":null,"error":"Unsupported expression character"}
+fast legacy 1199 false {"response":null,"expression":"24 + 4 + 7 - 5 - 3","normalized":"27","error":null}
+fast legacy 1217 false {"response":null,"expression":"3 * 2 + 3 * 2 * 1.5","normalized":"15","error":null}
+fast legacy 1236 false {"response":null,"expression":"5 * 6 + (12 - 5 * 6) = 60","normalized":null,"error":"Unsupported expression character"}
+fast legacy 1287 false {"response":null,"expression":"2 * 16 + 3 * 16 + 12 = 100","normalized":null,"error":"Unsupported expression character"}
+fast constrained 47 false {"response":null,"expression":"2 * 40 + 40 * 0.5","normalized":"100","error":null}
+fast constrained 157 false {"response":null,"expression":"15 * 100 + 34 * 100 - 15 * 34","normalized":"4390","error":null}
+fast constrained 200 true {"response":null,"expression":"5 * 5 + 6 * 5","normalized":"55","error":null}
+fast constrained 209 false {"response":null,"expression":"20 * 1200 + 6000 / 2","normalized":"27000","error":null}
+fast constrained 268 true {"response":null,"expression":"5 * 50 + 75 * 15","normalized":"1375","error":null}
+fast constrained 283 false {"response":null,"expression":"8 * (1/4) * 25","normalized":"50","error":null}
+fast constrained 415 false {"response":null,"expression":"30 + (1/2 * 30) + (30 + 30) / 2","normalized":"75","error":null}
+fast constrained 444 false {"response":null,"expression":"1.25 * 1000 + 5 * 1000 - 1.25 * 1000 / 4 - 1.25 / 4","normalized":"94995/16","error":null}
+fast constrained 478 false {"response":null,"expression":"3 * 200 * 7","normalized":"4200","error":null}
+fast constrained 523 true {"response":null,"expression":"200 - 93 - 39 + 6","normalized":"74","error":null}
+fast constrained 663 false {"response":null,"expression":"600 - 198 + 209","normalized":"611","error":null}
+fast constrained 698 false {"response":null,"expression":"2400 * 0.5 + 2400 * 0.2","normalized":"1680","error":null}
+fast constrained 710 false {"response":null,"expression":"5*3 + 4*2.5 + 3*4 + 13*1","normalized":"50","error":null}
+fast constrained 862 false {"response":null,"expression":"2 * 8 * 50 * 60","normalized":"48000","error":null}
+fast constrained 982 false {"response":null,"expression":"20/100 * 30 + 25/100 * 30 + 10/100 * 30","normalized":"33/2","error":null}
+fast constrained 1017 false {"response":null,"expression":"8 * 3 + 2 * 2","normalized":"28","error":null}
+fast constrained 1199 false {"response":null,"expression":"24 + 4 + 7 - 5 - 3","normalized":"27","error":null}
+fast constrained 1217 false {"response":null,"expression":"3 * 2 + 3 * 2 * 1.5","normalized":"15","error":null}
+fast constrained 1236 false {"response":null,"expression":"5 * 6 + (12 - 5 * 6) + 12","normalized":"24","error":null}
+fast constrained 1287 false {"response":null,"expression":"2 * 16 + 3 * 16 + 12","normalized":"92","error":null}
+quality legacy 47 false {"response":null,"expression":"2 * 40 * 2 + 40 * 2 * 0.5","normalized":"200","error":null}
+quality legacy 157 false {"response":null,"expression":"15 * 2 * 15 + 34 * 2 * 40","normalized":"3170","error":null}
+quality legacy 200 false {"response":null,"expression":"5 + 6","normalized":"11","error":null}
+quality legacy 209 false {"response":null,"expression":"6000 * 0.5 - 1200 / (2 * 12)","normalized":"2950","error":null}
+quality legacy 268 true {"response":null,"expression":"5*50 + 75*15","normalized":"1375","error":null}
+quality legacy 283 false {"response":null,"expression":"8 * 25 / (1/4)","normalized":"800","error":null}
+quality legacy 415 false {"response":null,"expression":"30 + (30 / 2) + (30 * 2) + (30 / 3)","normalized":"115","error":null}
+quality legacy 444 false {"response":null,"expression":"1.25 * 1.25 + 5 * 60 / 4","normalized":"1225/16","error":null}
+quality legacy 478 false {"response":null,"expression":"200 * 3 * 7","normalized":"4200","error":null}
+quality legacy 523 false {"response":null,"expression":"200 - 93 - 39 - 6","normalized":"62","error":null}
+quality legacy 663 true {"response":null,"expression":"600 - 198 - 209","normalized":"193","error":null}
+quality legacy 698 false {"response":null,"expression":"2400 * 0.5 + 2400 * 0.2","normalized":"1680","error":null}
+quality legacy 710 false {"response":null,"expression":null,"normalized":null,"error":"Model did not return valid JSON (possibly truncated)"}
+quality legacy 862 false {"response":null,"expression":"2 * 8 * 50 * 3","normalized":"2400","error":null}
+quality legacy 982 false {"response":null,"expression":"30 * 0.2 * (1 - 0.25)","normalized":"9/2","error":null}
+quality legacy 1017 false {"response":null,"expression":"72 / 8 - 3 - 2","normalized":"4","error":null}
+quality legacy 1199 false {"response":null,"expression":"24 - 4 - 7 - 5","normalized":"8","error":null}
+quality legacy 1217 false {"response":null,"expression":"2 * 3 * 5 * 1.5 + 2 * 3 * 3 * 1.5","normalized":"72","error":null}
+quality legacy 1236 false {"response":null,"expression":"6 + 5 * 6 / 5 + 4 * 12","normalized":"60","error":null}
+quality legacy 1287 false {"response":null,"expression":"12 + 16 + 16 + 12 + 16 + 16","normalized":"88","error":null}
+quality constrained 47 false {"response":null,"expression":"200*(1+0.5)*40/2+200*40/2","normalized":"10000","error":null}
+quality constrained 157 false {"response":null,"expression":"15 * 2 * 15 + 34 * 2 * 40","normalized":"3170","error":null}
+quality constrained 200 false {"response":null,"expression":"5+6","normalized":"11","error":null}
+quality constrained 209 false {"response":null,"expression":"(6000/0.5)-(1200/(2*12))","normalized":"11950","error":null}
+quality constrained 268 true {"response":null,"expression":"5*50+75*15","normalized":"1375","error":null}
+quality constrained 283 false {"response":null,"expression":"8 * 25 / (1/4 + 1/8)","normalized":"1600/3","error":null}
+quality constrained 415 false {"response":null,"expression":"30 + (30 / 2) + (30 * 2) + (30 / 2 * 3)","normalized":"150","error":null}
+quality constrained 444 false {"response":null,"expression":"1.25 * 60 + 5 - (1.25 * 60 + 5) / 4","normalized":"60","error":null}
+quality constrained 478 false {"response":null,"expression":"200*3*7","normalized":"4200","error":null}
+quality constrained 523 false {"response":null,"expression":"200 - 93 - 39 - 6","normalized":"62","error":null}
+quality constrained 663 true {"response":null,"expression":"600 - 198 - 209","normalized":"193","error":null}
+quality constrained 698 false {"response":null,"expression":"2400 * (1 - 0.5) * (1 - 0.2)","normalized":"960","error":null}
+quality constrained 710 false {"response":null,"expression":"5*3+4*2.5+3*4+13*1-10*100/100","normalized":"40","error":null}
+quality constrained 862 false {"response":null,"expression":"2*8*4*50","normalized":"3200","error":null}
+quality constrained 982 false {"response":null,"expression":"30 * 0.2 * (1 - 0.25)","normalized":"9/2","error":null}
+quality constrained 1017 false {"response":null,"expression":"72 - (3 * 8) - 2","normalized":"46","error":null}
+quality constrained 1199 false {"response":null,"expression":"24 - 4 - 7 - 5","normalized":"8","error":null}
+quality constrained 1217 false {"response":null,"expression":"2*3*5*(1+0.15)","normalized":"69/2","error":null}
+quality constrained 1236 false {"response":null,"expression":"6 + (5 * 6) / 4 * 12","normalized":"96","error":null}
+quality constrained 1287 false {"response":null,"expression":"12 + 16 + 16 + 12 / 2","normalized":"50","error":null}
+{
+  "results": [
+    {
+      "model": "qwen2.5-0.5b",
+      "mode": "legacy",
+      "peakRssBytes": 1045585920,
+      "total": 20,
+      "correct": 3,
+      "invalid": 14,
+      "wrongNumeric": 3,
+      "errors": 14,
+      "truncated": 2,
+      "meanMs": 1098.4436879000002
+    },
+    {
+      "model": "qwen2.5-0.5b",
+      "mode": "constrained",
+      "peakRssBytes": 1012027392,
+      "total": 20,
+      "correct": 3,
+      "invalid": 0,
+      "wrongNumeric": 17,
+      "errors": 0,
+      "truncated": 0,
+      "meanMs": 1010.2515805
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "mode": "legacy",
+      "peakRssBytes": 2134409216,
+      "total": 20,
+      "correct": 2,
+      "invalid": 1,
+      "wrongNumeric": 17,
+      "errors": 1,
+      "truncated": 1,
+      "meanMs": 1887.3041357000002
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "mode": "constrained",
+      "peakRssBytes": 2161897472,
+      "total": 20,
+      "correct": 2,
+      "invalid": 0,
+      "wrongNumeric": 18,
+      "errors": 0,
+      "truncated": 0,
+      "meanMs": 1438.9575685000002
+    }
+  ],
+  "paired": {
+    "fast": {
+      "bothCorrect": 3,
+      "legacyOnly": 0,
+      "constrainedOnly": 0,
+      "neither": 17
+    },
+    "quality": {
+      "bothCorrect": 2,
+      "legacyOnly": 0,
+      "constrainedOnly": 0,
+      "neither": 18
+    }
+  }
+}

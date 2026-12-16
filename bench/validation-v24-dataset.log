@@ -1,0 +1,2 @@
+trec 500 Counter({'DESC': 138, 'NUM': 113, 'ENTY': 94, 'LOC': 81, 'HUM': 65, 'ABBR': 9}) [('1', 48), ('2', 48), ('3', 48)]
+sentiment 200 Counter({'negative': 100, 'positive': 100}) [('1', 16), ('2', 16), ('3', 16)]

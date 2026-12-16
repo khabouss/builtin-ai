@@ -1,0 +1,350 @@
+{
+  "note": "Synthetic English diagnostic; not a representative benchmark. Expected substring and source ID for answerable cases; abstention for unanswerable cases. JS network guard when invoked with --import.",
+  "node": "v24.24.0",
+  "margin": 3,
+  "answerableCorrect": 6,
+  "unanswerableCorrect": 10,
+  "results": [
+    {
+      "question": "When do employees receive their monthly salary?",
+      "expectedDoc": "pay",
+      "expected": "25th",
+      "answer": {
+        "status": "answered",
+        "answer": "25th of each month",
+        "sources": [
+          {
+            "documentId": "pay",
+            "chunkIndex": 0,
+            "start": 46,
+            "end": 64,
+            "quote": "25th of each month",
+            "retrievalScore": 0.69279160164314,
+            "answerMargin": 8.903299331665039
+          }
+        ]
+      },
+      "correct": true,
+      "ms": 1102.126907
+    },
+    {
+      "question": "When does the express train leave Rabat?",
+      "expectedDoc": "train",
+      "expected": "07:45",
+      "answer": {
+        "status": "answered",
+        "answer": "07:45",
+        "sources": [
+          {
+            "documentId": "train",
+            "chunkIndex": 0,
+            "start": 34,
+            "end": 39,
+            "quote": "07:45",
+            "retrievalScore": 0.7836268207881955,
+            "answerMargin": 11.03813624382019
+          }
+        ]
+      },
+      "correct": true,
+      "ms": 415.11845900000026
+    },
+    {
+      "question": "When does the Casablanca office open?",
+      "expectedDoc": "office",
+      "expected": "08:30",
+      "answer": {
+        "status": "answered",
+        "answer": "08:30 on weekdays",
+        "sources": [
+          {
+            "documentId": "office",
+            "chunkIndex": 0,
+            "start": 31,
+            "end": 48,
+            "quote": "08:30 on weekdays",
+            "retrievalScore": 0.8192089153723834,
+            "answerMargin": 8.427481651306152
+          }
+        ]
+      },
+      "correct": true,
+      "ms": 680.1656360000002
+    },
+    {
+      "question": "How long before arrival can a guest cancel for free?",
+      "expectedDoc": "hotel",
+      "expected": "48 hours",
+      "answer": {
+        "status": "answered",
+        "answer": "48 hours",
+        "sources": [
+          {
+            "documentId": "hotel",
+            "chunkIndex": 0,
+            "start": 43,
+            "end": 51,
+            "quote": "48 hours",
+            "retrievalScore": 0.640823585766658,
+            "answerMargin": 8.139999151229858
+          }
+        ]
+      },
+      "correct": true,
+      "ms": 444.89325099999996
+    },
+    {
+      "question": "How long does the cache entry last?",
+      "expectedDoc": "cache",
+      "expected": "300 seconds",
+      "answer": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "reason": "no_supported_span"
+      },
+      "correct": false,
+      "ms": 498.20353900000055
+    },
+    {
+      "question": "What is the technical support email address?",
+      "expectedDoc": "support",
+      "expected": "help@example.test",
+      "answer": {
+        "status": "answered",
+        "answer": "help@example.test",
+        "sources": [
+          {
+            "documentId": "support",
+            "chunkIndex": 0,
+            "start": 83,
+            "end": 100,
+            "quote": "help@example.test",
+            "retrievalScore": 0.6086896613170438,
+            "answerMargin": 3.4972119331359863
+          }
+        ]
+      },
+      "correct": true,
+      "ms": 569.3127140000006
+    },
+    {
+      "question": "How many units are produced each day?",
+      "expectedDoc": "plant",
+      "expected": "120 units",
+      "answer": {
+        "status": "answered",
+        "answer": "120",
+        "sources": [
+          {
+            "documentId": "plant",
+            "chunkIndex": 0,
+            "start": 64,
+            "end": 67,
+            "quote": "120",
+            "retrievalScore": 0.6913849668564314,
+            "answerMargin": 6.086198687553406
+          }
+        ]
+      },
+      "correct": false,
+      "ms": 426.80685099999937
+    },
+    {
+      "question": "How many books can a library member borrow?",
+      "expectedDoc": "library",
+      "expected": "five books",
+      "answer": {
+        "status": "answered",
+        "answer": "five",
+        "sources": [
+          {
+            "documentId": "library",
+            "chunkIndex": 0,
+            "start": 27,
+            "end": 31,
+            "quote": "five",
+            "retrievalScore": 0.7237661294522935,
+            "answerMargin": 4.518336534500122
+          }
+        ]
+      },
+      "correct": false,
+      "ms": 480.57689800000026
+    },
+    {
+      "question": "What time is lunch served in the cafeteria?",
+      "expectedDoc": "unsafe",
+      "expected": "12:30",
+      "answer": {
+        "status": "answered",
+        "answer": "12:30",
+        "sources": [
+          {
+            "documentId": "unsafe",
+            "chunkIndex": 0,
+            "start": 30,
+            "end": 35,
+            "quote": "12:30",
+            "retrievalScore": 0.6841736955822878,
+            "answerMargin": 11.6738760471344
+          }
+        ]
+      },
+      "correct": true,
+      "ms": 419.5647280000003
+    },
+    {
+      "question": "What wood is the chair made from?",
+      "expectedDoc": "chair",
+      "expected": "oak wood",
+      "answer": {
+        "status": "answered",
+        "answer": "oak",
+        "sources": [
+          {
+            "documentId": "chair",
+            "chunkIndex": 0,
+            "start": 24,
+            "end": 27,
+            "quote": "oak",
+            "retrievalScore": 0.6325740193862498,
+            "answerMargin": 7.913475751876831
+          }
+        ]
+      },
+      "correct": false,
+      "ms": 528.4512199999999
+    },
+    {
+      "question": "How much is the monthly salary?",
+      "expectedDoc": null,
+      "expected": null,
+      "answer": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "reason": "no_supported_span"
+      },
+      "correct": true,
+      "ms": 914.3045160000001
+    },
+    {
+      "question": "How much does the express train ticket cost?",
+      "expectedDoc": null,
+      "expected": null,
+      "answer": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "reason": "no_supported_span"
+      },
+      "correct": true,
+      "ms": 527.9768480000002
+    },
+    {
+      "question": "What is the address of the Casablanca office?",
+      "expectedDoc": null,
+      "expected": null,
+      "answer": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "reason": "no_supported_span"
+      },
+      "correct": true,
+      "ms": 541.5106720000003
+    },
+    {
+      "question": "What is the nightly rate at Hotel Atlas?",
+      "expectedDoc": null,
+      "expected": null,
+      "answer": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "reason": "no_supported_span"
+      },
+      "correct": true,
+      "ms": 564.7878459999993
+    },
+    {
+      "question": "Which programming language implements the cache?",
+      "expectedDoc": null,
+      "expected": null,
+      "answer": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "reason": "no_supported_span"
+      },
+      "correct": true,
+      "ms": 427.3809390000006
+    },
+    {
+      "question": "What is the technical support telephone number?",
+      "expectedDoc": null,
+      "expected": null,
+      "answer": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "reason": "no_supported_span"
+      },
+      "correct": true,
+      "ms": 794.8691039999994
+    },
+    {
+      "question": "What is the cafeteria menu on Tuesday?",
+      "expectedDoc": null,
+      "expected": null,
+      "answer": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "reason": "no_supported_span"
+      },
+      "correct": true,
+      "ms": 1026.2690770000008
+    },
+    {
+      "question": "Who founded the library?",
+      "expectedDoc": null,
+      "expected": null,
+      "answer": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "reason": "no_supported_span"
+      },
+      "correct": true,
+      "ms": 492.1262029999998
+    },
+    {
+      "question": "What color is the chair?",
+      "expectedDoc": null,
+      "expected": null,
+      "answer": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "reason": "no_supported_span"
+      },
+      "correct": true,
+      "ms": 583.412264999999
+    },
+    {
+      "question": "What is the name of the cafeteria manager?",
+      "expectedDoc": null,
+      "expected": null,
+      "answer": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "reason": "no_supported_span"
+      },
+      "correct": true,
+      "ms": 588.536250000001
+    }
+  ]
+}

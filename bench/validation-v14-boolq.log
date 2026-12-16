@@ -1,0 +1,96 @@
+fast 11 true "No." 
+fast 37 true "Yes." 
+fast 111 true "Yes." 
+fast 292 true "Yes." 
+fast 296 true "Yes." 
+fast 542 true "Yes." 
+fast 663 true "Yes." 
+fast 705 false "Yes." 
+fast 810 false "No." 
+fast 949 true "Yes." 
+fast 1087 true "No." 
+fast 1125 false "Yes." 
+fast 1254 true "Yes." 
+fast 1405 true "No." 
+fast 1564 false "No." 
+fast 1853 true "No." 
+fast 1990 false "Yes." 
+fast 1997 true "No" 
+fast 2122 false "No." 
+fast 2367 false "Yes." 
+fast 2489 true "Yes." 
+fast 2603 false "No." 
+fast 2666 true "Yes." 
+fast 2766 false "No" 
+quality 11 true "No." 
+quality 37 true "Yes." 
+quality 111 true "Yes." 
+quality 292 true "Yes." 
+quality 296 true "Yes." 
+quality 542 true "Yes." 
+quality 663 true "Yes." 
+quality 705 false "Yes." 
+quality 810 true "Yes." 
+quality 949 true "Yes." 
+quality 1087 true "No." 
+quality 1125 true "No." 
+quality 1254 true "Yes." 
+quality 1405 true "No." 
+quality 1564 true "Yes." 
+quality 1853 true "No." 
+quality 1990 false "Yes." 
+quality 1997 true "No." 
+quality 2122 false "No." 
+quality 2367 false "Yes." 
+quality 2489 true "Yes." 
+quality 2603 false "No." 
+quality 2666 true "Yes." 
+quality 2766 false "Yes. The Spanish alphabet has 2" 
+{
+  "summary": [
+    {
+      "model": "qwen2.5-0.5b",
+      "peakRssBytes": 949202944,
+      "correct": 15,
+      "total": 24,
+      "invalid": 0,
+      "errors": 0,
+      "labels": {
+        "yes": {
+          "total": 15,
+          "correct": 10
+        },
+        "no": {
+          "total": 9,
+          "correct": 5
+        }
+      },
+      "meanMs": 666.8826703333333
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "peakRssBytes": 2166517760,
+      "correct": 18,
+      "total": 24,
+      "invalid": 1,
+      "errors": 0,
+      "labels": {
+        "yes": {
+          "total": 15,
+          "correct": 12
+        },
+        "no": {
+          "total": 9,
+          "correct": 6
+        }
+      },
+      "meanMs": 1378.8168112916667
+    }
+  ],
+  "paired": {
+    "bothCorrect": 15,
+    "smallOnly": 0,
+    "mediumOnly": 3,
+    "bothWrong": 6
+  }
+}

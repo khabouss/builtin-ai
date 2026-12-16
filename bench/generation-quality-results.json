@@ -1,0 +1,179 @@
+{
+  "note": "Small hand-written exact-match diagnostic. Not a representative benchmark; formatting failures count as failures, results are hardware-specific.",
+  "results": [
+    {
+      "profile": "fast",
+      "model": "qwen2.5-0.5b",
+      "correct": 6,
+      "total": 9,
+      "records": [
+        {
+          "input": "What is the capital of Morocco? Reply with only the city name.",
+          "expected": "Rabat",
+          "output": "Maputo",
+          "pass": false,
+          "ms": 2499
+        },
+        {
+          "input": "What is 7 multiplied by 6? Reply with only the number.",
+          "expected": "42",
+          "output": "42",
+          "pass": true,
+          "ms": 471
+        },
+        {
+          "input": "If all roses are flowers, and some flowers are red, must all roses be red? Reply yes or no.",
+          "expected": "no",
+          "output": "Yes.",
+          "pass": false,
+          "ms": 429
+        },
+        {
+          "input": "Order these numbers from smallest to largest: 5, 2, 9, 1. Reply with numbers separated by commas only.",
+          "expected": "1,2,5,9",
+          "output": "1, 2, 5, 9",
+          "pass": true,
+          "ms": 616
+        },
+        {
+          "input": "In the sentence \"The dog chased the cat\", what is the subject? Reply with only the noun.",
+          "expected": "dog",
+          "output": "Dog",
+          "pass": true,
+          "ms": 313
+        },
+        {
+          "input": "If today is Saturday, what day is three days later? Reply with only the day.",
+          "expected": "Tuesday",
+          "output": "Sunday",
+          "pass": false,
+          "ms": 355
+        },
+        {
+          "input": "The customer ordered 3 blue shirts.",
+          "expected": {
+            "quantity": 3,
+            "color": "blue"
+          },
+          "output": {
+            "quantity": 3,
+            "color": "blue"
+          },
+          "pass": true,
+          "ms": 733
+        },
+        {
+          "input": "The hotel reservation is for Alice and 2 guests.",
+          "expected": {
+            "name": "Alice",
+            "guests": 2
+          },
+          "output": {
+            "name": "Alice",
+            "guests": 2
+          },
+          "pass": true,
+          "ms": 759
+        },
+        {
+          "input": "The payment has not been completed.",
+          "expected": {
+            "paid": false
+          },
+          "output": {
+            "paid": false
+          },
+          "pass": true,
+          "ms": 523
+        }
+      ]
+    },
+    {
+      "profile": "quality",
+      "model": "qwen2.5-1.5b",
+      "correct": 5,
+      "total": 9,
+      "records": [
+        {
+          "input": "What is the capital of Morocco? Reply with only the city name.",
+          "expected": "Rabat",
+          "output": "Rabat",
+          "pass": true,
+          "ms": 3776
+        },
+        {
+          "input": "What is 7 multiplied by 6? Reply with only the number.",
+          "expected": "42",
+          "output": "42",
+          "pass": true,
+          "ms": 711
+        },
+        {
+          "input": "If all roses are flowers, and some flowers are red, must all roses be red? Reply yes or no.",
+          "expected": "no",
+          "output": "No. The statement \"all roses are flowers\" means that roses are a subset of the broader category of flowers. However, the statement \"some flowers are red",
+          "pass": false,
+          "ms": 1873
+        },
+        {
+          "input": "Order these numbers from smallest to largest: 5, 2, 9, 1. Reply with numbers separated by commas only.",
+          "expected": "1,2,5,9",
+          "output": "1, 2, 5, 9",
+          "pass": true,
+          "ms": 1500
+        },
+        {
+          "input": "In the sentence \"The dog chased the cat\", what is the subject? Reply with only the noun.",
+          "expected": "dog",
+          "output": "The subject of the sentence \"The dog chased the cat\" is \"dog\".",
+          "pass": false,
+          "ms": 1282
+        },
+        {
+          "input": "If today is Saturday, what day is three days later? Reply with only the day.",
+          "expected": "Tuesday",
+          "output": "Wednesday",
+          "pass": false,
+          "ms": 643
+        },
+        {
+          "input": "The customer ordered 3 blue shirts.",
+          "expected": {
+            "quantity": 3,
+            "color": "blue"
+          },
+          "output": {
+            "quantity": 3,
+            "color": "blue"
+          },
+          "pass": true,
+          "ms": 1329
+        },
+        {
+          "input": "The hotel reservation is for Alice and 2 guests.",
+          "expected": {
+            "name": "Alice",
+            "guests": 2
+          },
+          "output": {
+            "name": "Alice",
+            "guests": 3
+          },
+          "pass": false,
+          "ms": 1236
+        },
+        {
+          "input": "The payment has not been completed.",
+          "expected": {
+            "paid": false
+          },
+          "output": {
+            "paid": false
+          },
+          "pass": true,
+          "ms": 905
+        }
+      ]
+    }
+  ]
+}

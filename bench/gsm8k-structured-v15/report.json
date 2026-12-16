@@ -1,0 +1,674 @@
+{
+  "protocol": "local-ai-gsm8k-structured-exploratory-v1",
+  "platform": "linux",
+  "arch": "x64",
+  "node": "v24.24.0",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "logicalCpus": 9,
+  "totalMem": 10451402752,
+  "contextSize": 2048,
+  "temperature": 0,
+  "maxTokens": 32,
+  "system": "Solve the problem internally and return only the final numeric answer in the requested JSON object.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answer": {
+        "type": "integer"
+      }
+    },
+    "required": [
+      "answer"
+    ],
+    "additionalProperties": false
+  },
+  "note": "Small deterministic public test sample; not a full benchmark or contamination-free. Separate processes, one warmup, SDK overhead included, whole-process peak RSS, JS offline guard. Exploratory structured-answer protocol chosen after observing free-text budget failures; same sample, not independent holdout. Native grammar and Ajv validation. No routing promotion.",
+  "results": [
+    {
+      "profile": "fast",
+      "model": "qwen2.5-0.5b",
+      "weightBytes": 491400032,
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "warmupMs": 1659.9491839999998,
+      "peakRssBytes": 997670912,
+      "elapsedMs": 14205.048436,
+      "summary": {
+        "correct": 2,
+        "total": 20,
+        "invalid": 0,
+        "wrongNumeric": 18,
+        "errors": 0,
+        "truncated": 0,
+        "meanMs": 626.6308492499999
+      },
+      "records": [
+        {
+          "index": 7,
+          "promptHash": "ed010c6faeb6f7b3b3a9905e3b365f9e40c2a54c4519c7cc14257f7b4391ebdd",
+          "expected": "160",
+          "normalized": "160",
+          "response": "{\n    \"answer\": 160\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 117,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": true,
+          "ms": 773.8126189999998
+        },
+        {
+          "index": 16,
+          "promptHash": "7ac1a3b0eaea875be7f44a0dd17e3670ce337e8ceea3a5f0acc58b3a8df6dda9",
+          "expected": "230",
+          "normalized": "130",
+          "response": "{\n    \"answer\": 130\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 101,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 712.53168
+        },
+        {
+          "index": 109,
+          "promptHash": "652cbd9f68ad010511b1bdc7017d575a9b9a77e26dea992cd1d49dba3b25c230",
+          "expected": "28",
+          "normalized": "300",
+          "response": "{\n    \"answer\": 300\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 109,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 628.1803879999998
+        },
+        {
+          "index": 271,
+          "promptHash": "d3093d1ffcc05cc30fab23b18e7eea21a22a969eebbdad580cefc0bc8c48a07f",
+          "expected": "20",
+          "normalized": "14",
+          "response": "{\n    \"answer\": 14\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 95,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 594.1118489999999
+        },
+        {
+          "index": 315,
+          "promptHash": "e6ff9cf3bb6e9bb041514976c6db62625cc16b5d86ecef1b5fb40c5ade99933b",
+          "expected": "14",
+          "normalized": "18",
+          "response": "{\n    \"answer\": 18\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 104,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 687.2261419999995
+        },
+        {
+          "index": 395,
+          "promptHash": "320ef43c70d26318d721c50d7d919346fb8f6bc87980e8bf70a96de6c0638700",
+          "expected": "38",
+          "normalized": "20",
+          "response": "{\n    \"answer\": 20\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 120,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 621.0618119999999
+        },
+        {
+          "index": 435,
+          "promptHash": "dc94a8cf57ac03181c732421ae53f21e4ae2a90decc7c02c46300440eafb9921",
+          "expected": "5",
+          "normalized": "15",
+          "response": "{\n    \"answer\": 15\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 89,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 508.9821889999994
+        },
+        {
+          "index": 471,
+          "promptHash": "c992bd525159dcfcf441c8ec8d1cc433bfd2343600acf927ea88deb4918ef4ff",
+          "expected": "80",
+          "normalized": "12",
+          "response": "{\n    \"answer\": 12\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 113,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 619.8204290000003
+        },
+        {
+          "index": 498,
+          "promptHash": "3546de6d7aed2cee97dd22fa8abde1703cb14b6b0381f217018a0ebd055d01b8",
+          "expected": "40",
+          "normalized": "10",
+          "response": "{\n    \"answer\": 10\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 101,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 597.7749020000001
+        },
+        {
+          "index": 501,
+          "promptHash": "b1e5f2bbcf931158ab9d5f2219292e985761821ef54ed3280918bffe98ac9936",
+          "expected": "273",
+          "normalized": "364",
+          "response": "{\n    \"answer\": 364\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 110,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 652.5665719999997
+        },
+        {
+          "index": 549,
+          "promptHash": "d50dbf9bbc3219a11660ebdd7124f59df07e4337d7bc557e6d957f9c96c4cc53",
+          "expected": "398",
+          "normalized": "160",
+          "response": "{\n    \"answer\": 160\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 97,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 660.8121689999989
+        },
+        {
+          "index": 722,
+          "promptHash": "72f41bc4738580c6a1e6003c0cf1eefcd81d34f9644bce0d9b473c34d84f8266",
+          "expected": "255",
+          "normalized": "450",
+          "response": "{\n    \"answer\": 450\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 145,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 783.2538489999988
+        },
+        {
+          "index": 764,
+          "promptHash": "272f8a2aed85b8e87ee782a4bd8552e3d34983818533866a0e4ac8678d02b99f",
+          "expected": "14",
+          "normalized": "30",
+          "response": "{\n    \"answer\": 30\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 128,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 614.2969920000014
+        },
+        {
+          "index": 782,
+          "promptHash": "66404bc6f4f8a91028ec0512ff9479827acd1830e9fc4f33d5d8764359969274",
+          "expected": "54",
+          "normalized": "15",
+          "response": "{\n    \"answer\": 15\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 92,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 644.9621079999997
+        },
+        {
+          "index": 847,
+          "promptHash": "d8c982876607b45713320e15fe6a48e94e431c833f024827058d62d24e9a2e89",
+          "expected": "975",
+          "normalized": "300",
+          "response": "{\n    \"answer\": 300\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 87,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 563.4591200000013
+        },
+        {
+          "index": 902,
+          "promptHash": "7e7a20c1c3706fde6f881b15392a409be71b521b3a5b6acbc4ffc80bb6532d70",
+          "expected": "8",
+          "normalized": "10",
+          "response": "{\n    \"answer\": 10\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 90,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 551.9417570000005
+        },
+        {
+          "index": 1051,
+          "promptHash": "7b4d13f3a3d8c0ccf9911ec3cbf6a927eb3c8173744b9f23a946a4152a439ddf",
+          "expected": "15",
+          "normalized": "15",
+          "response": "{\n    \"answer\": 15\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 85,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": true,
+          "ms": 556.0252369999998
+        },
+        {
+          "index": 1055,
+          "promptHash": "c989127882c2a1e7cd28bc6367d0bb26797d3c38327479bb51447fdc20141415",
+          "expected": "2304",
+          "normalized": "144",
+          "response": "{\n    \"answer\": 144\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 91,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 558.9280999999992
+        },
+        {
+          "index": 1165,
+          "promptHash": "a3ea2a2ac8e302d05c855216d9f2bb52ea483ae75b29651a781561d48d8c4203",
+          "expected": "1248",
+          "normalized": "120",
+          "response": "{\n    \"answer\": 120\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 121,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 610.4477779999997
+        },
+        {
+          "index": 1210,
+          "promptHash": "4b2f7004548cb28d04342b7550e1cda504c29be2cf819196e4ef63beb8e25aa8",
+          "expected": "288",
+          "normalized": "120",
+          "response": "{\n    \"answer\": 120\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 108,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 592.4212929999994
+        }
+      ]
+    },
+    {
+      "profile": "quality",
+      "model": "qwen2.5-1.5b",
+      "weightBytes": 1117320736,
+      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "warmupMs": 3465.0601269999997,
+      "peakRssBytes": 2150670336,
+      "elapsedMs": 27458.235127,
+      "summary": {
+        "correct": 2,
+        "total": 20,
+        "invalid": 0,
+        "wrongNumeric": 18,
+        "errors": 0,
+        "truncated": 0,
+        "meanMs": 1199.0322672
+      },
+      "records": [
+        {
+          "index": 7,
+          "promptHash": "ed010c6faeb6f7b3b3a9905e3b365f9e40c2a54c4519c7cc14257f7b4391ebdd",
+          "expected": "160",
+          "normalized": "120",
+          "response": "{\n    \"answer\": 120\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 117,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 1366.6682380000002
+        },
+        {
+          "index": 16,
+          "promptHash": "7ac1a3b0eaea875be7f44a0dd17e3670ce337e8ceea3a5f0acc58b3a8df6dda9",
+          "expected": "230",
+          "normalized": "230",
+          "response": "{\n    \"answer\": 230\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 101,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": true,
+          "ms": 1447.8789129999996
+        },
+        {
+          "index": 109,
+          "promptHash": "652cbd9f68ad010511b1bdc7017d575a9b9a77e26dea992cd1d49dba3b25c230",
+          "expected": "28",
+          "normalized": "30",
+          "response": "{\n    \"answer\": 30\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 109,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 1339.2517450000005
+        },
+        {
+          "index": 271,
+          "promptHash": "d3093d1ffcc05cc30fab23b18e7eea21a22a969eebbdad580cefc0bc8c48a07f",
+          "expected": "20",
+          "normalized": "24",
+          "response": "{\n    \"answer\": 24\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 95,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 1069.9120710000007
+        },
+        {
+          "index": 315,
+          "promptHash": "e6ff9cf3bb6e9bb041514976c6db62625cc16b5d86ecef1b5fb40c5ade99933b",
+          "expected": "14",
+          "normalized": "20",
+          "response": "{\n    \"answer\": 20\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 104,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 1196.0620469999994
+        },
+        {
+          "index": 395,
+          "promptHash": "320ef43c70d26318d721c50d7d919346fb8f6bc87980e8bf70a96de6c0638700",
+          "expected": "38",
+          "normalized": "18",
+          "response": "{\n    \"answer\": 18\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 120,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 1296.510741
+        },
+        {
+          "index": 435,
+          "promptHash": "dc94a8cf57ac03181c732421ae53f21e4ae2a90decc7c02c46300440eafb9921",
+          "expected": "5",
+          "normalized": "4",
+          "response": "{\n    \"answer\": 4\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 89,
+            "evaluatedOutputTokens": 13
+          },
+          "pass": false,
+          "ms": 1025.4212370000005
+        },
+        {
+          "index": 471,
+          "promptHash": "c992bd525159dcfcf441c8ec8d1cc433bfd2343600acf927ea88deb4918ef4ff",
+          "expected": "80",
+          "normalized": "120",
+          "response": "{\n    \"answer\": 120\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 113,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 1196.229985
+        },
+        {
+          "index": 498,
+          "promptHash": "3546de6d7aed2cee97dd22fa8abde1703cb14b6b0381f217018a0ebd055d01b8",
+          "expected": "40",
+          "normalized": "11",
+          "response": "{\n    \"answer\": 11\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 101,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 1146.6752610000003
+        },
+        {
+          "index": 501,
+          "promptHash": "b1e5f2bbcf931158ab9d5f2219292e985761821ef54ed3280918bffe98ac9936",
+          "expected": "273",
+          "normalized": "182",
+          "response": "{\n    \"answer\": 182\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 110,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 1176.0825719999993
+        },
+        {
+          "index": 549,
+          "promptHash": "d50dbf9bbc3219a11660ebdd7124f59df07e4337d7bc557e6d957f9c96c4cc53",
+          "expected": "398",
+          "normalized": "160",
+          "response": "{\n    \"answer\": 160\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 97,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 1032.1071570000022
+        },
+        {
+          "index": 722,
+          "promptHash": "72f41bc4738580c6a1e6003c0cf1eefcd81d34f9644bce0d9b473c34d84f8266",
+          "expected": "255",
+          "normalized": "140",
+          "response": "{\n    \"answer\": 140\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 145,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 1371.9427050000013
+        },
+        {
+          "index": 764,
+          "promptHash": "272f8a2aed85b8e87ee782a4bd8552e3d34983818533866a0e4ac8678d02b99f",
+          "expected": "14",
+          "normalized": "16",
+          "response": "{\n    \"answer\": 16\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 128,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 1185.667171000001
+        },
+        {
+          "index": 782,
+          "promptHash": "66404bc6f4f8a91028ec0512ff9479827acd1830e9fc4f33d5d8764359969274",
+          "expected": "54",
+          "normalized": "45",
+          "response": "{\n    \"answer\": 45\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 92,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 1098.0632049999986
+        },
+        {
+          "index": 847,
+          "promptHash": "d8c982876607b45713320e15fe6a48e94e431c833f024827058d62d24e9a2e89",
+          "expected": "975",
+          "normalized": "450",
+          "response": "{\n    \"answer\": 450\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 87,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 1021.1117319999976
+        },
+        {
+          "index": 902,
+          "promptHash": "7e7a20c1c3706fde6f881b15392a409be71b521b3a5b6acbc4ffc80bb6532d70",
+          "expected": "8",
+          "normalized": "8",
+          "response": "{\n    \"answer\": 8\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 90,
+            "evaluatedOutputTokens": 13
+          },
+          "pass": true,
+          "ms": 1019.3162420000008
+        },
+        {
+          "index": 1051,
+          "promptHash": "7b4d13f3a3d8c0ccf9911ec3cbf6a927eb3c8173744b9f23a946a4152a439ddf",
+          "expected": "15",
+          "normalized": "12",
+          "response": "{\n    \"answer\": 12\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 85,
+            "evaluatedOutputTokens": 12
+          },
+          "pass": false,
+          "ms": 1010.6745929999997
+        },
+        {
+          "index": 1055,
+          "promptHash": "c989127882c2a1e7cd28bc6367d0bb26797d3c38327479bb51447fdc20141415",
+          "expected": "2304",
+          "normalized": "1584",
+          "response": "{\n    \"answer\": 1584\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 91,
+            "evaluatedOutputTokens": 16
+          },
+          "pass": false,
+          "ms": 1280.2810790000003
+        },
+        {
+          "index": 1165,
+          "promptHash": "a3ea2a2ac8e302d05c855216d9f2bb52ea483ae75b29651a781561d48d8c4203",
+          "expected": "1248",
+          "normalized": "1440",
+          "response": "{\n    \"answer\": 1440\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 121,
+            "evaluatedOutputTokens": 16
+          },
+          "pass": false,
+          "ms": 1371.1231819999994
+        },
+        {
+          "index": 1210,
+          "promptHash": "4b2f7004548cb28d04342b7550e1cda504c29be2cf819196e4ef63beb8e25aa8",
+          "expected": "288",
+          "normalized": "60",
+          "response": "{\n    \"answer\": 60\n}",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 108,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 1329.6654679999992
+        }
+      ]
+    }
+  ],
+  "paired": {
+    "bothCorrect": 0,
+    "smallOnly": 2,
+    "mediumOnly": 2,
+    "bothWrong": 16
+  }
+}

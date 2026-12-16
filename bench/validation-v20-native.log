@@ -1,0 +1,16 @@
+[
+  {
+    mode: 'default',
+    correct: 21,
+    total: 40,
+    errors: 0,
+    meanMs: 94.21728372500012
+  },
+  {
+    mode: 'news',
+    correct: 25,
+    total: 40,
+    errors: 0,
+    meanMs: 101.0617537250001
+  }
+]

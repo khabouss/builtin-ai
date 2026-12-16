@@ -1,0 +1,41 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "note": "Synthetic vectors isolate exact search and JSON storage. Self-match is correctness, not semantic relevance. No model inference or ANN backend.",
+  "results": [
+    {
+      "chunks": 100,
+      "dimension": 384,
+      "indexMs": 9.008658000000011,
+      "saveMs": 5.19007400000001,
+      "loadMs": 5.564676000000006,
+      "bytes": 216460,
+      "p50Ms": 0.12387599999999566,
+      "p95Ms": 0.8153039999999976,
+      "selfMatches": 20
+    },
+    {
+      "chunks": 1000,
+      "dimension": 384,
+      "indexMs": 56.25600200000001,
+      "saveMs": 15.08114599999999,
+      "loadMs": 42.776185,
+      "bytes": 2164960,
+      "p50Ms": 0.7583989999999972,
+      "p95Ms": 2.2266139999999837,
+      "selfMatches": 20
+    },
+    {
+      "chunks": 5000,
+      "dimension": 384,
+      "indexMs": 271.594645,
+      "saveMs": 56.86428100000006,
+      "loadMs": 329.033007,
+      "bytes": 10832960,
+      "p50Ms": 3.9806169999999383,
+      "p95Ms": 10.913357000000019,
+      "selfMatches": 20
+    }
+  ]
+}

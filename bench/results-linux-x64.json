@@ -1,0 +1,61 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "results": [
+    {
+      "task": "generation",
+      "elapsedMs": 2073,
+      "rssBeforeMiB": 45,
+      "rssAfterMiB": 772,
+      "result": "Paris"
+    },
+    {
+      "task": "generation-warm",
+      "elapsedMs": 320,
+      "rssBeforeMiB": 772,
+      "rssAfterMiB": 775,
+      "result": "4"
+    },
+    {
+      "task": "embedding",
+      "elapsedMs": 11116,
+      "rssBeforeMiB": 775,
+      "rssAfterMiB": 327,
+      "result": {
+        "dimension": 384
+      }
+    },
+    {
+      "task": "classification",
+      "elapsedMs": 9510,
+      "rssBeforeMiB": 327,
+      "rssAfterMiB": 756,
+      "result": [
+        {
+          "label": "sports",
+          "score": 0.9891856047941976
+        },
+        {
+          "label": "cooking",
+          "score": 0.010814395205802518
+        }
+      ]
+    },
+    {
+      "task": "translation",
+      "elapsedMs": 13786,
+      "rssBeforeMiB": 756,
+      "rssAfterMiB": 2556,
+      "result": "Bonjour, comment est-ce que vous \u00eates?"
+    },
+    {
+      "task": "summarization",
+      "elapsedMs": 11383,
+      "rssBeforeMiB": 2556,
+      "rssAfterMiB": 1683,
+      "result": " A new park opened Monday in a new park in a two-year project. Residents celebrated with a picnic. The project took two years. The new park was opened Monday. The park opened in a park in the same area as"
+    }
+  ],
+  "notes": "Cached CPU smoke benchmark from this cloud host, before final summary decoding tuning and SHA-256 cache verification. Not standardized or cross-platform; RSS is sampled, not peak."
+}

@@ -1,0 +1,68 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> local-ai@0.9.0 test
+> npm run build && node --test test/*.test.mjs
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> local-ai@0.9.0 build
+> tsc -p tsconfig.json
+
+✔ gguf shared download: first caller cancellation does not cancel other waiter (41.25446ms)
+✔ gguf shared download: last cancellation aborts transport; new caller can retry (9.962891ms)
+✔ onnx shared download: first caller cancellation does not cancel other waiter (7.185107ms)
+✔ onnx shared download: last cancellation aborts transport; new caller can retry (14.086459ms)
+✔ GGUF oversized response stops before publishing a file (6.931716ms)
+✔ routes all specialized tasks and preserves SDK return shapes (13.83991ms)
+✔ structured extraction, explicit tool invocation, invalid schema result rejected (47.505638ms)
+✔ chat history, plugin registration and runtime switching (5.183828ms)
+✔ WAV encode/decode and resampling (0.992677ms)
+✔ loopback OpenAI subset: auth, embeddings, chat, SSE, unsupported requests (78.934506ms)
+✔ task-only API uses specialized translation and summary, never LLM fallback (8.206137ms)
+✔ QA masks question, special tokens and padding, compares explicit null (2.98247ms)
+✔ ask returns exact UTF-16 source quotation and metadata (1.871584ms)
+✔ ask rejects fabricated, weak or malformed spans (1.270675ms)
+✔ ambiguous quotes abstain rather than invent offsets (0.204286ms)
+✔ empty index, option validation, cancellation and closed state (0.588171ms)
+✔ queue bounded, queued cancellation resolves before active job, FIFO and close drain (47.641843ms)
+✔ zero-wait queue can be reused immediately after success or failure (16.336731ms)
+✔ HTTP rejects unsafe host, browser origin, content type, bad JSON, oversized fixed/chunked body (82.857965ms)
+✔ HTTP returns overload promptly and deadline even for non-cooperative backend; recovers (168.085832ms)
+✔ HTTP forwards true finish reason and usage; stream reports length, close idempotent (9.938874ms)
+✔ HTTP disconnect aborts active request (4.422798ms)
+✔ active non-cooperative SDK backend discards results after cancellation (1.213989ms)
+✔ slow HTTP streaming client cannot accumulate unlimited pending writes (29.376752ms)
+✔ Florence-2 is explicit, pinned q4 only and not routed to unrelated tasks (0.516183ms)
+✔ CPU-oriented model selection (1.026879ms)
+✔ offline cache never downloads (10.378612ms)
+✔ SDK passes requests to the backend and streams chunks (5.391339ms)
+✔ concurrent requests are serialized; failure does not poison the queue (35.737304ms)
+✔ stream propagates backend failure (2.561359ms)
+✔ model download caches atomically and deduplicates (14.08781ms)
+✔ pinned model SHA-256 rejects altered downloads and cached files (7.198989ms)
+✔ chunk offsets preserve source and do not split Unicode surrogate pairs (1.25423ms)
+✔ cosine retrieval, deterministic ties, thresholds, source titles and offsets (1.553739ms)
+✔ update replaces all old chunks, delete by document, empty index needs no embedder (4.573954ms)
+✔ persistence round trip, mismatched embedding identity and chunk config rejected (35.578145ms)
+✔ corrupt index rejects malformed dimensions, offsets, duplicate entries, unsupported version (9.018745ms)
+✔ invalid or failed embeddings cannot mutate existing index (0.887169ms)
+✔ upsert commits atomically across batches and queued mutation order; abort discards changes (0.484526ms)
+✔ capacity checks and pathological overlap fail before model calls (1.236744ms)
+✔ SDK built-in identity and explicit custom task embedding identity (5.749216ms)
+✔ atomic replacement can persist a second committed snapshot and an empty snapshot (11.619312ms)
+✔ oversize snapshot is rejected before parse or embedding (3.95027ms)
+✔ search rejects mismatched embedding dimension and cancellation (0.426529ms)
+✔ verified store pins revision, deduplicates downloads and verifies both hash algorithms (35.110283ms)
+✔ corrupted downloads fail closed and leave no partial weights (11.109457ms)
+✔ offline legacy migration verifies old files before copying (22.238786ms)
+✔ oversized assets and path traversal are rejected (9.317302ms)
+✔ unknown models require explicit trust and invalid threads are rejected (1.507899ms)
+✔ translation routing promotes only measured language pairs (0.423604ms)
+ℹ tests 50
+ℹ suites 0
+ℹ pass 50
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 710.507782

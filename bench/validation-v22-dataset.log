@@ -1,0 +1,2 @@
+news 100 excluded 140 Counter({'sports': 25, 'world': 25, 'science and technology': 25, 'business': 25})
+sentiment 100 excluded 100 Counter({'negative': 50, 'positive': 50})

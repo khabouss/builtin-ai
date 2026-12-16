@@ -1,0 +1,91 @@
+{
+  "name": "builtin-ai",
+  "version": "1.0.0",
+  "description": "AI as a native dependency, not an external service. CPU-first local inference for Node.js.",
+  "keywords": [
+    "ai",
+    "llm",
+    "local",
+    "offline",
+    "llama.cpp",
+    "onnx",
+    "embeddings",
+    "semantic-search",
+    "transcription",
+    "text-to-speech",
+    "openai-compatible",
+    "cpu"
+  ],
+  "author": "Taha Khabouss <tahakhabouss@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/khabouss/builtin-ai.git"
+  },
+  "homepage": "https://github.com/khabouss/builtin-ai#readme",
+  "bugs": {
+    "url": "https://github.com/khabouss/builtin-ai/issues"
+  },
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./server": {
+      "types": "./dist/server.d.ts",
+      "import": "./dist/server.js"
+    }
+  },
+  "bin": {
+    "builtin-ai": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "test:e2e": "npm run build && node --test test/inference.e2e.mjs",
+    "prepack": "npm run build",
+    "test:integration": "npm run build && node --test test/*.integration.mjs",
+    "bench": "npm run build && node bench/run.mjs",
+    "bench:translation": "npm run build && node bench/translation-quality.mjs",
+    "bench:threads": "npm run build && node bench/thread-tuning.mjs",
+    "bench:generation": "npm run build && node bench/generation-quality.mjs",
+    "bench:vision": "npm run build && node bench/vision-quality.mjs",
+    "pack:profiles": "npm run build && node scripts/pack-profiles.mjs",
+    "test:packages": "node scripts/test-packages.mjs",
+    "bench:retrieval": "npm run build && node bench/retrieval-quality.mjs",
+    "bench:retrieval-scale": "npm run build && node bench/retrieval-scale.mjs",
+    "bench:qa": "npm run build && node --import ./test/offline-guard.mjs bench/qa-quality.mjs",
+    "bench:routing": "npm run build && node bench/routing-quality.mjs",
+    "test:offline-native": "npm run build && node scripts/test-native-offline.mjs",
+    "bench:boolq:prepare": "node bench/prepare-boolq.mjs",
+    "bench:boolq": "npm run build && node bench/boolq.mjs",
+    "bench:gsm8k:prepare": "node bench/prepare-gsm8k.mjs",
+    "bench:gsm8k": "npm run build && node bench/gsm8k.mjs",
+    "bench:gsm8k:structured:prepare": "node bench/prepare-gsm8k-structured.mjs",
+    "bench:gsm8k:structured": "npm run build && node bench/gsm8k-structured.mjs",
+    "bench:calculator": "npm run build && node bench/calculator-quality.mjs",
+    "bench:gsm8k:calculator:prepare": "node bench/prepare-gsm8k-calculator.mjs",
+    "bench:gsm8k:calculator": "npm run build && node bench/gsm8k-calculator.mjs",
+    "bench:gsm8k:constrained:prepare": "npm run build && node bench/prepare-gsm8k-constrained.mjs",
+    "bench:gsm8k:constrained": "npm run build && node bench/gsm8k-constrained.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2",
+    "ajv": "8.20.0",
+    "node-llama-cpp": "3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  }
+}

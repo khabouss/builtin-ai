@@ -1,0 +1,4 @@
+Runtime source changes limited to ['src/calculator.ts', 'src/index.ts', 'src/structured.ts', 'src/backend.ts']
+local-ai 56308 8a00735c9e6bce0101b7dd4aae7256bdf76e4930212c3702d114251a5b298701 39 entries; all dist files match
+local-ai-text 55936 eb4ea167a7e23e69b1962c805094de482e168adbd9edb003b3a8e4113809f5df 39 entries; all dist files match
+local-ai-tasks 55916 2fa419e27f592d11e27714174b2bd3d7821cc1dc83d3bd600ba9f6cc6bf791bc 39 entries; all dist files match

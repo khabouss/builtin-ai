@@ -1,0 +1,59 @@
+{
+  "mode": "multilingual",
+  "model": "Xenova/paraphrase-multilingual-MiniLM-L12-v2",
+  "embeddingId": "Xenova/paraphrase-multilingual-MiniLM-L12-v2@2c4055b12046f11709e9df2c122e59ffbdc2f900:q8:mean-normalized-v1",
+  "revision": "2c4055b12046f11709e9df2c122e59ffbdc2f900",
+  "assetBytes": 150155722,
+  "warmupMs": 2665.871236,
+  "sampledRss": 600272896,
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "threads": 2,
+  "runs": [
+    {
+      "config": "en-fr",
+      "queryLang": "en",
+      "targetLang": "fr",
+      "count": 100,
+      "buildMs": 1796.2913520000002,
+      "meanQueryMs": 15.899120970000013,
+      "recall1": 93,
+      "recall5": 97,
+      "mrr": 0.9482106782106783
+    },
+    {
+      "config": "en-fr",
+      "queryLang": "fr",
+      "targetLang": "en",
+      "count": 100,
+      "buildMs": 1142.80184,
+      "meanQueryMs": 8.579685870000048,
+      "recall1": 93,
+      "recall5": 96,
+      "mrr": 0.9448730158730159
+    },
+    {
+      "config": "ar-en",
+      "queryLang": "ar",
+      "targetLang": "en",
+      "count": 99,
+      "buildMs": 677.4785599999996,
+      "meanQueryMs": 5.905172262626145,
+      "recall1": 82,
+      "recall5": 92,
+      "mrr": 0.8742311708889249
+    },
+    {
+      "config": "ar-en",
+      "queryLang": "en",
+      "targetLang": "ar",
+      "count": 99,
+      "buildMs": 788.5209840000007,
+      "meanQueryMs": 5.5636296767675555,
+      "recall1": 86,
+      "recall5": 95,
+      "mrr": 0.9086096087211383
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+First artifact verification script failed due to PosixPath.read() typo; corrected to read_bytes() and reran.

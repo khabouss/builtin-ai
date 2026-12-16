@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-11T18:37:39.807Z",
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "parentNetns": "net:[4026532879]",
+  "status": 0,
+  "signal": null,
+  "stdout": "{\"before\":{\"ns\":\"net:[4026532317]\",\"interfaces\":[\"lo\"],\"ipv4Routes\":[],\"ipv6External\":[]},\"after\":{\"ns\":\"net:[4026532317]\",\"interfaces\":[\"lo\"],\"ipv4Routes\":[],\"ipv6External\":[]},\"deniedBefore\":\"ENETUNREACH\",\"deniedAfter\":\"ENETUNREACH\",\"answer\":\"Paris\",\"extracted\":{\"count\":3},\"autoPlan\":{\"task\":\"generate\",\"modelId\":\"qwen2.5-0.5b\",\"reason\":\"offline-fallback\",\"weightBytes\":491400032,\"evidence\":{\"correct\":5,\"total\":8,\"meanMs\":852.49,\"peakRssBytes\":1042137088}},\"actualModelIds\":[\"qwen2.5-0.5b\",\"qwen2.5-0.5b\"],\"embeddingDimensions\":[384,384],\"retrieval\":\"train\",\"qa\":{\"answer\":\"12:30\",\"source\":\"cafeteria\",\"abstention\":\"insufficient_evidence\"},\"emptyCacheRejected\":true}\n",
+  "stderr": ""
+}

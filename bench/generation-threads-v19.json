@@ -1,0 +1,490 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "parallelism": 9,
+  "totalmem": 10451402752,
+  "rows": [
+    {
+      "round": 1,
+      "requested": 1,
+      "cold": {
+        "answer": "Paris",
+        "ms": 2551.416581,
+        "finishReason": "stop",
+        "evaluatedInputTokens": 85,
+        "evaluatedOutputTokens": 2,
+        "idealThreads": 1,
+        "currentThreads": 1
+      },
+      "warm": [
+        {
+          "answer": "Paris",
+          "ms": 801.2143059999999,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 1,
+          "currentThreads": 1
+        },
+        {
+          "answer": "Paris",
+          "ms": 823.1155269999999,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 1,
+          "currentThreads": 1
+        },
+        {
+          "answer": "Paris",
+          "ms": 786.3740530000005,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 1,
+          "currentThreads": 1
+        },
+        {
+          "answer": "Paris",
+          "ms": 928.4493569999995,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 1,
+          "currentThreads": 1
+        },
+        {
+          "answer": "Paris",
+          "ms": 768.6411740000003,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 1,
+          "currentThreads": 1
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "requested": 4,
+      "cold": {
+        "answer": "Paris",
+        "ms": 1595.1619470000005,
+        "finishReason": "stop",
+        "evaluatedInputTokens": 85,
+        "evaluatedOutputTokens": 2,
+        "idealThreads": 4,
+        "currentThreads": 4
+      },
+      "warm": [
+        {
+          "answer": "Paris",
+          "ms": 292.4888979999996,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        },
+        {
+          "answer": "Paris",
+          "ms": 300.42144599999847,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        },
+        {
+          "answer": "Paris",
+          "ms": 289.36610199999996,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        },
+        {
+          "answer": "Paris",
+          "ms": 278.09462299999905,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        },
+        {
+          "answer": "Paris",
+          "ms": 273.4895980000001,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "requested": 2,
+      "cold": {
+        "answer": "Paris",
+        "ms": 1805.9850880000013,
+        "finishReason": "stop",
+        "evaluatedInputTokens": 85,
+        "evaluatedOutputTokens": 2,
+        "idealThreads": 2,
+        "currentThreads": 2
+      },
+      "warm": [
+        {
+          "answer": "Paris",
+          "ms": 466.0807159999986,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 2,
+          "currentThreads": 2
+        },
+        {
+          "answer": "Paris",
+          "ms": 449.19699200000105,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 2,
+          "currentThreads": 2
+        },
+        {
+          "answer": "Paris",
+          "ms": 459.5422240000007,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 2,
+          "currentThreads": 2
+        },
+        {
+          "answer": "Paris",
+          "ms": 464.4047760000012,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 2,
+          "currentThreads": 2
+        },
+        {
+          "answer": "Paris",
+          "ms": 543.8819440000007,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 2,
+          "currentThreads": 2
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "requested": "default",
+      "cold": {
+        "answer": "Paris",
+        "ms": 1570.9922189999997,
+        "finishReason": "stop",
+        "evaluatedInputTokens": 85,
+        "evaluatedOutputTokens": 2,
+        "idealThreads": 4,
+        "currentThreads": 4
+      },
+      "warm": [
+        {
+          "answer": "Paris",
+          "ms": 277.9648470000011,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        },
+        {
+          "answer": "Paris",
+          "ms": 337.1364819999999,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        },
+        {
+          "answer": "Paris",
+          "ms": 297.04622800000107,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        },
+        {
+          "answer": "Paris",
+          "ms": 261.74419200000193,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        },
+        {
+          "answer": "Paris",
+          "ms": 263.3040739999997,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "requested": "default",
+      "cold": {
+        "answer": "Paris",
+        "ms": 1637.3504319999993,
+        "finishReason": "stop",
+        "evaluatedInputTokens": 85,
+        "evaluatedOutputTokens": 2,
+        "idealThreads": 4,
+        "currentThreads": 4
+      },
+      "warm": [
+        {
+          "answer": "Paris",
+          "ms": 310.84072500000184,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        },
+        {
+          "answer": "Paris",
+          "ms": 259.6477610000002,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        },
+        {
+          "answer": "Paris",
+          "ms": 257.6602329999987,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        },
+        {
+          "answer": "Paris",
+          "ms": 261.80705800000214,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        },
+        {
+          "answer": "Paris",
+          "ms": 297.7944290000014,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "requested": 2,
+      "cold": {
+        "answer": "Paris",
+        "ms": 1759.9358659999998,
+        "finishReason": "stop",
+        "evaluatedInputTokens": 85,
+        "evaluatedOutputTokens": 2,
+        "idealThreads": 2,
+        "currentThreads": 2
+      },
+      "warm": [
+        {
+          "answer": "Paris",
+          "ms": 459.1090729999996,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 2,
+          "currentThreads": 2
+        },
+        {
+          "answer": "Paris",
+          "ms": 467.76189499999964,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 2,
+          "currentThreads": 2
+        },
+        {
+          "answer": "Paris",
+          "ms": 454.8440389999996,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 2,
+          "currentThreads": 2
+        },
+        {
+          "answer": "Paris",
+          "ms": 458.85320800000045,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 2,
+          "currentThreads": 2
+        },
+        {
+          "answer": "Paris",
+          "ms": 466.197487999998,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 2,
+          "currentThreads": 2
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "requested": 4,
+      "cold": {
+        "answer": "Paris",
+        "ms": 1576.5760719999998,
+        "finishReason": "stop",
+        "evaluatedInputTokens": 85,
+        "evaluatedOutputTokens": 2,
+        "idealThreads": 4,
+        "currentThreads": 4
+      },
+      "warm": [
+        {
+          "answer": "Paris",
+          "ms": 279.282099,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        },
+        {
+          "answer": "Paris",
+          "ms": 266.05132500000036,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        },
+        {
+          "answer": "Paris",
+          "ms": 277.66232899999886,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        },
+        {
+          "answer": "Paris",
+          "ms": 286.1758269999991,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        },
+        {
+          "answer": "Paris",
+          "ms": 277.68019300000014,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 4,
+          "currentThreads": 4
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "requested": 1,
+      "cold": {
+        "answer": "Paris",
+        "ms": 2097.3610119999976,
+        "finishReason": "stop",
+        "evaluatedInputTokens": 85,
+        "evaluatedOutputTokens": 2,
+        "idealThreads": 1,
+        "currentThreads": 1
+      },
+      "warm": [
+        {
+          "answer": "Paris",
+          "ms": 766.3240700000024,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 1,
+          "currentThreads": 1
+        },
+        {
+          "answer": "Paris",
+          "ms": 760.0739560000002,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 1,
+          "currentThreads": 1
+        },
+        {
+          "answer": "Paris",
+          "ms": 745.1726140000028,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 1,
+          "currentThreads": 1
+        },
+        {
+          "answer": "Paris",
+          "ms": 774.5696470000003,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 1,
+          "currentThreads": 1
+        },
+        {
+          "answer": "Paris",
+          "ms": 760.5575919999974,
+          "finishReason": "stop",
+          "evaluatedInputTokens": 85,
+          "evaluatedOutputTokens": 2,
+          "idealThreads": 1,
+          "currentThreads": 1
+        }
+      ]
+    }
+  ]
+}

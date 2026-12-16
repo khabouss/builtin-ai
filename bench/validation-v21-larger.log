@@ -1,0 +1,17 @@
+{
+  model: 'Xenova/nli-deberta-v3-small',
+  revision: '6bc2a55c7c0f7e2bc68de60bb248e523e2612abb',
+  modelBytes: 181098615,
+  template: 'This news article is about {}.',
+  threads: 2,
+  node: 'v24.24.0',
+  platform: 'linux',
+  arch: 'x64',
+  warmupMs: 3659.339096,
+  startRss: 48922624,
+  maxSampledRss: 654475264,
+  correct: 62,
+  total: 100,
+  errors: 0,
+  meanMs: 106.90130544999998
+}

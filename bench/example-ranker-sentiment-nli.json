@@ -1,0 +1,3624 @@
+{
+  "summary": {
+    "domain": "sentiment",
+    "mode": "nli",
+    "model": "Xenova/nli-deberta-v3-xsmall",
+    "revision": "2a4f614a701367a02d51389039afc998faeda637",
+    "modelBytes": 95904560,
+    "threads": 2,
+    "batchSize": 1,
+    "node": "v24.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "modelWarmupMs": 3281.8288500000003,
+    "prepareMs": 0,
+    "maxSampledRss": 666337280,
+    "correct": 174,
+    "total": 200,
+    "errors": 0,
+    "meanMsPerExample": 32.71281579000006,
+    "meanMsWithPreparation": 32.71281579000006
+  },
+  "rows": [
+    {
+      "index": 12,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.5427495627210108
+        },
+        {
+          "label": "negative",
+          "score": 0.4572504372789891
+        }
+      ],
+      "error": null,
+      "batch": 0,
+      "batchSize": 1,
+      "batchMs": 37.8786369999998
+    },
+    {
+      "index": 35,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9434398723439528
+        },
+        {
+          "label": "positive",
+          "score": 0.056560127656047336
+        }
+      ],
+      "error": null,
+      "batch": 1,
+      "batchSize": 1,
+      "batchMs": 21.77756599999975
+    },
+    {
+      "index": 63,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9745729531590671
+        },
+        {
+          "label": "positive",
+          "score": 0.02542704684093291
+        }
+      ],
+      "error": null,
+      "batch": 2,
+      "batchSize": 1,
+      "batchMs": 24.68264500000032
+    },
+    {
+      "index": 65,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9686410137632951
+        },
+        {
+          "label": "negative",
+          "score": 0.03135898623670481
+        }
+      ],
+      "error": null,
+      "batch": 3,
+      "batchSize": 1,
+      "batchMs": 36.58290100000022
+    },
+    {
+      "index": 75,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.6960948870326257
+        },
+        {
+          "label": "positive",
+          "score": 0.30390511296737427
+        }
+      ],
+      "error": null,
+      "batch": 4,
+      "batchSize": 1,
+      "batchMs": 24.909599999999955
+    },
+    {
+      "index": 78,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9718204702181404
+        },
+        {
+          "label": "negative",
+          "score": 0.0281795297818596
+        }
+      ],
+      "error": null,
+      "batch": 5,
+      "batchSize": 1,
+      "batchMs": 32.1122049999999
+    },
+    {
+      "index": 93,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9162503561401496
+        },
+        {
+          "label": "positive",
+          "score": 0.0837496438598504
+        }
+      ],
+      "error": null,
+      "batch": 6,
+      "batchSize": 1,
+      "batchMs": 38.511363000000074
+    },
+    {
+      "index": 98,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9766150396730287
+        },
+        {
+          "label": "positive",
+          "score": 0.023384960326971318
+        }
+      ],
+      "error": null,
+      "batch": 7,
+      "batchSize": 1,
+      "batchMs": 31.495436000000154
+    },
+    {
+      "index": 102,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8084439162094552
+        },
+        {
+          "label": "positive",
+          "score": 0.19155608379054473
+        }
+      ],
+      "error": null,
+      "batch": 8,
+      "batchSize": 1,
+      "batchMs": 31.33510400000023
+    },
+    {
+      "index": 106,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.8974598785706238
+        },
+        {
+          "label": "negative",
+          "score": 0.10254012142937609
+        }
+      ],
+      "error": null,
+      "batch": 9,
+      "batchSize": 1,
+      "batchMs": 40.319894000000204
+    },
+    {
+      "index": 111,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.7364199472108583
+        },
+        {
+          "label": "positive",
+          "score": 0.2635800527891416
+        }
+      ],
+      "error": null,
+      "batch": 10,
+      "batchSize": 1,
+      "batchMs": 22.264646999999968
+    },
+    {
+      "index": 123,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9826180492141341
+        },
+        {
+          "label": "negative",
+          "score": 0.0173819507858658
+        }
+      ],
+      "error": null,
+      "batch": 11,
+      "batchSize": 1,
+      "batchMs": 21.395395000000008
+    },
+    {
+      "index": 161,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.8243141183907262
+        },
+        {
+          "label": "negative",
+          "score": 0.17568588160927376
+        }
+      ],
+      "error": null,
+      "batch": 12,
+      "batchSize": 1,
+      "batchMs": 34.79407100000026
+    },
+    {
+      "index": 163,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9634314689436582
+        },
+        {
+          "label": "negative",
+          "score": 0.03656853105634184
+        }
+      ],
+      "error": null,
+      "batch": 13,
+      "batchSize": 1,
+      "batchMs": 30.095166999999947
+    },
+    {
+      "index": 164,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9570990074608979
+        },
+        {
+          "label": "negative",
+          "score": 0.04290099253910207
+        }
+      ],
+      "error": null,
+      "batch": 14,
+      "batchSize": 1,
+      "batchMs": 27.925955999999587
+    },
+    {
+      "index": 173,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.746553588372534
+        },
+        {
+          "label": "positive",
+          "score": 0.25344641162746584
+        }
+      ],
+      "error": null,
+      "batch": 15,
+      "batchSize": 1,
+      "batchMs": 37.85764700000027
+    },
+    {
+      "index": 179,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8328412510367639
+        },
+        {
+          "label": "positive",
+          "score": 0.1671587489632362
+        }
+      ],
+      "error": null,
+      "batch": 16,
+      "batchSize": 1,
+      "batchMs": 40.772793999999976
+    },
+    {
+      "index": 181,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9671410195227386
+        },
+        {
+          "label": "negative",
+          "score": 0.03285898047726147
+        }
+      ],
+      "error": null,
+      "batch": 17,
+      "batchSize": 1,
+      "batchMs": 25.474898999999823
+    },
+    {
+      "index": 182,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.8546826468597385
+        },
+        {
+          "label": "negative",
+          "score": 0.14531735314026142
+        }
+      ],
+      "error": null,
+      "batch": 18,
+      "batchSize": 1,
+      "batchMs": 20.643158000000312
+    },
+    {
+      "index": 209,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.683570760260898
+        },
+        {
+          "label": "positive",
+          "score": 0.31642923973910203
+        }
+      ],
+      "error": null,
+      "batch": 19,
+      "batchSize": 1,
+      "batchMs": 42.360427999999956
+    },
+    {
+      "index": 243,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.835379274785618
+        },
+        {
+          "label": "negative",
+          "score": 0.16462072521438195
+        }
+      ],
+      "error": null,
+      "batch": 20,
+      "batchSize": 1,
+      "batchMs": 42.941836999999396
+    },
+    {
+      "index": 245,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9366552680851085
+        },
+        {
+          "label": "positive",
+          "score": 0.06334473191489165
+        }
+      ],
+      "error": null,
+      "batch": 21,
+      "batchSize": 1,
+      "batchMs": 30.70057900000029
+    },
+    {
+      "index": 266,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9887274472568178
+        },
+        {
+          "label": "positive",
+          "score": 0.011272552743182103
+        }
+      ],
+      "error": null,
+      "batch": 22,
+      "batchSize": 1,
+      "batchMs": 35.82446000000073
+    },
+    {
+      "index": 267,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9592478751476771
+        },
+        {
+          "label": "negative",
+          "score": 0.040752124852322894
+        }
+      ],
+      "error": null,
+      "batch": 23,
+      "batchSize": 1,
+      "batchMs": 27.851736999999957
+    },
+    {
+      "index": 271,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8271097220248822
+        },
+        {
+          "label": "positive",
+          "score": 0.17289027797511775
+        }
+      ],
+      "error": null,
+      "batch": 24,
+      "batchSize": 1,
+      "batchMs": 71.55540099999962
+    },
+    {
+      "index": 277,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9778720578587446
+        },
+        {
+          "label": "positive",
+          "score": 0.022127942141255474
+        }
+      ],
+      "error": null,
+      "batch": 25,
+      "batchSize": 1,
+      "batchMs": 44.87009300000045
+    },
+    {
+      "index": 289,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9667419759320495
+        },
+        {
+          "label": "positive",
+          "score": 0.03325802406795052
+        }
+      ],
+      "error": null,
+      "batch": 26,
+      "batchSize": 1,
+      "batchMs": 42.06127099999958
+    },
+    {
+      "index": 308,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.7202560627772527
+        },
+        {
+          "label": "positive",
+          "score": 0.2797439372227472
+        }
+      ],
+      "error": null,
+      "batch": 27,
+      "batchSize": 1,
+      "batchMs": 37.368626000000404
+    },
+    {
+      "index": 309,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9639399864782796
+        },
+        {
+          "label": "negative",
+          "score": 0.036060013521720495
+        }
+      ],
+      "error": null,
+      "batch": 28,
+      "batchSize": 1,
+      "batchMs": 32.41724599999998
+    },
+    {
+      "index": 315,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9925133705657574
+        },
+        {
+          "label": "positive",
+          "score": 0.007486629434242452
+        }
+      ],
+      "error": null,
+      "batch": 29,
+      "batchSize": 1,
+      "batchMs": 35.03059800000028
+    },
+    {
+      "index": 319,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9955187632231373
+        },
+        {
+          "label": "negative",
+          "score": 0.0044812367768628835
+        }
+      ],
+      "error": null,
+      "batch": 30,
+      "batchSize": 1,
+      "batchMs": 34.001790999999685
+    },
+    {
+      "index": 320,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.818465796806301
+        },
+        {
+          "label": "negative",
+          "score": 0.18153420319369898
+        }
+      ],
+      "error": null,
+      "batch": 31,
+      "batchSize": 1,
+      "batchMs": 34.509814000000006
+    },
+    {
+      "index": 330,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.956340733344632
+        },
+        {
+          "label": "positive",
+          "score": 0.043659266655368095
+        }
+      ],
+      "error": null,
+      "batch": 32,
+      "batchSize": 1,
+      "batchMs": 27.157094999999572
+    },
+    {
+      "index": 340,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.5263072876946996
+        },
+        {
+          "label": "positive",
+          "score": 0.4736927123053005
+        }
+      ],
+      "error": null,
+      "batch": 33,
+      "batchSize": 1,
+      "batchMs": 30.46422199999961
+    },
+    {
+      "index": 344,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9245163446871476
+        },
+        {
+          "label": "negative",
+          "score": 0.07548365531285235
+        }
+      ],
+      "error": null,
+      "batch": 34,
+      "batchSize": 1,
+      "batchMs": 28.57298499999979
+    },
+    {
+      "index": 362,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.840972115871051
+        },
+        {
+          "label": "negative",
+          "score": 0.15902788412894905
+        }
+      ],
+      "error": null,
+      "batch": 35,
+      "batchSize": 1,
+      "batchMs": 31.571407999999792
+    },
+    {
+      "index": 384,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9324989656170146
+        },
+        {
+          "label": "positive",
+          "score": 0.06750103438298546
+        }
+      ],
+      "error": null,
+      "batch": 36,
+      "batchSize": 1,
+      "batchMs": 50.47970700000042
+    },
+    {
+      "index": 397,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9562708601014358
+        },
+        {
+          "label": "positive",
+          "score": 0.04372913989856427
+        }
+      ],
+      "error": null,
+      "batch": 37,
+      "batchSize": 1,
+      "batchMs": 27.989016000000447
+    },
+    {
+      "index": 398,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.5514127071363648
+        },
+        {
+          "label": "positive",
+          "score": 0.44858729286363525
+        }
+      ],
+      "error": null,
+      "batch": 38,
+      "batchSize": 1,
+      "batchMs": 27.909049999999297
+    },
+    {
+      "index": 401,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.8402736087669245
+        },
+        {
+          "label": "negative",
+          "score": 0.15972639123307558
+        }
+      ],
+      "error": null,
+      "batch": 39,
+      "batchSize": 1,
+      "batchMs": 46.41706500000055
+    },
+    {
+      "index": 405,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.975852588530137
+        },
+        {
+          "label": "negative",
+          "score": 0.024147411469862996
+        }
+      ],
+      "error": null,
+      "batch": 40,
+      "batchSize": 1,
+      "batchMs": 35.914834000000155
+    },
+    {
+      "index": 410,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8483061655902764
+        },
+        {
+          "label": "positive",
+          "score": 0.15169383440972362
+        }
+      ],
+      "error": null,
+      "batch": 41,
+      "batchSize": 1,
+      "batchMs": 27.056548999999904
+    },
+    {
+      "index": 415,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9694403399926228
+        },
+        {
+          "label": "positive",
+          "score": 0.030559660007377115
+        }
+      ],
+      "error": null,
+      "batch": 42,
+      "batchSize": 1,
+      "batchMs": 27.693405999999413
+    },
+    {
+      "index": 425,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9417574614179547
+        },
+        {
+          "label": "negative",
+          "score": 0.05824253858204536
+        }
+      ],
+      "error": null,
+      "batch": 43,
+      "batchSize": 1,
+      "batchMs": 48.99836400000004
+    },
+    {
+      "index": 432,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.6710241466423835
+        },
+        {
+          "label": "negative",
+          "score": 0.3289758533576165
+        }
+      ],
+      "error": null,
+      "batch": 44,
+      "batchSize": 1,
+      "batchMs": 36.96331100000043
+    },
+    {
+      "index": 457,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9894360126084032
+        },
+        {
+          "label": "negative",
+          "score": 0.010563987391596735
+        }
+      ],
+      "error": null,
+      "batch": 45,
+      "batchSize": 1,
+      "batchMs": 28.969347000000198
+    },
+    {
+      "index": 459,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.8285788716663778
+        },
+        {
+          "label": "negative",
+          "score": 0.17142112833362208
+        }
+      ],
+      "error": null,
+      "batch": 46,
+      "batchSize": 1,
+      "batchMs": 39.99551200000042
+    },
+    {
+      "index": 460,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.6506223878414468
+        },
+        {
+          "label": "positive",
+          "score": 0.34937761215855323
+        }
+      ],
+      "error": null,
+      "batch": 47,
+      "batchSize": 1,
+      "batchMs": 40.635622000000694
+    },
+    {
+      "index": 461,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.6015114407942511
+        },
+        {
+          "label": "negative",
+          "score": 0.3984885592057489
+        }
+      ],
+      "error": null,
+      "batch": 48,
+      "batchSize": 1,
+      "batchMs": 31.200337999999647
+    },
+    {
+      "index": 462,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9615344484040911
+        },
+        {
+          "label": "positive",
+          "score": 0.03846555159590898
+        }
+      ],
+      "error": null,
+      "batch": 49,
+      "batchSize": 1,
+      "batchMs": 36.51022499999999
+    },
+    {
+      "index": 463,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9935201394422243
+        },
+        {
+          "label": "positive",
+          "score": 0.0064798605577757965
+        }
+      ],
+      "error": null,
+      "batch": 50,
+      "batchSize": 1,
+      "batchMs": 26.833051000000523
+    },
+    {
+      "index": 469,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.5232003803027793
+        },
+        {
+          "label": "positive",
+          "score": 0.4767996196972208
+        }
+      ],
+      "error": null,
+      "batch": 51,
+      "batchSize": 1,
+      "batchMs": 22.553130000000237
+    },
+    {
+      "index": 470,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.6534494708907717
+        },
+        {
+          "label": "positive",
+          "score": 0.3465505291092283
+        }
+      ],
+      "error": null,
+      "batch": 52,
+      "batchSize": 1,
+      "batchMs": 32.78236500000003
+    },
+    {
+      "index": 485,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9846602767346915
+        },
+        {
+          "label": "negative",
+          "score": 0.015339723265308532
+        }
+      ],
+      "error": null,
+      "batch": 53,
+      "batchSize": 1,
+      "batchMs": 30.295156000000134
+    },
+    {
+      "index": 502,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9590179437226631
+        },
+        {
+          "label": "negative",
+          "score": 0.04098205627733679
+        }
+      ],
+      "error": null,
+      "batch": 54,
+      "batchSize": 1,
+      "batchMs": 25.4621589999997
+    },
+    {
+      "index": 508,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.5591884665500226
+        },
+        {
+          "label": "negative",
+          "score": 0.44081153344997737
+        }
+      ],
+      "error": null,
+      "batch": 55,
+      "batchSize": 1,
+      "batchMs": 38.976275999999416
+    },
+    {
+      "index": 517,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.915655921772315
+        },
+        {
+          "label": "negative",
+          "score": 0.08434407822768504
+        }
+      ],
+      "error": null,
+      "batch": 56,
+      "batchSize": 1,
+      "batchMs": 26.643261000000166
+    },
+    {
+      "index": 518,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9962202564475414
+        },
+        {
+          "label": "positive",
+          "score": 0.0037797435524585684
+        }
+      ],
+      "error": null,
+      "batch": 57,
+      "batchSize": 1,
+      "batchMs": 39.596080999999685
+    },
+    {
+      "index": 524,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.7853168010879812
+        },
+        {
+          "label": "negative",
+          "score": 0.21468319891201887
+        }
+      ],
+      "error": null,
+      "batch": 58,
+      "batchSize": 1,
+      "batchMs": 35.12484200000017
+    },
+    {
+      "index": 531,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.702111107619366
+        },
+        {
+          "label": "positive",
+          "score": 0.297888892380634
+        }
+      ],
+      "error": null,
+      "batch": 59,
+      "batchSize": 1,
+      "batchMs": 24.465978000000177
+    },
+    {
+      "index": 534,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9729523271099095
+        },
+        {
+          "label": "positive",
+          "score": 0.027047672890090524
+        }
+      ],
+      "error": null,
+      "batch": 60,
+      "batchSize": 1,
+      "batchMs": 30.744383000000198
+    },
+    {
+      "index": 539,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9778279922356572
+        },
+        {
+          "label": "negative",
+          "score": 0.022172007764342774
+        }
+      ],
+      "error": null,
+      "batch": 61,
+      "batchSize": 1,
+      "batchMs": 23.280925000000025
+    },
+    {
+      "index": 570,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9422532949734442
+        },
+        {
+          "label": "negative",
+          "score": 0.05774670502655583
+        }
+      ],
+      "error": null,
+      "batch": 62,
+      "batchSize": 1,
+      "batchMs": 28.69369800000004
+    },
+    {
+      "index": 571,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9204418545884951
+        },
+        {
+          "label": "negative",
+          "score": 0.07955814541150492
+        }
+      ],
+      "error": null,
+      "batch": 63,
+      "batchSize": 1,
+      "batchMs": 23.550014999999803
+    },
+    {
+      "index": 575,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.7797496134636827
+        },
+        {
+          "label": "positive",
+          "score": 0.2202503865363174
+        }
+      ],
+      "error": null,
+      "batch": 64,
+      "batchSize": 1,
+      "batchMs": 33.78779599999962
+    },
+    {
+      "index": 590,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9525447350064873
+        },
+        {
+          "label": "positive",
+          "score": 0.04745526499351266
+        }
+      ],
+      "error": null,
+      "batch": 65,
+      "batchSize": 1,
+      "batchMs": 36.26742700000068
+    },
+    {
+      "index": 596,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.8893068628272845
+        },
+        {
+          "label": "negative",
+          "score": 0.11069313717271542
+        }
+      ],
+      "error": null,
+      "batch": 66,
+      "batchSize": 1,
+      "batchMs": 36.894194999999854
+    },
+    {
+      "index": 621,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9622219705746147
+        },
+        {
+          "label": "positive",
+          "score": 0.037778029425385405
+        }
+      ],
+      "error": null,
+      "batch": 67,
+      "batchSize": 1,
+      "batchMs": 31.99314400000003
+    },
+    {
+      "index": 636,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.5167945601165413
+        },
+        {
+          "label": "positive",
+          "score": 0.48320543988345865
+        }
+      ],
+      "error": null,
+      "batch": 68,
+      "batchSize": 1,
+      "batchMs": 36.39717300000029
+    },
+    {
+      "index": 662,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8893500988423325
+        },
+        {
+          "label": "positive",
+          "score": 0.11064990115766743
+        }
+      ],
+      "error": null,
+      "batch": 69,
+      "batchSize": 1,
+      "batchMs": 24.606964000000517
+    },
+    {
+      "index": 667,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.6209398536761644
+        },
+        {
+          "label": "positive",
+          "score": 0.37906014632383567
+        }
+      ],
+      "error": null,
+      "batch": 70,
+      "batchSize": 1,
+      "batchMs": 33.89296099999956
+    },
+    {
+      "index": 672,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.5250116933896838
+        },
+        {
+          "label": "positive",
+          "score": 0.4749883066103162
+        }
+      ],
+      "error": null,
+      "batch": 71,
+      "batchSize": 1,
+      "batchMs": 31.53261300000031
+    },
+    {
+      "index": 678,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9737651445749138
+        },
+        {
+          "label": "positive",
+          "score": 0.026234855425086256
+        }
+      ],
+      "error": null,
+      "batch": 72,
+      "batchSize": 1,
+      "batchMs": 32.338299999999435
+    },
+    {
+      "index": 679,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.994108156441925
+        },
+        {
+          "label": "positive",
+          "score": 0.005891843558075012
+        }
+      ],
+      "error": null,
+      "batch": 73,
+      "batchSize": 1,
+      "batchMs": 41.733320999999705
+    },
+    {
+      "index": 693,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.8527531514160794
+        },
+        {
+          "label": "negative",
+          "score": 0.14724684858392062
+        }
+      ],
+      "error": null,
+      "batch": 74,
+      "batchSize": 1,
+      "batchMs": 26.044326000000183
+    },
+    {
+      "index": 695,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.5490222776115127
+        },
+        {
+          "label": "positive",
+          "score": 0.45097772238848727
+        }
+      ],
+      "error": null,
+      "batch": 75,
+      "batchSize": 1,
+      "batchMs": 26.96428400000059
+    },
+    {
+      "index": 706,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9643964729511214
+        },
+        {
+          "label": "negative",
+          "score": 0.03560352704887858
+        }
+      ],
+      "error": null,
+      "batch": 76,
+      "batchSize": 1,
+      "batchMs": 38.59533899999951
+    },
+    {
+      "index": 730,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8189869841408541
+        },
+        {
+          "label": "positive",
+          "score": 0.18101301585914575
+        }
+      ],
+      "error": null,
+      "batch": 77,
+      "batchSize": 1,
+      "batchMs": 33.745820000000094
+    },
+    {
+      "index": 736,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.5632500470549665
+        },
+        {
+          "label": "negative",
+          "score": 0.4367499529450334
+        }
+      ],
+      "error": null,
+      "batch": 78,
+      "batchSize": 1,
+      "batchMs": 37.9864349999998
+    },
+    {
+      "index": 739,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9110869296617959
+        },
+        {
+          "label": "negative",
+          "score": 0.088913070338204
+        }
+      ],
+      "error": null,
+      "batch": 79,
+      "batchSize": 1,
+      "batchMs": 41.099545000000035
+    },
+    {
+      "index": 748,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8096411998688242
+        },
+        {
+          "label": "positive",
+          "score": 0.19035880013117581
+        }
+      ],
+      "error": null,
+      "batch": 80,
+      "batchSize": 1,
+      "batchMs": 36.48037600000043
+    },
+    {
+      "index": 752,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.8563634804110465
+        },
+        {
+          "label": "negative",
+          "score": 0.14363651958895346
+        }
+      ],
+      "error": null,
+      "batch": 81,
+      "batchSize": 1,
+      "batchMs": 44.19526500000029
+    },
+    {
+      "index": 757,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9843219624037379
+        },
+        {
+          "label": "negative",
+          "score": 0.01567803759626194
+        }
+      ],
+      "error": null,
+      "batch": 82,
+      "batchSize": 1,
+      "batchMs": 41.28050400000029
+    },
+    {
+      "index": 792,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.8532500105298203
+        },
+        {
+          "label": "negative",
+          "score": 0.1467499894701796
+        }
+      ],
+      "error": null,
+      "batch": 83,
+      "batchSize": 1,
+      "batchMs": 39.25762699999996
+    },
+    {
+      "index": 794,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.7985892750597882
+        },
+        {
+          "label": "positive",
+          "score": 0.2014107249402119
+        }
+      ],
+      "error": null,
+      "batch": 84,
+      "batchSize": 1,
+      "batchMs": 22.734071000000768
+    },
+    {
+      "index": 800,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.7615345951541289
+        },
+        {
+          "label": "positive",
+          "score": 0.23846540484587112
+        }
+      ],
+      "error": null,
+      "batch": 85,
+      "batchSize": 1,
+      "batchMs": 27.398325999999543
+    },
+    {
+      "index": 801,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9927652500604844
+        },
+        {
+          "label": "negative",
+          "score": 0.007234749939515527
+        }
+      ],
+      "error": null,
+      "batch": 86,
+      "batchSize": 1,
+      "batchMs": 26.0954270000002
+    },
+    {
+      "index": 805,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9155264335370675
+        },
+        {
+          "label": "positive",
+          "score": 0.08447356646293246
+        }
+      ],
+      "error": null,
+      "batch": 87,
+      "batchSize": 1,
+      "batchMs": 63.26489500000025
+    },
+    {
+      "index": 807,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9733581698809555
+        },
+        {
+          "label": "negative",
+          "score": 0.026641830119044467
+        }
+      ],
+      "error": null,
+      "batch": 88,
+      "batchSize": 1,
+      "batchMs": 45.85263399999985
+    },
+    {
+      "index": 834,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9382429760326134
+        },
+        {
+          "label": "positive",
+          "score": 0.0617570239673866
+        }
+      ],
+      "error": null,
+      "batch": 89,
+      "batchSize": 1,
+      "batchMs": 34.960917999999765
+    },
+    {
+      "index": 843,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.7666640773477065
+        },
+        {
+          "label": "positive",
+          "score": 0.2333359226522934
+        }
+      ],
+      "error": null,
+      "batch": 90,
+      "batchSize": 1,
+      "batchMs": 31.511460999999144
+    },
+    {
+      "index": 869,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8204428402960866
+        },
+        {
+          "label": "positive",
+          "score": 0.1795571597039134
+        }
+      ],
+      "error": null,
+      "batch": 91,
+      "batchSize": 1,
+      "batchMs": 27.4569019999999
+    },
+    {
+      "index": 873,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9350172995631546
+        },
+        {
+          "label": "negative",
+          "score": 0.06498270043684538
+        }
+      ],
+      "error": null,
+      "batch": 92,
+      "batchSize": 1,
+      "batchMs": 51.0430409999999
+    },
+    {
+      "index": 876,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9519943139711645
+        },
+        {
+          "label": "negative",
+          "score": 0.048005686028835495
+        }
+      ],
+      "error": null,
+      "batch": 93,
+      "batchSize": 1,
+      "batchMs": 33.334271000000626
+    },
+    {
+      "index": 878,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9746061106919113
+        },
+        {
+          "label": "positive",
+          "score": 0.02539388930808872
+        }
+      ],
+      "error": null,
+      "batch": 94,
+      "batchSize": 1,
+      "batchMs": 38.07503199999974
+    },
+    {
+      "index": 879,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9320715777918901
+        },
+        {
+          "label": "negative",
+          "score": 0.06792842220810998
+        }
+      ],
+      "error": null,
+      "batch": 95,
+      "batchSize": 1,
+      "batchMs": 74.04158199999983
+    },
+    {
+      "index": 901,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.5339775138134424
+        },
+        {
+          "label": "negative",
+          "score": 0.46602248618655756
+        }
+      ],
+      "error": null,
+      "batch": 96,
+      "batchSize": 1,
+      "batchMs": 26.45462900000075
+    },
+    {
+      "index": 902,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9253533844723068
+        },
+        {
+          "label": "positive",
+          "score": 0.07464661552769318
+        }
+      ],
+      "error": null,
+      "batch": 97,
+      "batchSize": 1,
+      "batchMs": 45.64619399999992
+    },
+    {
+      "index": 946,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9088214256885832
+        },
+        {
+          "label": "positive",
+          "score": 0.09117857431141693
+        }
+      ],
+      "error": null,
+      "batch": 98,
+      "batchSize": 1,
+      "batchMs": 24.355004000000008
+    },
+    {
+      "index": 961,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9945269340659041
+        },
+        {
+          "label": "positive",
+          "score": 0.005473065934095877
+        }
+      ],
+      "error": null,
+      "batch": 99,
+      "batchSize": 1,
+      "batchMs": 29.24632400000064
+    },
+    {
+      "index": 966,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9834681643109037
+        },
+        {
+          "label": "negative",
+          "score": 0.016531835689096358
+        }
+      ],
+      "error": null,
+      "batch": 100,
+      "batchSize": 1,
+      "batchMs": 37.28197600000021
+    },
+    {
+      "index": 970,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9716529143975813
+        },
+        {
+          "label": "negative",
+          "score": 0.02834708560241869
+        }
+      ],
+      "error": null,
+      "batch": 101,
+      "batchSize": 1,
+      "batchMs": 39.21200399999998
+    },
+    {
+      "index": 979,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9586170593235455
+        },
+        {
+          "label": "positive",
+          "score": 0.04138294067645468
+        }
+      ],
+      "error": null,
+      "batch": 102,
+      "batchSize": 1,
+      "batchMs": 27.267029000000548
+    },
+    {
+      "index": 983,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9452313880375164
+        },
+        {
+          "label": "negative",
+          "score": 0.05476861196248358
+        }
+      ],
+      "error": null,
+      "batch": 103,
+      "batchSize": 1,
+      "batchMs": 32.123898000000736
+    },
+    {
+      "index": 1009,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9907315816106573
+        },
+        {
+          "label": "positive",
+          "score": 0.009268418389342595
+        }
+      ],
+      "error": null,
+      "batch": 104,
+      "batchSize": 1,
+      "batchMs": 39.213692000000265
+    },
+    {
+      "index": 1013,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.6397887808327454
+        },
+        {
+          "label": "positive",
+          "score": 0.36021121916725474
+        }
+      ],
+      "error": null,
+      "batch": 105,
+      "batchSize": 1,
+      "batchMs": 39.34863800000039
+    },
+    {
+      "index": 1029,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9818651697862395
+        },
+        {
+          "label": "positive",
+          "score": 0.0181348302137605
+        }
+      ],
+      "error": null,
+      "batch": 106,
+      "batchSize": 1,
+      "batchMs": 24.736917999999605
+    },
+    {
+      "index": 1032,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9872915149406221
+        },
+        {
+          "label": "positive",
+          "score": 0.012708485059377989
+        }
+      ],
+      "error": null,
+      "batch": 107,
+      "batchSize": 1,
+      "batchMs": 46.04164200000014
+    },
+    {
+      "index": 1046,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9893380812669086
+        },
+        {
+          "label": "positive",
+          "score": 0.010661918733091394
+        }
+      ],
+      "error": null,
+      "batch": 108,
+      "batchSize": 1,
+      "batchMs": 47.22936000000027
+    },
+    {
+      "index": 1053,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.7474749189838915
+        },
+        {
+          "label": "positive",
+          "score": 0.25252508101610843
+        }
+      ],
+      "error": null,
+      "batch": 109,
+      "batchSize": 1,
+      "batchMs": 27.92910699999993
+    },
+    {
+      "index": 1058,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.7586382832368074
+        },
+        {
+          "label": "positive",
+          "score": 0.24136171676319262
+        }
+      ],
+      "error": null,
+      "batch": 110,
+      "batchSize": 1,
+      "batchMs": 27.594865000000027
+    },
+    {
+      "index": 1061,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8896237202494013
+        },
+        {
+          "label": "positive",
+          "score": 0.11037627975059865
+        }
+      ],
+      "error": null,
+      "batch": 111,
+      "batchSize": 1,
+      "batchMs": 29.856667999999445
+    },
+    {
+      "index": 1067,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.8237513229683205
+        },
+        {
+          "label": "negative",
+          "score": 0.17624867703167946
+        }
+      ],
+      "error": null,
+      "batch": 112,
+      "batchSize": 1,
+      "batchMs": 29.57400400000006
+    },
+    {
+      "index": 1069,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9594745188438641
+        },
+        {
+          "label": "negative",
+          "score": 0.04052548115613587
+        }
+      ],
+      "error": null,
+      "batch": 113,
+      "batchSize": 1,
+      "batchMs": 31.453534000000218
+    },
+    {
+      "index": 1077,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9558741799202485
+        },
+        {
+          "label": "negative",
+          "score": 0.04412582007975151
+        }
+      ],
+      "error": null,
+      "batch": 114,
+      "batchSize": 1,
+      "batchMs": 33.54365499999949
+    },
+    {
+      "index": 1078,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.5420755507896186
+        },
+        {
+          "label": "negative",
+          "score": 0.4579244492103814
+        }
+      ],
+      "error": null,
+      "batch": 115,
+      "batchSize": 1,
+      "batchMs": 30.923375000000306
+    },
+    {
+      "index": 1080,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9516337316892697
+        },
+        {
+          "label": "positive",
+          "score": 0.04836626831073046
+        }
+      ],
+      "error": null,
+      "batch": 116,
+      "batchSize": 1,
+      "batchMs": 27.427764999999454
+    },
+    {
+      "index": 1094,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.7775392672056979
+        },
+        {
+          "label": "negative",
+          "score": 0.22246073279430206
+        }
+      ],
+      "error": null,
+      "batch": 117,
+      "batchSize": 1,
+      "batchMs": 44.014406000000236
+    },
+    {
+      "index": 1109,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9649179398394041
+        },
+        {
+          "label": "positive",
+          "score": 0.035082060160595833
+        }
+      ],
+      "error": null,
+      "batch": 118,
+      "batchSize": 1,
+      "batchMs": 30.511387000000468
+    },
+    {
+      "index": 1111,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.681400213315778
+        },
+        {
+          "label": "negative",
+          "score": 0.3185997866842219
+        }
+      ],
+      "error": null,
+      "batch": 119,
+      "batchSize": 1,
+      "batchMs": 32.558366999999635
+    },
+    {
+      "index": 1112,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.564119834087155
+        },
+        {
+          "label": "negative",
+          "score": 0.43588016591284495
+        }
+      ],
+      "error": null,
+      "batch": 120,
+      "batchSize": 1,
+      "batchMs": 25.225330999999642
+    },
+    {
+      "index": 1133,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.8432193254941295
+        },
+        {
+          "label": "negative",
+          "score": 0.1567806745058706
+        }
+      ],
+      "error": null,
+      "batch": 121,
+      "batchSize": 1,
+      "batchMs": 39.88452099999995
+    },
+    {
+      "index": 1140,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.5325558874078404
+        },
+        {
+          "label": "positive",
+          "score": 0.4674441125921595
+        }
+      ],
+      "error": null,
+      "batch": 122,
+      "batchSize": 1,
+      "batchMs": 38.18980499999998
+    },
+    {
+      "index": 1141,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.826827312368278
+        },
+        {
+          "label": "positive",
+          "score": 0.173172687631722
+        }
+      ],
+      "error": null,
+      "batch": 123,
+      "batchSize": 1,
+      "batchMs": 27.014978999999585
+    },
+    {
+      "index": 1153,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8916220927994046
+        },
+        {
+          "label": "positive",
+          "score": 0.10837790720059544
+        }
+      ],
+      "error": null,
+      "batch": 124,
+      "batchSize": 1,
+      "batchMs": 35.16711900000064
+    },
+    {
+      "index": 1157,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9681313072030026
+        },
+        {
+          "label": "positive",
+          "score": 0.03186869279699738
+        }
+      ],
+      "error": null,
+      "batch": 125,
+      "batchSize": 1,
+      "batchMs": 67.36103399999956
+    },
+    {
+      "index": 1161,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.795795870099273
+        },
+        {
+          "label": "positive",
+          "score": 0.20420412990072698
+        }
+      ],
+      "error": null,
+      "batch": 126,
+      "batchSize": 1,
+      "batchMs": 32.77718900000036
+    },
+    {
+      "index": 1162,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.888557196586045
+        },
+        {
+          "label": "negative",
+          "score": 0.1114428034139549
+        }
+      ],
+      "error": null,
+      "batch": 127,
+      "batchSize": 1,
+      "batchMs": 39.922842000000855
+    },
+    {
+      "index": 1171,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8867212001986158
+        },
+        {
+          "label": "positive",
+          "score": 0.11327879980138411
+        }
+      ],
+      "error": null,
+      "batch": 128,
+      "batchSize": 1,
+      "batchMs": 29.73436799999945
+    },
+    {
+      "index": 1172,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9813799846652803
+        },
+        {
+          "label": "negative",
+          "score": 0.018620015334719655
+        }
+      ],
+      "error": null,
+      "batch": 129,
+      "batchSize": 1,
+      "batchMs": 44.87444400000004
+    },
+    {
+      "index": 1179,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9447744718094833
+        },
+        {
+          "label": "positive",
+          "score": 0.055225528190516696
+        }
+      ],
+      "error": null,
+      "batch": 130,
+      "batchSize": 1,
+      "batchMs": 37.96412500000042
+    },
+    {
+      "index": 1186,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9573871823990352
+        },
+        {
+          "label": "positive",
+          "score": 0.04261281760096469
+        }
+      ],
+      "error": null,
+      "batch": 131,
+      "batchSize": 1,
+      "batchMs": 36.945080999999846
+    },
+    {
+      "index": 1195,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.7787174769948814
+        },
+        {
+          "label": "positive",
+          "score": 0.22128252300511855
+        }
+      ],
+      "error": null,
+      "batch": 132,
+      "batchSize": 1,
+      "batchMs": 30.908329999999296
+    },
+    {
+      "index": 1214,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.969358554467536
+        },
+        {
+          "label": "positive",
+          "score": 0.030641445532463854
+        }
+      ],
+      "error": null,
+      "batch": 133,
+      "batchSize": 1,
+      "batchMs": 44.00439899999947
+    },
+    {
+      "index": 1222,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9856716511167142
+        },
+        {
+          "label": "negative",
+          "score": 0.014328348883285873
+        }
+      ],
+      "error": null,
+      "batch": 134,
+      "batchSize": 1,
+      "batchMs": 32.51293799999985
+    },
+    {
+      "index": 1238,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8730393911484507
+        },
+        {
+          "label": "positive",
+          "score": 0.12696060885154922
+        }
+      ],
+      "error": null,
+      "batch": 135,
+      "batchSize": 1,
+      "batchMs": 45.51953500000127
+    },
+    {
+      "index": 1273,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.7293027050066758
+        },
+        {
+          "label": "positive",
+          "score": 0.27069729499332423
+        }
+      ],
+      "error": null,
+      "batch": 136,
+      "batchSize": 1,
+      "batchMs": 25.090996999999334
+    },
+    {
+      "index": 1280,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9782395632063527
+        },
+        {
+          "label": "positive",
+          "score": 0.021760436793647395
+        }
+      ],
+      "error": null,
+      "batch": 137,
+      "batchSize": 1,
+      "batchMs": 29.03660899999886
+    },
+    {
+      "index": 1283,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9318349745451593
+        },
+        {
+          "label": "positive",
+          "score": 0.06816502545484061
+        }
+      ],
+      "error": null,
+      "batch": 138,
+      "batchSize": 1,
+      "batchMs": 29.608807000000525
+    },
+    {
+      "index": 1296,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9751134373332311
+        },
+        {
+          "label": "positive",
+          "score": 0.024886562666769002
+        }
+      ],
+      "error": null,
+      "batch": 139,
+      "batchSize": 1,
+      "batchMs": 30.880487999998877
+    },
+    {
+      "index": 1303,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8332953857638313
+        },
+        {
+          "label": "positive",
+          "score": 0.16670461423616864
+        }
+      ],
+      "error": null,
+      "batch": 140,
+      "batchSize": 1,
+      "batchMs": 23.26492700000017
+    },
+    {
+      "index": 1308,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8213494662594435
+        },
+        {
+          "label": "positive",
+          "score": 0.17865053374055653
+        }
+      ],
+      "error": null,
+      "batch": 141,
+      "batchSize": 1,
+      "batchMs": 30.865004999999655
+    },
+    {
+      "index": 1316,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.6854233332350392
+        },
+        {
+          "label": "positive",
+          "score": 0.31457666676496066
+        }
+      ],
+      "error": null,
+      "batch": 142,
+      "batchSize": 1,
+      "batchMs": 24.222549000000072
+    },
+    {
+      "index": 1334,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.6988678593418879
+        },
+        {
+          "label": "positive",
+          "score": 0.3011321406581121
+        }
+      ],
+      "error": null,
+      "batch": 143,
+      "batchSize": 1,
+      "batchMs": 36.810615000000325
+    },
+    {
+      "index": 1335,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.6305104192334963
+        },
+        {
+          "label": "negative",
+          "score": 0.36948958076650373
+        }
+      ],
+      "error": null,
+      "batch": 144,
+      "batchSize": 1,
+      "batchMs": 37.26547899999969
+    },
+    {
+      "index": 1342,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9024259260188139
+        },
+        {
+          "label": "negative",
+          "score": 0.09757407398118603
+        }
+      ],
+      "error": null,
+      "batch": 145,
+      "batchSize": 1,
+      "batchMs": 31.723110000000815
+    },
+    {
+      "index": 1353,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9182752090353021
+        },
+        {
+          "label": "negative",
+          "score": 0.08172479096469787
+        }
+      ],
+      "error": null,
+      "batch": 146,
+      "batchSize": 1,
+      "batchMs": 25.907366999999795
+    },
+    {
+      "index": 1355,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9538975654824844
+        },
+        {
+          "label": "positive",
+          "score": 0.04610243451751573
+        }
+      ],
+      "error": null,
+      "batch": 147,
+      "batchSize": 1,
+      "batchMs": 25.934274999999616
+    },
+    {
+      "index": 1380,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9289980521612221
+        },
+        {
+          "label": "negative",
+          "score": 0.07100194783877795
+        }
+      ],
+      "error": null,
+      "batch": 148,
+      "batchSize": 1,
+      "batchMs": 28.69792099999904
+    },
+    {
+      "index": 1383,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.890274617401523
+        },
+        {
+          "label": "negative",
+          "score": 0.10972538259847701
+        }
+      ],
+      "error": null,
+      "batch": 149,
+      "batchSize": 1,
+      "batchMs": 31.252592000000732
+    },
+    {
+      "index": 1389,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9526510945502431
+        },
+        {
+          "label": "negative",
+          "score": 0.04734890544975688
+        }
+      ],
+      "error": null,
+      "batch": 150,
+      "batchSize": 1,
+      "batchMs": 29.365772999999535
+    },
+    {
+      "index": 1395,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9459562572302358
+        },
+        {
+          "label": "positive",
+          "score": 0.05404374276976424
+        }
+      ],
+      "error": null,
+      "batch": 151,
+      "batchSize": 1,
+      "batchMs": 32.77744799999891
+    },
+    {
+      "index": 1420,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.750992444830216
+        },
+        {
+          "label": "negative",
+          "score": 0.249007555169784
+        }
+      ],
+      "error": null,
+      "batch": 152,
+      "batchSize": 1,
+      "batchMs": 37.44900899999993
+    },
+    {
+      "index": 1441,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9774287607891589
+        },
+        {
+          "label": "negative",
+          "score": 0.02257123921084103
+        }
+      ],
+      "error": null,
+      "batch": 153,
+      "batchSize": 1,
+      "batchMs": 35.21102600000086
+    },
+    {
+      "index": 1450,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.7837554837520064
+        },
+        {
+          "label": "positive",
+          "score": 0.21624451624799357
+        }
+      ],
+      "error": null,
+      "batch": 154,
+      "batchSize": 1,
+      "batchMs": 19.89869500000168
+    },
+    {
+      "index": 1456,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9506205565197995
+        },
+        {
+          "label": "negative",
+          "score": 0.049379443480200444
+        }
+      ],
+      "error": null,
+      "batch": 155,
+      "batchSize": 1,
+      "batchMs": 32.38175500000034
+    },
+    {
+      "index": 1461,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.984439502574589
+        },
+        {
+          "label": "negative",
+          "score": 0.015560497425411001
+        }
+      ],
+      "error": null,
+      "batch": 156,
+      "batchSize": 1,
+      "batchMs": 31.1337910000002
+    },
+    {
+      "index": 1474,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9705084116594799
+        },
+        {
+          "label": "positive",
+          "score": 0.029491588340520278
+        }
+      ],
+      "error": null,
+      "batch": 157,
+      "batchSize": 1,
+      "batchMs": 29.901600000001054
+    },
+    {
+      "index": 1477,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.993816155172961
+        },
+        {
+          "label": "negative",
+          "score": 0.0061838448270391325
+        }
+      ],
+      "error": null,
+      "batch": 158,
+      "batchSize": 1,
+      "batchMs": 26.546220000000176
+    },
+    {
+      "index": 1488,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.91457432653432
+        },
+        {
+          "label": "positive",
+          "score": 0.08542567346567999
+        }
+      ],
+      "error": null,
+      "batch": 159,
+      "batchSize": 1,
+      "batchMs": 39.73719400000118
+    },
+    {
+      "index": 1496,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9407247852588182
+        },
+        {
+          "label": "positive",
+          "score": 0.05927521474118179
+        }
+      ],
+      "error": null,
+      "batch": 160,
+      "batchSize": 1,
+      "batchMs": 24.0231019999992
+    },
+    {
+      "index": 1497,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.8103407327721772
+        },
+        {
+          "label": "negative",
+          "score": 0.1896592672278227
+        }
+      ],
+      "error": null,
+      "batch": 161,
+      "batchSize": 1,
+      "batchMs": 30.57609500000035
+    },
+    {
+      "index": 1509,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9894965927051129
+        },
+        {
+          "label": "negative",
+          "score": 0.010503407294887166
+        }
+      ],
+      "error": null,
+      "batch": 162,
+      "batchSize": 1,
+      "batchMs": 25.85985199999959
+    },
+    {
+      "index": 1510,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.5865652314370625
+        },
+        {
+          "label": "negative",
+          "score": 0.4134347685629376
+        }
+      ],
+      "error": null,
+      "batch": 163,
+      "batchSize": 1,
+      "batchMs": 27.906543000000966
+    },
+    {
+      "index": 1527,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9948255550131149
+        },
+        {
+          "label": "positive",
+          "score": 0.005174444986885074
+        }
+      ],
+      "error": null,
+      "batch": 164,
+      "batchSize": 1,
+      "batchMs": 28.169606999999814
+    },
+    {
+      "index": 1530,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9221983604797745
+        },
+        {
+          "label": "positive",
+          "score": 0.07780163952022535
+        }
+      ],
+      "error": null,
+      "batch": 165,
+      "batchSize": 1,
+      "batchMs": 23.78815200000099
+    },
+    {
+      "index": 1536,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.7540821732134931
+        },
+        {
+          "label": "positive",
+          "score": 0.2459178267865068
+        }
+      ],
+      "error": null,
+      "batch": 166,
+      "batchSize": 1,
+      "batchMs": 30.78083500000139
+    },
+    {
+      "index": 1538,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8755841521081712
+        },
+        {
+          "label": "positive",
+          "score": 0.12441584789182868
+        }
+      ],
+      "error": null,
+      "batch": 167,
+      "batchSize": 1,
+      "batchMs": 33.36448500000006
+    },
+    {
+      "index": 1550,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.5482112299145345
+        },
+        {
+          "label": "positive",
+          "score": 0.45178877008546553
+        }
+      ],
+      "error": null,
+      "batch": 168,
+      "batchSize": 1,
+      "batchMs": 27.68239800000083
+    },
+    {
+      "index": 1552,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9108503913838321
+        },
+        {
+          "label": "negative",
+          "score": 0.08914960861616787
+        }
+      ],
+      "error": null,
+      "batch": 169,
+      "batchSize": 1,
+      "batchMs": 28.816329000001133
+    },
+    {
+      "index": 1559,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9818557768594762
+        },
+        {
+          "label": "positive",
+          "score": 0.0181442231405237
+        }
+      ],
+      "error": null,
+      "batch": 170,
+      "batchSize": 1,
+      "batchMs": 31.952311999999438
+    },
+    {
+      "index": 1561,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9909126421762563
+        },
+        {
+          "label": "positive",
+          "score": 0.009087357823743708
+        }
+      ],
+      "error": null,
+      "batch": 171,
+      "batchSize": 1,
+      "batchMs": 29.663810000000012
+    },
+    {
+      "index": 1562,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9909977794273279
+        },
+        {
+          "label": "negative",
+          "score": 0.00900222057267216
+        }
+      ],
+      "error": null,
+      "batch": 172,
+      "batchSize": 1,
+      "batchMs": 34.67526600000019
+    },
+    {
+      "index": 1581,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9742024410007177
+        },
+        {
+          "label": "negative",
+          "score": 0.02579755899928221
+        }
+      ],
+      "error": null,
+      "batch": 173,
+      "batchSize": 1,
+      "batchMs": 21.959969999999885
+    },
+    {
+      "index": 1589,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.5085240091740764
+        },
+        {
+          "label": "positive",
+          "score": 0.49147599082592364
+        }
+      ],
+      "error": null,
+      "batch": 174,
+      "batchSize": 1,
+      "batchMs": 20.50022800000079
+    },
+    {
+      "index": 1598,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.7488351953975658
+        },
+        {
+          "label": "negative",
+          "score": 0.2511648046024342
+        }
+      ],
+      "error": null,
+      "batch": 175,
+      "batchSize": 1,
+      "batchMs": 24.789293000001635
+    },
+    {
+      "index": 1608,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.979940958104097
+        },
+        {
+          "label": "positive",
+          "score": 0.020059041895902987
+        }
+      ],
+      "error": null,
+      "batch": 176,
+      "batchSize": 1,
+      "batchMs": 34.03981200000089
+    },
+    {
+      "index": 1627,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.7099627443771053
+        },
+        {
+          "label": "positive",
+          "score": 0.2900372556228946
+        }
+      ],
+      "error": null,
+      "batch": 177,
+      "batchSize": 1,
+      "batchMs": 34.641020000000935
+    },
+    {
+      "index": 1635,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9622207555903167
+        },
+        {
+          "label": "positive",
+          "score": 0.03777924440968332
+        }
+      ],
+      "error": null,
+      "batch": 178,
+      "batchSize": 1,
+      "batchMs": 24.26726400000007
+    },
+    {
+      "index": 1644,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.7764863868517898
+        },
+        {
+          "label": "positive",
+          "score": 0.22351361314821017
+        }
+      ],
+      "error": null,
+      "batch": 179,
+      "batchSize": 1,
+      "batchMs": 26.225013000001127
+    },
+    {
+      "index": 1648,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8611367752600203
+        },
+        {
+          "label": "positive",
+          "score": 0.13886322473997958
+        }
+      ],
+      "error": null,
+      "batch": 180,
+      "batchSize": 1,
+      "batchMs": 28.211348999999245
+    },
+    {
+      "index": 1659,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.7002097022956104
+        },
+        {
+          "label": "positive",
+          "score": 0.2997902977043895
+        }
+      ],
+      "error": null,
+      "batch": 181,
+      "batchSize": 1,
+      "batchMs": 42.640927999998894
+    },
+    {
+      "index": 1679,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.635040251287221
+        },
+        {
+          "label": "negative",
+          "score": 0.364959748712779
+        }
+      ],
+      "error": null,
+      "batch": 182,
+      "batchSize": 1,
+      "batchMs": 40.489261000000624
+    },
+    {
+      "index": 1691,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9345617694658092
+        },
+        {
+          "label": "positive",
+          "score": 0.06543823053419083
+        }
+      ],
+      "error": null,
+      "batch": 183,
+      "batchSize": 1,
+      "batchMs": 24.61308800000006
+    },
+    {
+      "index": 1697,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8183400294270702
+        },
+        {
+          "label": "positive",
+          "score": 0.1816599705729297
+        }
+      ],
+      "error": null,
+      "batch": 184,
+      "batchSize": 1,
+      "batchMs": 25.871155999999246
+    },
+    {
+      "index": 1700,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.8822451695563449
+        },
+        {
+          "label": "negative",
+          "score": 0.11775483044365509
+        }
+      ],
+      "error": null,
+      "batch": 185,
+      "batchSize": 1,
+      "batchMs": 19.771216000001004
+    },
+    {
+      "index": 1717,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8301648178619795
+        },
+        {
+          "label": "positive",
+          "score": 0.1698351821380205
+        }
+      ],
+      "error": null,
+      "batch": 186,
+      "batchSize": 1,
+      "batchMs": 29.50726399999985
+    },
+    {
+      "index": 1727,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9526385171024478
+        },
+        {
+          "label": "positive",
+          "score": 0.047361482897552036
+        }
+      ],
+      "error": null,
+      "batch": 187,
+      "batchSize": 1,
+      "batchMs": 23.812512000000424
+    },
+    {
+      "index": 1735,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.6952547535576226
+        },
+        {
+          "label": "positive",
+          "score": 0.3047452464423775
+        }
+      ],
+      "error": null,
+      "batch": 188,
+      "batchSize": 1,
+      "batchMs": 24.943323999999848
+    },
+    {
+      "index": 1738,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9848802496705157
+        },
+        {
+          "label": "positive",
+          "score": 0.015119750329484379
+        }
+      ],
+      "error": null,
+      "batch": 189,
+      "batchSize": 1,
+      "batchMs": 32.49325999999928
+    },
+    {
+      "index": 1742,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.7982229917663384
+        },
+        {
+          "label": "negative",
+          "score": 0.20177700823366154
+        }
+      ],
+      "error": null,
+      "batch": 190,
+      "batchSize": 1,
+      "batchMs": 25.07224000000133
+    },
+    {
+      "index": 1743,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9257571432708661
+        },
+        {
+          "label": "positive",
+          "score": 0.07424285672913385
+        }
+      ],
+      "error": null,
+      "batch": 191,
+      "batchSize": 1,
+      "batchMs": 29.088894000000437
+    },
+    {
+      "index": 1753,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8015540913212774
+        },
+        {
+          "label": "positive",
+          "score": 0.19844590867872264
+        }
+      ],
+      "error": null,
+      "batch": 192,
+      "batchSize": 1,
+      "batchMs": 28.328874999999243
+    },
+    {
+      "index": 1759,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.8707153916433553
+        },
+        {
+          "label": "positive",
+          "score": 0.12928460835664457
+        }
+      ],
+      "error": null,
+      "batch": 193,
+      "batchSize": 1,
+      "batchMs": 34.76036500000009
+    },
+    {
+      "index": 1771,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.8012255425914458
+        },
+        {
+          "label": "negative",
+          "score": 0.19877445740855418
+        }
+      ],
+      "error": null,
+      "batch": 194,
+      "batchSize": 1,
+      "batchMs": 18.274908999999752
+    },
+    {
+      "index": 1783,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.9032783667910225
+        },
+        {
+          "label": "negative",
+          "score": 0.09672163320897753
+        }
+      ],
+      "error": null,
+      "batch": 195,
+      "batchSize": 1,
+      "batchMs": 21.738140999999814
+    },
+    {
+      "index": 1785,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "score": 0.8571363347966989
+        },
+        {
+          "label": "negative",
+          "score": 0.14286366520330104
+        }
+      ],
+      "error": null,
+      "batch": 196,
+      "batchSize": 1,
+      "batchMs": 25.02318599999853
+    },
+    {
+      "index": 1786,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.6796169683641091
+        },
+        {
+          "label": "positive",
+          "score": 0.3203830316358908
+        }
+      ],
+      "error": null,
+      "batch": 197,
+      "batchSize": 1,
+      "batchMs": 20.235710999999355
+    },
+    {
+      "index": 1808,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9894048609425042
+        },
+        {
+          "label": "positive",
+          "score": 0.010595139057495682
+        }
+      ],
+      "error": null,
+      "batch": 198,
+      "batchSize": 1,
+      "batchMs": 20.4807239999991
+    },
+    {
+      "index": 1809,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "score": 0.9904205582976074
+        },
+        {
+          "label": "positive",
+          "score": 0.009579441702392512
+        }
+      ],
+      "error": null,
+      "batch": 199,
+      "batchSize": 1,
+      "batchMs": 20.32731899999999
+    }
+  ]
+}

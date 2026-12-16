@@ -1,0 +1,12 @@
+✔ real extractive QA cites exact source and abstains for missing information (2005.841435ms)
+✔ real cached MiniLM semantic retrieval, persistence and source provenance (623.129553ms)
+✔ real measured routing uses the verified small model within weight budget (5197.221073ms)
+﹣ real accuracy routing switches between generation and extraction models (0.819343ms) # SKIP
+ℹ tests 4
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 1
+ℹ todo 0
+ℹ duration_ms 8634.303685

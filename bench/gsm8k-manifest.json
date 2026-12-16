@@ -1,0 +1,128 @@
+{
+  "protocol": "local-ai-gsm8k-v1",
+  "source": "https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/test.jsonl",
+  "sourceHash": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+  "totalRows": 1319,
+  "rows": [
+    {
+      "index": 7,
+      "rowHash": "2796995a4f02083d08c4730a310e1f42ae287365961c6b34e62bed1401c3b24a",
+      "promptHash": "ef3a05245caffacae38601aaf98ff1d17b893e7745531b61409f00c2986284e6",
+      "expected": "160"
+    },
+    {
+      "index": 16,
+      "rowHash": "9d466f503d0dda20a946d7e2fe138ae4d0ab6fc11702408842406361baf7cb27",
+      "promptHash": "fe5b98f5b82723705b4f5049af3acc37973fc34d85153fbd7db2b86ac752c2d0",
+      "expected": "230"
+    },
+    {
+      "index": 109,
+      "rowHash": "dd58b26a23c116f6d1f4b51f620b4dedfebf9846979c50c23576ae856bab23fd",
+      "promptHash": "999d47818007ee728906f153a164ca7bdc2c95bbf83efcc90abaa74c6c7b72b3",
+      "expected": "28"
+    },
+    {
+      "index": 271,
+      "rowHash": "1d0968c489efee87e2e51c30e02d5cdd5b8140107e8c638fecf0c81f6165396d",
+      "promptHash": "66cdaf52c6ff5b7197e075813551465356fa3028230e416ddc7108a8a98fda14",
+      "expected": "20"
+    },
+    {
+      "index": 315,
+      "rowHash": "7c3696818b80d65bfc22a1ffe582c113dffde5f42e50a0b937d36a3de997ce14",
+      "promptHash": "829b110a32801e182fe1b5d02108b1ed572f0db88e86f141d9c9b87b96560296",
+      "expected": "14"
+    },
+    {
+      "index": 395,
+      "rowHash": "ef5a2b23041dcea09e9ed213c0dd617a140e72874f9d0926c01c49c4cae19888",
+      "promptHash": "c31d8abbc8853ed958f8818d53ed78fb98b0a6a96c33943bb94591b6051ae6f6",
+      "expected": "38"
+    },
+    {
+      "index": 435,
+      "rowHash": "edbe9fe34d6ea13f83bc0d0739a0a0ff23af4f50577738d0634646423980a682",
+      "promptHash": "55f6b1764b1f9f4e10fbe2fcfe71d888d951dd8a5fba5b7b94caebb7863f0903",
+      "expected": "5"
+    },
+    {
+      "index": 471,
+      "rowHash": "4869a5ae638ae0394fce1e320364c682172dce89b985057349f6b6dc67576462",
+      "promptHash": "15e398ac1c198ac1f966aacbf6b6316b68bb5dcca04e7e6ec0b0a09ff8314b5c",
+      "expected": "80"
+    },
+    {
+      "index": 498,
+      "rowHash": "511e3ce1fca6561037322e02438eb6b851123eea2d4c2cc45ed67b179b8418fa",
+      "promptHash": "a881d9f7dba0ed36ba21c5f289a77febc6aba6df1e5872fb0d97d994248dc78d",
+      "expected": "40"
+    },
+    {
+      "index": 501,
+      "rowHash": "31560ab36738f83b725c00d31358ea7bb6845bb56e381b7bbfae06c827107c43",
+      "promptHash": "4f98d4212ef9d75ab090414c31d342a787c4b4a99cd72091cbe7b5845393f36e",
+      "expected": "273"
+    },
+    {
+      "index": 549,
+      "rowHash": "b55f78d83828b89b3a9cc49c50a6b4d7ad7cd02d155510365652f99ec9a6d83f",
+      "promptHash": "fedeaa79909021ce48e21d1efb7ef89a92781121a2947ccdaadb30883b8fd897",
+      "expected": "398"
+    },
+    {
+      "index": 722,
+      "rowHash": "1f12fa5ea05e2f28568fe865519b53b497affd277233e33b9a01080112116995",
+      "promptHash": "7b345570c83c20d36384bc63001e8231c20f9e98ee02ee93e70e682981b5e972",
+      "expected": "255"
+    },
+    {
+      "index": 764,
+      "rowHash": "2e143e60917b78a46387b32c2f9cfd433a541fe2dd1e5243c069755c647654e8",
+      "promptHash": "5169186e3fcb7523f6da44216b0dbf03dda5d31be00c392d75bd9d1a9deed59c",
+      "expected": "14"
+    },
+    {
+      "index": 782,
+      "rowHash": "25e5cac67773ef26b71c1f08ec28376bf220c7da0d040f13f77b5e06b01779f5",
+      "promptHash": "23cbfeb23319c1d1c11148f1ca466dbe32efeb281de68ad5f488b34d7e9af372",
+      "expected": "54"
+    },
+    {
+      "index": 847,
+      "rowHash": "1ccc969fdc739b24fb07adaebbaf1246d8eb5d560f04668b7f3e869886878552",
+      "promptHash": "84c2d07d5c791db6e3d7e891200b3867aeda3c2ab8cfa483c84ff745016f6d43",
+      "expected": "975"
+    },
+    {
+      "index": 902,
+      "rowHash": "0e396e5ad49e918eb71ecce78d804d4a8b4f99c6dc7d509401fa78d0a53940b0",
+      "promptHash": "0d2830b5240263ed9ac68d136fed02771c70666904ab32f5651862e598c7ce49",
+      "expected": "8"
+    },
+    {
+      "index": 1051,
+      "rowHash": "5a4740b98b9fd9a5d714e8a2dc8ec729a79cad6f1cfdaa76702e6835719a8bf2",
+      "promptHash": "6d13022e5bd02c5bc908fa7c767e0b8826db84a030cfd731e02bbd0771e09a98",
+      "expected": "15"
+    },
+    {
+      "index": 1055,
+      "rowHash": "2597807fd76630d335ba271288c22f3466750b394dbf4b40d617373e02e45deb",
+      "promptHash": "ccdcc362174132ea6f9c34aed65ac89141fa83409ce1b658b841db79c7e76c3a",
+      "expected": "2304"
+    },
+    {
+      "index": 1165,
+      "rowHash": "806a116d7f2ed39030aff9a20715295f0089f6536581333d15b1bd4cd7daa21d",
+      "promptHash": "d0393193b2a0543dd11fd2b0653038d48e7ec2fcb220c8860f861943a16369f8",
+      "expected": "1248"
+    },
+    {
+      "index": 1210,
+      "rowHash": "f6a1f68031e242c5a9696cb4e8a28b9c0a0e70ee01433d5eed12ade61e1a3229",
+      "promptHash": "614e29aee64000cd4045d9267d7e36e9471dbcd5df569356ab53de30c4433b2d",
+      "expected": "288"
+    }
+  ]
+}

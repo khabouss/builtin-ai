@@ -1,0 +1,421 @@
+{
+  "profile": "quality",
+  "mode": "constrained",
+  "model": "qwen2.5-1.5b",
+  "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "weightBytes": 1117320736,
+  "warmupMs": 3161.2319850000003,
+  "elapsedMs": 31955.084463,
+  "peakRssBytes": 2161897472,
+  "summary": {
+    "total": 20,
+    "correct": 2,
+    "invalid": 0,
+    "wrongNumeric": 18,
+    "errors": 0,
+    "truncated": 0,
+    "meanMs": 1438.9575685000002
+  },
+  "records": [
+    {
+      "index": 47,
+      "expected": "800",
+      "response": null,
+      "expression": "200*(1+0.5)*40/2+200*40/2",
+      "result": {
+        "exact": "10000",
+        "numerator": "10000",
+        "denominator": "1"
+      },
+      "normalized": "10000",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 100,
+        "evaluatedOutputTokens": 28
+      },
+      "pass": false,
+      "ms": 1461.513124
+    },
+    {
+      "index": 157,
+      "expected": "80",
+      "response": null,
+      "expression": "15 * 2 * 15 + 34 * 2 * 40",
+      "result": {
+        "exact": "3170",
+        "numerator": "3170",
+        "denominator": "1"
+      },
+      "normalized": "3170",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 153,
+        "evaluatedOutputTokens": 26
+      },
+      "pass": false,
+      "ms": 1635.5198840000003
+    },
+    {
+      "index": 200,
+      "expected": "55",
+      "response": null,
+      "expression": "5+6",
+      "result": {
+        "exact": "11",
+        "numerator": "11",
+        "denominator": "1"
+      },
+      "normalized": "11",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 101,
+        "evaluatedOutputTokens": 8
+      },
+      "pass": false,
+      "ms": 893.3967280000006
+    },
+    {
+      "index": 209,
+      "expected": "145",
+      "response": null,
+      "expression": "(6000/0.5)-(1200/(2*12))",
+      "result": {
+        "exact": "11950",
+        "numerator": "11950",
+        "denominator": "1"
+      },
+      "normalized": "11950",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 87,
+        "evaluatedOutputTokens": 25
+      },
+      "pass": false,
+      "ms": 1299.9085419999992
+    },
+    {
+      "index": 268,
+      "expected": "1375",
+      "response": null,
+      "expression": "5*50+75*15",
+      "result": {
+        "exact": "1375",
+        "numerator": "1375",
+        "denominator": "1"
+      },
+      "normalized": "1375",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 100,
+        "evaluatedOutputTokens": 15
+      },
+      "pass": true,
+      "ms": 1099.6118129999995
+    },
+    {
+      "index": 283,
+      "expected": "68",
+      "response": null,
+      "expression": "8 * 25 / (1/4 + 1/8)",
+      "result": {
+        "exact": "1600/3",
+        "numerator": "1600",
+        "denominator": "3"
+      },
+      "normalized": "1600/3",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 142,
+        "evaluatedOutputTokens": 22
+      },
+      "pass": false,
+      "ms": 1571.2879439999997
+    },
+    {
+      "index": 415,
+      "expected": "350",
+      "response": null,
+      "expression": "30 + (30 / 2) + (30 * 2) + (30 / 2 * 3)",
+      "result": {
+        "exact": "150",
+        "numerator": "150",
+        "denominator": "1"
+      },
+      "normalized": "150",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 164,
+        "evaluatedOutputTokens": 35
+      },
+      "pass": false,
+      "ms": 2253.3576059999996
+    },
+    {
+      "index": 444,
+      "expected": "20",
+      "response": null,
+      "expression": "1.25 * 60 + 5 - (1.25 * 60 + 5) / 4",
+      "result": {
+        "exact": "60",
+        "numerator": "60",
+        "denominator": "1"
+      },
+      "normalized": "60",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 91,
+        "evaluatedOutputTokens": 34
+      },
+      "pass": false,
+      "ms": 1647.834277
+    },
+    {
+      "index": 478,
+      "expected": "621",
+      "response": null,
+      "expression": "200*3*7",
+      "result": {
+        "exact": "4200",
+        "numerator": "4200",
+        "denominator": "1"
+      },
+      "normalized": "4200",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 103,
+        "evaluatedOutputTokens": 12
+      },
+      "pass": false,
+      "ms": 992.6933670000017
+    },
+    {
+      "index": 523,
+      "expected": "74",
+      "response": null,
+      "expression": "200 - 93 - 39 - 6",
+      "result": {
+        "exact": "62",
+        "numerator": "62",
+        "denominator": "1"
+      },
+      "normalized": "62",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 113,
+        "evaluatedOutputTokens": 20
+      },
+      "pass": false,
+      "ms": 1351.2331969999977
+    },
+    {
+      "index": 663,
+      "expected": "193",
+      "response": null,
+      "expression": "600 - 198 - 209",
+      "result": {
+        "exact": "193",
+        "numerator": "193",
+        "denominator": "1"
+      },
+      "normalized": "193",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 96,
+        "evaluatedOutputTokens": 21
+      },
+      "pass": true,
+      "ms": 1335.247954999999
+    },
+    {
+      "index": 698,
+      "expected": "720",
+      "response": null,
+      "expression": "2400 * (1 - 0.5) * (1 - 0.2)",
+      "result": {
+        "exact": "960",
+        "numerator": "960",
+        "denominator": "1"
+      },
+      "normalized": "960",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 115,
+        "evaluatedOutputTokens": 28
+      },
+      "pass": false,
+      "ms": 1656.3597459999983
+    },
+    {
+      "index": 710,
+      "expected": "45",
+      "response": null,
+      "expression": "5*3+4*2.5+3*4+13*1-10*100/100",
+      "result": {
+        "exact": "40",
+        "numerator": "40",
+        "denominator": "1"
+      },
+      "normalized": "40",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 140,
+        "evaluatedOutputTokens": 34
+      },
+      "pass": false,
+      "ms": 2159.7700920000025
+    },
+    {
+      "index": 862,
+      "expected": "40",
+      "response": null,
+      "expression": "2*8*4*50",
+      "result": {
+        "exact": "3200",
+        "numerator": "3200",
+        "denominator": "1"
+      },
+      "normalized": "3200",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 131,
+        "evaluatedOutputTokens": 13
+      },
+      "pass": false,
+      "ms": 1205.463076
+    },
+    {
+      "index": 982,
+      "expected": "12",
+      "response": null,
+      "expression": "30 * 0.2 * (1 - 0.25)",
+      "result": {
+        "exact": "9/2",
+        "numerator": "9",
+        "denominator": "2"
+      },
+      "normalized": "9/2",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 124,
+        "evaluatedOutputTokens": 22
+      },
+      "pass": false,
+      "ms": 1442.4583040000034
+    },
+    {
+      "index": 1017,
+      "expected": "45",
+      "response": null,
+      "expression": "72 - (3 * 8) - 2",
+      "result": {
+        "exact": "46",
+        "numerator": "46",
+        "denominator": "1"
+      },
+      "normalized": "46",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 102,
+        "evaluatedOutputTokens": 18
+      },
+      "pass": false,
+      "ms": 1178.760581999999
+    },
+    {
+      "index": 1199,
+      "expected": "2",
+      "response": null,
+      "expression": "24 - 4 - 7 - 5",
+      "result": {
+        "exact": "8",
+        "numerator": "8",
+        "denominator": "1"
+      },
+      "normalized": "8",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 207,
+        "evaluatedOutputTokens": 17
+      },
+      "pass": false,
+      "ms": 1679.4095949999974
+    },
+    {
+      "index": 1217,
+      "expected": "75",
+      "response": null,
+      "expression": "2*3*5*(1+0.15)",
+      "result": {
+        "exact": "69/2",
+        "numerator": "69",
+        "denominator": "2"
+      },
+      "normalized": "69/2",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 125,
+        "evaluatedOutputTokens": 18
+      },
+      "pass": false,
+      "ms": 1293.5480439999992
+    },
+    {
+      "index": 1236,
+      "expected": "84",
+      "response": null,
+      "expression": "6 + (5 * 6) / 4 * 12",
+      "result": {
+        "exact": "96",
+        "numerator": "96",
+        "denominator": "1"
+      },
+      "normalized": "96",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 116,
+        "evaluatedOutputTokens": 21
+      },
+      "pass": false,
+      "ms": 1272.2110270000012
+    },
+    {
+      "index": 1287,
+      "expected": "84",
+      "response": null,
+      "expression": "12 + 16 + 16 + 12 / 2",
+      "result": {
+        "exact": "50",
+        "numerator": "50",
+        "denominator": "1"
+      },
+      "normalized": "50",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 108,
+        "evaluatedOutputTokens": 23
+      },
+      "pass": false,
+      "ms": 1349.5664670000042
+    }
+  ]
+}

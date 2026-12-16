@@ -1,0 +1,1649 @@
+{
+  "manifest": {
+    "protocol": "local-ai-gsm8k-calculator-v1",
+    "source": "https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/test.jsonl",
+    "sourceHash": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "totalRows": 1319,
+    "settings": {
+      "temperature": 0,
+      "contextSize": 2048,
+      "directMaxTokens": 32,
+      "toolMaxTokens": 64
+    },
+    "directSystem": "Solve the word problem. Reply with only the final number, as an integer, decimal or fraction. No explanation or unit.",
+    "toolDescription": "Translate the requested arithmetic into an expression using only decimal numbers, +, -, *, / and parentheses. Do not compute the answer yourself.",
+    "toolSchema": {
+      "type": "object",
+      "properties": {
+        "expression": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "expression"
+      ],
+      "additionalProperties": false
+    },
+    "rows": [
+      {
+        "index": 116,
+        "rowHash": "9f0780b2b02dd46c936b51dd37ddc3892fdd07795ad0c299db5419d67021cc8c",
+        "promptHash": "b7a22d59d7a7c53807bbb24e2665362c5c00cf4e97ead8292d7ef27a3d612c2a",
+        "expected": "42"
+      },
+      {
+        "index": 223,
+        "rowHash": "33f0fc0dc317be3ab7ebce649d46332841270f9bb5262eb20a4cdac492b6b20c",
+        "promptHash": "25b2ef0cc82aaf2dd292d85f6c7f7551d1080c82ffae59b1e9a09e4c93072a70",
+        "expected": "20000"
+      },
+      {
+        "index": 412,
+        "rowHash": "f5801054d4fc393cb5c4d904eaf69e4fdba8e387a6bcef62960c057f5e5793f0",
+        "promptHash": "310209871c7c2e42c49c48beb848f22855cdd9bf046dc8d9622087483bf85eba",
+        "expected": "5"
+      },
+      {
+        "index": 517,
+        "rowHash": "4208b0e066f47250609e82f51ea98d878100bae659116e32074915151aeeb4e5",
+        "promptHash": "497682f2192aeacdb74ca1580b33eb41534d97c528103d1fb573ec070e019af8",
+        "expected": "18"
+      },
+      {
+        "index": 547,
+        "rowHash": "5d5d569c08cdf763381b52079d66d26524260fbf5d13d68dcd4c98850df9315d",
+        "promptHash": "eee04241756a601db97caada1e26d6717b974e1f884c0d793558bc645c3cfee4",
+        "expected": "81"
+      },
+      {
+        "index": 594,
+        "rowHash": "591ff38ea5240b83b859fd9e8b5a0c25f0a4bc2c9f64d43fd223e0461b7b1cbf",
+        "promptHash": "d56a6b8649edf6d3ec661c45b6abd66785ae6af296490e62f076df28716f7b7e",
+        "expected": "42"
+      },
+      {
+        "index": 643,
+        "rowHash": "5af9f0b8b661d9539896d67222a0b3a8bb7ab9b00080abc97e7bf82a48127cdd",
+        "promptHash": "d01547b90f3b34ef24fde0356833a59fd43cf62ffb1a27bd2aad04bc6314aa2e",
+        "expected": "840"
+      },
+      {
+        "index": 655,
+        "rowHash": "04111112a8e722c7ee13d05e7ebd2508829ed8e5aeaf142b2e2fbb87f9199985",
+        "promptHash": "912aac6e7dbf94df25e899d6621dedc9c65eadb9ed261bd528be60949a5b94c7",
+        "expected": "10"
+      },
+      {
+        "index": 669,
+        "rowHash": "3a264c68946ed82e46df443b5c792499e8c6a83c15613a19a34d6ee56936305f",
+        "promptHash": "71b4d5a23b54770fb98ca4777dceec2ad2364e0644af8e7386cca753eacdc053",
+        "expected": "132"
+      },
+      {
+        "index": 714,
+        "rowHash": "ed627a12ee2387b4c013ae404aa2ebfd01b871ff95ead2b68848c56f5fcdd391",
+        "promptHash": "bfd0d3bee8fedfb66b6f8e576c6ba2c8ab09a37fe06af69ed13ab4d9cf13fd70",
+        "expected": "10"
+      },
+      {
+        "index": 731,
+        "rowHash": "b2cb728bc0bc89235277f9799ed2c493d637f66beb6d0955363a0295003f72f1",
+        "promptHash": "bc3378ff760c0d0a89ab3bec3ed62507ac8a16f6ed70f0386ad6f497376d9984",
+        "expected": "1"
+      },
+      {
+        "index": 740,
+        "rowHash": "2bc90182b87f9e9ea824164f927734e13dc364f0f2c2e7752ed905c570baf45d",
+        "promptHash": "617ce0318c9177c58829db39633f106327390caea8deedddb52ceee54ffc6a26",
+        "expected": "25"
+      },
+      {
+        "index": 799,
+        "rowHash": "25459658420c950e8b9edf42043e19a7cf5a6e68b9b189f251f58f58e38e1a38",
+        "promptHash": "d18b9076e6d7a4d2c662fc19f66bf4dcb847217b46b075bbe549b7aa72416bff",
+        "expected": "4"
+      },
+      {
+        "index": 822,
+        "rowHash": "d373ad692b809b0a6665d0c5ac418996aa32ab8dee036480c0a4da3a87d52915",
+        "promptHash": "61380d43c14f00bd834a10dff84d23e41d6474f99980ab67b5c15feb5a1f665c",
+        "expected": "1260"
+      },
+      {
+        "index": 954,
+        "rowHash": "184ae44a9802a03c9a3e8169d5d5f0010dfa818b994826ad87ee0988ac4a4457",
+        "promptHash": "e5dbfc5b4e41fb868cc102dcdef941ae865bb02687210fd701b7c23ba410ba28",
+        "expected": "34"
+      },
+      {
+        "index": 1082,
+        "rowHash": "60fc103d0783462ac6ab2a830bb5fbdf87854dc31fb387afd50420364813a99d",
+        "promptHash": "fc77826e4c9d29a91b2b8c6bececeea1255fb4a467aeec897bc8b4afddb7c865",
+        "expected": "2"
+      },
+      {
+        "index": 1189,
+        "rowHash": "9bea253a60badc631b47b2aebf03d657c50393203c60a017f4ef99a9a6a92861",
+        "promptHash": "ee808165885152e0e14b99442edfa69d3c055047068ae9e838bce82944f72ea3",
+        "expected": "6"
+      },
+      {
+        "index": 1197,
+        "rowHash": "f3190588302ad3c879f306bd10c31d18a7587a58dfed53bd706aed405c19a176",
+        "promptHash": "ff0da3f89a7fc9f75b37943216028bb5d19e2e3f318fb96ff8d35e9e6bbb784b",
+        "expected": "2400"
+      },
+      {
+        "index": 1290,
+        "rowHash": "0ab6f0c0b3b51c268a21f42ef86099968439baa9bab5e5f4b1fc51226ad6b970",
+        "promptHash": "7aa654e3bd9e9ab25a5d1a7cd8229b5d21c2d8d6bfb8aea5a74e89d7e58a51dd",
+        "expected": "90"
+      },
+      {
+        "index": 1312,
+        "rowHash": "4d37a1d8b20b3792c2a16ffa9e8f78bc612daa315b354dddbbb819be40d64c4e",
+        "promptHash": "b614c3bc0bfe681ccb27a1b6a2513b23fc2384624759c0ac22b2423d6807ba4c",
+        "expected": "180"
+      }
+    ]
+  },
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "logicalCpus": 9,
+  "totalMem": 10451402752,
+  "note": "Independent disjoint public-test sample; explicit caller-selected tool, differing prompt and output budgets, JS offline guard, not automatic routing or a full GSM8K score.",
+  "results": [
+    {
+      "profile": "fast",
+      "mode": "direct",
+      "model": "qwen2.5-0.5b",
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "weightBytes": 491400032,
+      "warmupMs": 1907.388858,
+      "elapsedMs": 10265.205198000001,
+      "peakRssBytes": 947167232,
+      "summary": {
+        "total": 20,
+        "correct": 3,
+        "invalid": 5,
+        "wrongNumeric": 12,
+        "errors": 0,
+        "truncated": 1,
+        "meanMs": 416.8162558
+      },
+      "records": [
+        {
+          "index": 116,
+          "expected": "42",
+          "response": "120/7 * 13 = 180",
+          "expression": null,
+          "result": null,
+          "normalized": null,
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 90,
+            "evaluatedOutputTokens": 15
+          },
+          "pass": false,
+          "ms": 574.1731200000004
+        },
+        {
+          "index": 223,
+          "expected": "20000",
+          "response": "$15000 + $15000/3 = $50000/3 = $16666.",
+          "expression": null,
+          "result": null,
+          "normalized": null,
+          "error": null,
+          "metadata": {
+            "finishReason": "length",
+            "evaluatedInputTokens": 83,
+            "evaluatedOutputTokens": 32
+          },
+          "pass": false,
+          "ms": 902.715635
+        },
+        {
+          "index": 412,
+          "expected": "5",
+          "response": "120",
+          "expression": null,
+          "result": null,
+          "normalized": "120",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 109,
+            "evaluatedOutputTokens": 4
+          },
+          "pass": false,
+          "ms": 539.9880490000005
+        },
+        {
+          "index": 517,
+          "expected": "18",
+          "response": "48",
+          "expression": null,
+          "result": null,
+          "normalized": "48",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 87,
+            "evaluatedOutputTokens": 3
+          },
+          "pass": false,
+          "ms": 343.7954639999998
+        },
+        {
+          "index": 547,
+          "expected": "81",
+          "response": "12",
+          "expression": null,
+          "result": null,
+          "normalized": "12",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 89,
+            "evaluatedOutputTokens": 3
+          },
+          "pass": false,
+          "ms": 407.5255239999997
+        },
+        {
+          "index": 594,
+          "expected": "42",
+          "response": "1200",
+          "expression": null,
+          "result": null,
+          "normalized": "1200",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 80,
+            "evaluatedOutputTokens": 5
+          },
+          "pass": false,
+          "ms": 399.5637620000007
+        },
+        {
+          "index": 643,
+          "expected": "840",
+          "response": "220",
+          "expression": null,
+          "result": null,
+          "normalized": "220",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 95,
+            "evaluatedOutputTokens": 4
+          },
+          "pass": false,
+          "ms": 375.8004599999995
+        },
+        {
+          "index": 655,
+          "expected": "10",
+          "response": "5",
+          "expression": null,
+          "result": null,
+          "normalized": "5",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 75,
+            "evaluatedOutputTokens": 2
+          },
+          "pass": false,
+          "ms": 269.21521499999926
+        },
+        {
+          "index": 669,
+          "expected": "132",
+          "response": "16 tablespoons",
+          "expression": null,
+          "result": null,
+          "normalized": null,
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 92,
+            "evaluatedOutputTokens": 4
+          },
+          "pass": false,
+          "ms": 361.2824730000002
+        },
+        {
+          "index": 714,
+          "expected": "10",
+          "response": "10",
+          "expression": null,
+          "result": null,
+          "normalized": "10",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 96,
+            "evaluatedOutputTokens": 3
+          },
+          "pass": true,
+          "ms": 343.137342
+        },
+        {
+          "index": 731,
+          "expected": "1",
+          "response": "18",
+          "expression": null,
+          "result": null,
+          "normalized": "18",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 100,
+            "evaluatedOutputTokens": 3
+          },
+          "pass": false,
+          "ms": 366.913759
+        },
+        {
+          "index": 740,
+          "expected": "25",
+          "response": "25",
+          "expression": null,
+          "result": null,
+          "normalized": "25",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 100,
+            "evaluatedOutputTokens": 3
+          },
+          "pass": true,
+          "ms": 381.17102799999975
+        },
+        {
+          "index": 799,
+          "expected": "4",
+          "response": "5",
+          "expression": null,
+          "result": null,
+          "normalized": "5",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 73,
+            "evaluatedOutputTokens": 2
+          },
+          "pass": false,
+          "ms": 340.03523700000005
+        },
+        {
+          "index": 822,
+          "expected": "1260",
+          "response": "126",
+          "expression": null,
+          "result": null,
+          "normalized": "126",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 83,
+            "evaluatedOutputTokens": 4
+          },
+          "pass": false,
+          "ms": 363.1736859999992
+        },
+        {
+          "index": 954,
+          "expected": "34",
+          "response": "12",
+          "expression": null,
+          "result": null,
+          "normalized": "12",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 82,
+            "evaluatedOutputTokens": 3
+          },
+          "pass": false,
+          "ms": 351.2788100000016
+        },
+        {
+          "index": 1082,
+          "expected": "2",
+          "response": "8",
+          "expression": null,
+          "result": null,
+          "normalized": "8",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 95,
+            "evaluatedOutputTokens": 2
+          },
+          "pass": false,
+          "ms": 407.98759900000005
+        },
+        {
+          "index": 1189,
+          "expected": "6",
+          "response": "6",
+          "expression": null,
+          "result": null,
+          "normalized": "6",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 85,
+            "evaluatedOutputTokens": 2
+          },
+          "pass": true,
+          "ms": 358.27446099999906
+        },
+        {
+          "index": 1197,
+          "expected": "2400",
+          "response": "$1500.00",
+          "expression": null,
+          "result": null,
+          "normalized": null,
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 87,
+            "evaluatedOutputTokens": 9
+          },
+          "pass": false,
+          "ms": 455.1693350000005
+        },
+        {
+          "index": 1290,
+          "expected": "90",
+          "response": "120",
+          "expression": null,
+          "result": null,
+          "normalized": "120",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 75,
+            "evaluatedOutputTokens": 4
+          },
+          "pass": false,
+          "ms": 380.76024999999936
+        },
+        {
+          "index": 1312,
+          "expected": "180",
+          "response": "$220",
+          "expression": null,
+          "result": null,
+          "normalized": null,
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 86,
+            "evaluatedOutputTokens": 5
+          },
+          "pass": false,
+          "ms": 414.363906999999
+        }
+      ]
+    },
+    {
+      "profile": "fast",
+      "mode": "tool",
+      "model": "qwen2.5-0.5b",
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "weightBytes": 491400032,
+      "warmupMs": 1997.0010450000002,
+      "elapsedMs": 19498.433431999998,
+      "peakRssBytes": 1036681216,
+      "summary": {
+        "total": 20,
+        "correct": 2,
+        "invalid": 11,
+        "wrongNumeric": 7,
+        "errors": 11,
+        "truncated": 1,
+        "meanMs": 874.3192938499999
+      },
+      "records": [
+        {
+          "index": 116,
+          "expected": "42",
+          "response": null,
+          "expression": "7/13 * 120",
+          "result": {
+            "exact": "840/13",
+            "numerator": "840",
+            "denominator": "13"
+          },
+          "normalized": "840/13",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 102,
+            "evaluatedOutputTokens": 17
+          },
+          "pass": false,
+          "ms": 861.2551400000002
+        },
+        {
+          "index": 223,
+          "expected": "20000",
+          "response": null,
+          "expression": "15000 * (1/3 + 1/3)",
+          "result": {
+            "exact": "10000",
+            "numerator": "10000",
+            "denominator": "1"
+          },
+          "normalized": "10000",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 95,
+            "evaluatedOutputTokens": 23
+          },
+          "pass": false,
+          "ms": 781.3038509999997
+        },
+        {
+          "index": 412,
+          "expected": "5",
+          "response": null,
+          "expression": "2 * 30",
+          "result": {
+            "exact": "60",
+            "numerator": "60",
+            "denominator": "1"
+          },
+          "normalized": "60",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 121,
+            "evaluatedOutputTokens": 17
+          },
+          "pass": false,
+          "ms": 758.2306250000001
+        },
+        {
+          "index": 517,
+          "expected": "18",
+          "response": null,
+          "expression": "8 * (1/4 * 36) = 72",
+          "result": null,
+          "normalized": null,
+          "error": "Unsupported expression character",
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 99,
+            "evaluatedOutputTokens": 22
+          },
+          "pass": false,
+          "ms": 801.5377520000002
+        },
+        {
+          "index": 547,
+          "expected": "81",
+          "response": null,
+          "expression": null,
+          "result": null,
+          "normalized": null,
+          "error": "Model did not return valid JSON (possibly truncated)",
+          "metadata": {
+            "finishReason": "length",
+            "evaluatedInputTokens": 101,
+            "evaluatedOutputTokens": 64
+          },
+          "pass": false,
+          "ms": 1536.1572240000005
+        },
+        {
+          "index": 594,
+          "expected": "42",
+          "response": null,
+          "expression": "200 * 3 / 100}",
+          "result": null,
+          "normalized": null,
+          "error": "Unsupported expression character",
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 92,
+            "evaluatedOutputTokens": 21
+          },
+          "pass": false,
+          "ms": 810.3995329999998
+        },
+        {
+          "index": 643,
+          "expected": "840",
+          "response": null,
+          "expression": "20 + 10 * 28",
+          "result": {
+            "exact": "300",
+            "numerator": "300",
+            "denominator": "1"
+          },
+          "normalized": "300",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 107,
+            "evaluatedOutputTokens": 20
+          },
+          "pass": false,
+          "ms": 804.4311990000006
+        },
+        {
+          "index": 655,
+          "expected": "10",
+          "response": null,
+          "expression": "15 - (1/3 * 15)",
+          "result": {
+            "exact": "10",
+            "numerator": "10",
+            "denominator": "1"
+          },
+          "normalized": "10",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 87,
+            "evaluatedOutputTokens": 20
+          },
+          "pass": true,
+          "ms": 802.2948549999983
+        },
+        {
+          "index": 669,
+          "expected": "132",
+          "response": null,
+          "expression": "5 * 3 * 0.25 * 16",
+          "result": {
+            "exact": "60",
+            "numerator": "60",
+            "denominator": "1"
+          },
+          "normalized": "60",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 104,
+            "evaluatedOutputTokens": 21
+          },
+          "pass": false,
+          "ms": 750.2162630000003
+        },
+        {
+          "index": 714,
+          "expected": "10",
+          "response": null,
+          "expression": "30 * 1.5 + 20 = 75",
+          "result": null,
+          "normalized": null,
+          "error": "Unsupported expression character",
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 108,
+            "evaluatedOutputTokens": 23
+          },
+          "pass": false,
+          "ms": 962.1216029999996
+        },
+        {
+          "index": 731,
+          "expected": "1",
+          "response": null,
+          "expression": "3 * 8 * 2 + 6 * 1 = 60",
+          "result": null,
+          "normalized": null,
+          "error": "Unsupported expression character",
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 112,
+            "evaluatedOutputTokens": 27
+          },
+          "pass": false,
+          "ms": 1213.048345000001
+        },
+        {
+          "index": 740,
+          "expected": "25",
+          "response": null,
+          "expression": "50 - 10 - 5 = 35",
+          "result": null,
+          "normalized": null,
+          "error": "Unsupported expression character",
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 112,
+            "evaluatedOutputTokens": 21
+          },
+          "pass": false,
+          "ms": 788.0320190000002
+        },
+        {
+          "index": 799,
+          "expected": "4",
+          "response": null,
+          "expression": "3 * $2 - 2 * $1 = $4",
+          "result": null,
+          "normalized": null,
+          "error": "Unsupported expression character",
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 85,
+            "evaluatedOutputTokens": 20
+          },
+          "pass": false,
+          "ms": 944.2255850000001
+        },
+        {
+          "index": 822,
+          "expected": "1260",
+          "response": null,
+          "expression": "30 * 5 * 1.20 * 7",
+          "result": {
+            "exact": "1260",
+            "numerator": "1260",
+            "denominator": "1"
+          },
+          "normalized": "1260",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 95,
+            "evaluatedOutputTokens": 23
+          },
+          "pass": true,
+          "ms": 807.3281449999995
+        },
+        {
+          "index": 954,
+          "expected": "34",
+          "response": null,
+          "expression": "2/3 * 24 + 6",
+          "result": {
+            "exact": "22",
+            "numerator": "22",
+            "denominator": "1"
+          },
+          "normalized": "22",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 94,
+            "evaluatedOutputTokens": 18
+          },
+          "pass": false,
+          "ms": 775.1959969999989
+        },
+        {
+          "index": 1082,
+          "expected": "2",
+          "response": null,
+          "expression": "4 + 4 / 2",
+          "result": {
+            "exact": "6",
+            "numerator": "6",
+            "denominator": "1"
+          },
+          "normalized": "6",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 107,
+            "evaluatedOutputTokens": 14
+          },
+          "pass": false,
+          "ms": 699.5671160000002
+        },
+        {
+          "index": 1189,
+          "expected": "6",
+          "response": null,
+          "expression": "8 - 1 - 1 - 1 = 6",
+          "result": null,
+          "normalized": null,
+          "error": "Unsupported expression character",
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 97,
+            "evaluatedOutputTokens": 20
+          },
+          "pass": false,
+          "ms": 720.2413410000008
+        },
+        {
+          "index": 1197,
+          "expected": "2400",
+          "response": null,
+          "expression": "10 * 600 + 2 * (10 * 50% + 10 * 50%)",
+          "result": null,
+          "normalized": null,
+          "error": "Unsupported expression character",
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 99,
+            "evaluatedOutputTokens": 36
+          },
+          "pass": false,
+          "ms": 1036.4217089999984
+        },
+        {
+          "index": 1290,
+          "expected": "90",
+          "response": null,
+          "expression": "3 * 12 + 0.5 * 12 = 42",
+          "result": null,
+          "normalized": null,
+          "error": "Unsupported expression character",
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 87,
+            "evaluatedOutputTokens": 25
+          },
+          "pass": false,
+          "ms": 723.3077080000003
+        },
+        {
+          "index": 1312,
+          "expected": "180",
+          "response": null,
+          "expression": "6 * 2 * (5 + 5) * 2}",
+          "result": null,
+          "normalized": null,
+          "error": "Unsupported expression character",
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 98,
+            "evaluatedOutputTokens": 24
+          },
+          "pass": false,
+          "ms": 911.0698669999983
+        }
+      ]
+    },
+    {
+      "profile": "quality",
+      "mode": "direct",
+      "model": "qwen2.5-1.5b",
+      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "weightBytes": 1117320736,
+      "warmupMs": 3061.3507959999997,
+      "elapsedMs": 18962.389104,
+      "peakRssBytes": 2078908416,
+      "summary": {
+        "total": 20,
+        "correct": 3,
+        "invalid": 0,
+        "wrongNumeric": 17,
+        "errors": 0,
+        "truncated": 0,
+        "meanMs": 794.2565945500002
+      },
+      "records": [
+        {
+          "index": 116,
+          "expected": "42",
+          "response": "7",
+          "expression": null,
+          "result": null,
+          "normalized": "7",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 90,
+            "evaluatedOutputTokens": 2
+          },
+          "pass": false,
+          "ms": 785.735189
+        },
+        {
+          "index": 223,
+          "expected": "20000",
+          "response": "5000",
+          "expression": null,
+          "result": null,
+          "normalized": "5000",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 83,
+            "evaluatedOutputTokens": 5
+          },
+          "pass": false,
+          "ms": 848.4720269999998
+        },
+        {
+          "index": 412,
+          "expected": "5",
+          "response": "12",
+          "expression": null,
+          "result": null,
+          "normalized": "12",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 109,
+            "evaluatedOutputTokens": 3
+          },
+          "pass": false,
+          "ms": 953.1951370000006
+        },
+        {
+          "index": 517,
+          "expected": "18",
+          "response": "36",
+          "expression": null,
+          "result": null,
+          "normalized": "36",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 87,
+            "evaluatedOutputTokens": 3
+          },
+          "pass": false,
+          "ms": 705.2889960000002
+        },
+        {
+          "index": 547,
+          "expected": "81",
+          "response": "27",
+          "expression": null,
+          "result": null,
+          "normalized": "27",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 89,
+            "evaluatedOutputTokens": 3
+          },
+          "pass": false,
+          "ms": 908.1213830000006
+        },
+        {
+          "index": 594,
+          "expected": "42",
+          "response": "60",
+          "expression": null,
+          "result": null,
+          "normalized": "60",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 80,
+            "evaluatedOutputTokens": 3
+          },
+          "pass": false,
+          "ms": 823.3328340000007
+        },
+        {
+          "index": 643,
+          "expected": "840",
+          "response": "560",
+          "expression": null,
+          "result": null,
+          "normalized": "560",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 95,
+            "evaluatedOutputTokens": 4
+          },
+          "pass": false,
+          "ms": 987.4427419999993
+        },
+        {
+          "index": 655,
+          "expected": "10",
+          "response": "5",
+          "expression": null,
+          "result": null,
+          "normalized": "5",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 75,
+            "evaluatedOutputTokens": 2
+          },
+          "pass": false,
+          "ms": 814.0478170000006
+        },
+        {
+          "index": 669,
+          "expected": "132",
+          "response": "12.8",
+          "expression": null,
+          "result": null,
+          "normalized": "64/5",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 92,
+            "evaluatedOutputTokens": 5
+          },
+          "pass": false,
+          "ms": 1039.2974709999999
+        },
+        {
+          "index": 714,
+          "expected": "10",
+          "response": "115",
+          "expression": null,
+          "result": null,
+          "normalized": "115",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 96,
+            "evaluatedOutputTokens": 4
+          },
+          "pass": false,
+          "ms": 859.7377949999991
+        },
+        {
+          "index": 731,
+          "expected": "1",
+          "response": "18",
+          "expression": null,
+          "result": null,
+          "normalized": "18",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 100,
+            "evaluatedOutputTokens": 3
+          },
+          "pass": false,
+          "ms": 716.2296660000011
+        },
+        {
+          "index": 740,
+          "expected": "25",
+          "response": "25",
+          "expression": null,
+          "result": null,
+          "normalized": "25",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 100,
+            "evaluatedOutputTokens": 3
+          },
+          "pass": true,
+          "ms": 914.7870250000014
+        },
+        {
+          "index": 799,
+          "expected": "4",
+          "response": "5",
+          "expression": null,
+          "result": null,
+          "normalized": "5",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 73,
+            "evaluatedOutputTokens": 2
+          },
+          "pass": false,
+          "ms": 638.6899169999997
+        },
+        {
+          "index": 822,
+          "expected": "1260",
+          "response": "1260",
+          "expression": null,
+          "result": null,
+          "normalized": "1260",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 83,
+            "evaluatedOutputTokens": 5
+          },
+          "pass": true,
+          "ms": 681.1094279999998
+        },
+        {
+          "index": 954,
+          "expected": "34",
+          "response": "48",
+          "expression": null,
+          "result": null,
+          "normalized": "48",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 82,
+            "evaluatedOutputTokens": 3
+          },
+          "pass": false,
+          "ms": 609.0011090000007
+        },
+        {
+          "index": 1082,
+          "expected": "2",
+          "response": "2",
+          "expression": null,
+          "result": null,
+          "normalized": "2",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 95,
+            "evaluatedOutputTokens": 2
+          },
+          "pass": true,
+          "ms": 789.0336800000005
+        },
+        {
+          "index": 1189,
+          "expected": "6",
+          "response": "8",
+          "expression": null,
+          "result": null,
+          "normalized": "8",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 85,
+            "evaluatedOutputTokens": 2
+          },
+          "pass": false,
+          "ms": 582.1160029999992
+        },
+        {
+          "index": 1197,
+          "expected": "2400",
+          "response": "675",
+          "expression": null,
+          "result": null,
+          "normalized": "675",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 87,
+            "evaluatedOutputTokens": 4
+          },
+          "pass": false,
+          "ms": 790.6333620000005
+        },
+        {
+          "index": 1290,
+          "expected": "90",
+          "response": "21",
+          "expression": null,
+          "result": null,
+          "normalized": "21",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 75,
+            "evaluatedOutputTokens": 3
+          },
+          "pass": false,
+          "ms": 702.5414459999993
+        },
+        {
+          "index": 1312,
+          "expected": "180",
+          "response": "60",
+          "expression": null,
+          "result": null,
+          "normalized": "60",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 86,
+            "evaluatedOutputTokens": 3
+          },
+          "pass": false,
+          "ms": 736.3188640000008
+        }
+      ]
+    },
+    {
+      "profile": "quality",
+      "mode": "tool",
+      "model": "qwen2.5-1.5b",
+      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "weightBytes": 1117320736,
+      "warmupMs": 3121.3181700000005,
+      "elapsedMs": 35469.065638,
+      "peakRssBytes": 2144071680,
+      "summary": {
+        "total": 20,
+        "correct": 11,
+        "invalid": 1,
+        "wrongNumeric": 8,
+        "errors": 1,
+        "truncated": 0,
+        "meanMs": 1616.3753170000002
+      },
+      "records": [
+        {
+          "index": 116,
+          "expected": "42",
+          "response": null,
+          "expression": "7 * 120 / (7 + 13)",
+          "result": {
+            "exact": "42",
+            "numerator": "42",
+            "denominator": "1"
+          },
+          "normalized": "42",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 102,
+            "evaluatedOutputTokens": 25
+          },
+          "pass": true,
+          "ms": 1557.4322189999993
+        },
+        {
+          "index": 223,
+          "expected": "20000",
+          "response": null,
+          "expression": "15000 + 15000 / 3",
+          "result": {
+            "exact": "20000",
+            "numerator": "20000",
+            "denominator": "1"
+          },
+          "normalized": "20000",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 95,
+            "evaluatedOutputTokens": 27
+          },
+          "pass": true,
+          "ms": 1459.0567170000004
+        },
+        {
+          "index": 412,
+          "expected": "5",
+          "response": null,
+          "expression": "2 * 30 / 12",
+          "result": {
+            "exact": "5",
+            "numerator": "5",
+            "denominator": "1"
+          },
+          "normalized": "5",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 121,
+            "evaluatedOutputTokens": 21
+          },
+          "pass": true,
+          "ms": 1611.7446720000007
+        },
+        {
+          "index": 517,
+          "expected": "18",
+          "response": null,
+          "expression": "36 * 1/4 * 2",
+          "result": {
+            "exact": "18",
+            "numerator": "18",
+            "denominator": "1"
+          },
+          "normalized": "18",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 99,
+            "evaluatedOutputTokens": 22
+          },
+          "pass": true,
+          "ms": 1412.3050490000005
+        },
+        {
+          "index": 547,
+          "expected": "81",
+          "response": null,
+          "expression": "3 * 3 * 3 * 3",
+          "result": {
+            "exact": "81",
+            "numerator": "81",
+            "denominator": "1"
+          },
+          "normalized": "81",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 101,
+            "evaluatedOutputTokens": 22
+          },
+          "pass": true,
+          "ms": 1692.1882180000011
+        },
+        {
+          "index": 594,
+          "expected": "42",
+          "response": null,
+          "expression": "200 * 3 / 100 * 7",
+          "result": {
+            "exact": "42",
+            "numerator": "42",
+            "denominator": "1"
+          },
+          "normalized": "42",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 92,
+            "evaluatedOutputTokens": 26
+          },
+          "pass": true,
+          "ms": 1559.6460669999997
+        },
+        {
+          "index": 643,
+          "expected": "840",
+          "response": null,
+          "expression": "20 * 28 + 10 * 28",
+          "result": {
+            "exact": "840",
+            "numerator": "840",
+            "denominator": "1"
+          },
+          "normalized": "840",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 107,
+            "evaluatedOutputTokens": 26
+          },
+          "pass": true,
+          "ms": 1624.2353409999996
+        },
+        {
+          "index": 655,
+          "expected": "10",
+          "response": null,
+          "expression": "15 * (1 - 1/3)",
+          "result": {
+            "exact": "10",
+            "numerator": "10",
+            "denominator": "1"
+          },
+          "normalized": "10",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 87,
+            "evaluatedOutputTokens": 22
+          },
+          "pass": true,
+          "ms": 1575.3080520000003
+        },
+        {
+          "index": 669,
+          "expected": "132",
+          "response": null,
+          "expression": "5 * 16 + 3 * 16 + 0.25 * 16",
+          "result": {
+            "exact": "132",
+            "numerator": "132",
+            "denominator": "1"
+          },
+          "normalized": "132",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 104,
+            "evaluatedOutputTokens": 35
+          },
+          "pass": true,
+          "ms": 2285.078271999999
+        },
+        {
+          "index": 714,
+          "expected": "10",
+          "response": null,
+          "expression": "$20 + 30 * 1.5 / 2.5",
+          "result": null,
+          "normalized": null,
+          "error": "Unsupported expression character",
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 108,
+            "evaluatedOutputTokens": 28
+          },
+          "pass": false,
+          "ms": 1793.8501350000006
+        },
+        {
+          "index": 731,
+          "expected": "1",
+          "response": null,
+          "expression": "3 * 9 * 2 + 6 * 1",
+          "result": {
+            "exact": "60",
+            "numerator": "60",
+            "denominator": "1"
+          },
+          "normalized": "60",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 112,
+            "evaluatedOutputTokens": 25
+          },
+          "pass": false,
+          "ms": 1594.743639999997
+        },
+        {
+          "index": 740,
+          "expected": "25",
+          "response": null,
+          "expression": "50 - (10 + 5) * 2",
+          "result": {
+            "exact": "20",
+            "numerator": "20",
+            "denominator": "1"
+          },
+          "normalized": "20",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 112,
+            "evaluatedOutputTokens": 25
+          },
+          "pass": false,
+          "ms": 1526.3288749999992
+        },
+        {
+          "index": 799,
+          "expected": "4",
+          "response": null,
+          "expression": "2*3 + 1*2",
+          "result": {
+            "exact": "8",
+            "numerator": "8",
+            "denominator": "1"
+          },
+          "normalized": "8",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 85,
+            "evaluatedOutputTokens": 20
+          },
+          "pass": false,
+          "ms": 1292.5203690000017
+        },
+        {
+          "index": 822,
+          "expected": "1260",
+          "response": null,
+          "expression": "30 * 5 * 1.20 * 7",
+          "result": {
+            "exact": "1260",
+            "numerator": "1260",
+            "denominator": "1"
+          },
+          "normalized": "1260",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 95,
+            "evaluatedOutputTokens": 26
+          },
+          "pass": true,
+          "ms": 1454.7455530000007
+        },
+        {
+          "index": 954,
+          "expected": "34",
+          "response": null,
+          "expression": "2 * 84 / 3 + 6",
+          "result": {
+            "exact": "62",
+            "numerator": "62",
+            "denominator": "1"
+          },
+          "normalized": "62",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 94,
+            "evaluatedOutputTokens": 24
+          },
+          "pass": false,
+          "ms": 1700.3422480000008
+        },
+        {
+          "index": 1082,
+          "expected": "2",
+          "response": null,
+          "expression": "4 * 2 / 4",
+          "result": {
+            "exact": "2",
+            "numerator": "2",
+            "denominator": "1"
+          },
+          "normalized": "2",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 107,
+            "evaluatedOutputTokens": 19
+          },
+          "pass": true,
+          "ms": 1565.2572290000026
+        },
+        {
+          "index": 1189,
+          "expected": "6",
+          "response": null,
+          "expression": "8 - 1 - (1 + (1 + 1))",
+          "result": {
+            "exact": "4",
+            "numerator": "4",
+            "denominator": "1"
+          },
+          "normalized": "4",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 97,
+            "evaluatedOutputTokens": 25
+          },
+          "pass": false,
+          "ms": 1561.6744820000022
+        },
+        {
+          "index": 1197,
+          "expected": "2400",
+          "response": null,
+          "expression": "600 + 2 * (600 / 1.5) * 2",
+          "result": {
+            "exact": "2200",
+            "numerator": "2200",
+            "denominator": "1"
+          },
+          "normalized": "2200",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 99,
+            "evaluatedOutputTokens": 32
+          },
+          "pass": false,
+          "ms": 1638.336263000001
+        },
+        {
+          "index": 1290,
+          "expected": "90",
+          "response": null,
+          "expression": "3 * 12 + 50 * 3 * 12 / 100",
+          "result": {
+            "exact": "54",
+            "numerator": "54",
+            "denominator": "1"
+          },
+          "normalized": "54",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 87,
+            "evaluatedOutputTokens": 33
+          },
+          "pass": false,
+          "ms": 1781.9017069999973
+        },
+        {
+          "index": 1312,
+          "expected": "180",
+          "response": null,
+          "expression": "6 * 2 * 5 + 6 * 5 + 6 * 5",
+          "result": {
+            "exact": "120",
+            "numerator": "120",
+            "denominator": "1"
+          },
+          "normalized": "120",
+          "error": null,
+          "metadata": {
+            "finishReason": "stop",
+            "evaluatedInputTokens": 98,
+            "evaluatedOutputTokens": 31
+          },
+          "pass": false,
+          "ms": 1640.811232
+        }
+      ]
+    }
+  ],
+  "paired": {
+    "fast": {
+      "bothCorrect": 0,
+      "directOnly": 3,
+      "toolOnly": 2,
+      "neither": 15
+    },
+    "quality": {
+      "bothCorrect": 2,
+      "directOnly": 1,
+      "toolOnly": 9,
+      "neither": 8
+    }
+  }
+}

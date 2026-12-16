@@ -1,0 +1,119 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> local-ai@0.25.0 test
+> npm run build && node --test test/*.test.mjs
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> local-ai@0.25.0 build
+> tsc -p tsconfig.json
+
+✔ public sample is deterministic, unique and drawn across the full split (85.284142ms)
+✔ strict scorer accepts only unambiguous direct yes/no (0.602623ms)
+✔ frozen manifest rejects altered prompt, label or order (508.740881ms)
+✔ summary and paired results reject incomplete runs and preserve failures (91.901627ms)
+✔ constrained calculator is explicit, same description/schema, legacy default unchanged (12.38413ms)
+✔ grammar reaches custom backend without weakening schema, routing, parser or cancellation (165.869391ms)
+✔ new grammar holdout is fixed, disjoint and pinned (442.243444ms)
+✔ exact rational arithmetic, signs, associativity, precision and canonical form (4.691079ms)
+✔ 300 differential fixtures against independent Python Fraction oracle (32.879692ms)
+✔ rejects malformed syntax, executable text, implicit multiplication and zero denominators (3.975625ms)
+✔ all expression/resource limits enforced and maximum legitimate literal works (1.365369ms)
+✔ explicit call validates generated arguments, rejects malicious expressions without executing code (117.892275ms)
+✔ CLI calculation works with empty cache and transport blocked; invalid expressions fail (944.163434ms)
+✔ classification templates are opt-in, validated and preserve explicit model selection (14.807521ms)
+✔ curated classification alternatives keep compact default and explicit larger override (74.267234ms)
+✔ CPU-only recipe is explicit, profile-aware and rejects unvalidated platforms (4.164856ms)
+✔ CPU native recipe pins match the actual dependency lock and binary compatibility (21.535413ms)
+✔ gguf shared download: first caller cancellation does not cancel other waiter (49.162746ms)
+✔ gguf shared download: last cancellation aborts transport; new caller can retry (63.985796ms)
+✔ onnx shared download: first caller cancellation does not cancel other waiter (33.804117ms)
+✔ onnx shared download: last cancellation aborts transport; new caller can retry (37.350046ms)
+✔ GGUF oversized response stops before publishing a file (36.764645ms)
+✔ generation thread preference validates independently of existing ONNX option (4.012394ms)
+✔ CLI validates generation threads before inference or cache access (698.827779ms)
+✔ calculator holdout is deterministic, disjoint and frozen before inference (164.098398ms)
+✔ independent exact numeric scorer accepts equivalent rationals and rejects prose and expressions (1.209313ms)
+✔ dataset hash and missing/invalid sample are rejected (24.365827ms)
+✔ paired accounting rejects missing, reordered or mismatched reference rows (1.623651ms)
+✔ structured response requires one safe integer field and valid JSON (13.846172ms)
+✔ structured prompt derives only from frozen question without expected label or reference reasoning (153.315963ms)
+✔ GSM8K sample is deterministic, unique and from the entire test split (43.314612ms)
+✔ exact number normalization handles signs, comma grouping and zeros without floating point rounding (1.955993ms)
+✔ final numeric marker required, no ambiguity or intermediate number extraction (1.176605ms)
+✔ manifest rejects changes in data, expected answers, prompt, sample order and source hash (210.778222ms)
+✔ summary distinguishes invalid, wrong numeric, runtime error and length limit (49.664373ms)
+✔ rankLabelsBatch embeds texts and descriptions exactly once, preserves explicit options and ranks signed cosine (4.374379ms)
+✔ rankLabels rejects malformed inputs and vectors and preserves stable tie order (3.456655ms)
+✔ prepared ranker embeds label descriptions once and snapshots choices and vectors (2.285499ms)
+✔ prepared ranker rejects invalid label and query vector dimensions (0.625075ms)
+✔ few-shot prototypes normalize each vector, average examples, and retain model options (1.445606ms)
+✔ few-shot inputs validated before inference, reject zero centroid and honor cancellation (1.405451ms)
+✔ routes all specialized tasks and preserves SDK return shapes (36.960929ms)
+✔ structured extraction, explicit tool invocation, invalid schema result rejected (119.423004ms)
+✔ chat history, plugin registration and runtime switching (17.797362ms)
+✔ WAV encode/decode and resampling (1.846167ms)
+✔ loopback OpenAI subset: auth, embeddings, chat, SSE, unsupported requests (192.712147ms)
+✔ task-only API uses specialized translation and summary, never LLM fallback (4.569682ms)
+✔ QA masks question, special tokens and padding, compares explicit null (3.440973ms)
+✔ ask returns exact UTF-16 source quotation and metadata (5.450543ms)
+✔ ask rejects fabricated, weak or malformed spans (1.543107ms)
+✔ ambiguous quotes abstain rather than invent offsets (0.144018ms)
+✔ empty index, option validation, cancellation and closed state (0.757463ms)
+✔ queue bounded, queued cancellation resolves before active job, FIFO and close drain (39.663846ms)
+✔ zero-wait queue can be reused immediately after success or failure (19.880987ms)
+✔ HTTP rejects unsafe host, browser origin, content type, bad JSON, oversized fixed/chunked body (96.624649ms)
+✔ HTTP returns overload promptly and deadline even for non-cooperative backend; recovers (182.359183ms)
+✔ HTTP forwards true finish reason and usage; stream reports length, close idempotent (29.291354ms)
+✔ HTTP disconnect aborts active request (18.950585ms)
+✔ active non-cooperative SDK backend discards results after cancellation (7.866331ms)
+✔ slow HTTP streaming client cannot accumulate unlimited pending writes (67.309894ms)
+✔ Florence-2 is explicit, pinned q4 only and not routed to unrelated tasks (0.895906ms)
+✔ ranked routing uses only calibration evidence and respects resource limits (3.625306ms)
+✔ legacy and explicit profile/path overrides remain intact (1.366274ms)
+✔ offline measured selects next verified eligible model, not a download (1.185119ms)
+✔ measured generation and extract dispatch selected model, route hook cannot alter internal plan (70.193273ms)
+✔ invalid policy, goals and impossible size/quality budgets fail clearly (1.881726ms)
+✔ close drains already accepted generation jobs with measured routing (1.145666ms)
+✔ bundled calibration exactly matches raw benchmark records, excluding holdout (94.358905ms)
+✔ legacy offline auto reuses a verified smaller cache without downloading; explicit profiles stay fixed (1.329107ms)
+✔ legacy offline auto retains verified medium and never falls upward from small (0.608142ms)
+✔ CPU-oriented model selection (2.901909ms)
+✔ offline cache never downloads (91.834392ms)
+✔ SDK passes requests to the backend and streams chunks (12.353118ms)
+✔ concurrent requests are serialized; failure does not poison the queue (43.088243ms)
+✔ stream propagates backend failure (5.404394ms)
+✔ model download caches atomically and deduplicates (24.334867ms)
+✔ pinned model SHA-256 rejects altered downloads and cached files (19.823992ms)
+✔ chunk offsets preserve source and do not split Unicode surrogate pairs (5.02217ms)
+✔ cosine retrieval, deterministic ties, thresholds, source titles and offsets (3.712104ms)
+✔ update replaces all old chunks, delete by document, empty index needs no embedder (0.883642ms)
+✔ persistence round trip, mismatched embedding identity and chunk config rejected (95.683417ms)
+✔ corrupt index rejects malformed dimensions, offsets, duplicate entries, unsupported version (23.152805ms)
+✔ invalid or failed embeddings cannot mutate existing index (0.645519ms)
+✔ upsert commits atomically across batches and queued mutation order; abort discards changes (0.83974ms)
+✔ capacity checks and pathological overlap fail before model calls (1.683551ms)
+✔ SDK built-in identity and explicit custom task embedding identity (2.549573ms)
+✔ atomic replacement can persist a second committed snapshot and an empty snapshot (13.10594ms)
+✔ oversize snapshot is rejected before parse or embedding (9.960235ms)
+✔ search rejects mismatched embedding dimension and cancellation (1.115746ms)
+✔ multilingual index identity is pinned, distinct and rejects mismatched stores before inference (257.213508ms)
+✔ verified store pins revision, deduplicates downloads and verifies both hash algorithms (35.380525ms)
+✔ corrupted downloads fail closed and leave no partial weights (14.812237ms)
+✔ offline legacy migration verifies old files before copying (22.196324ms)
+✔ oversized assets and path traversal are rejected (10.56028ms)
+✔ unknown models require explicit trust and invalid threads are rejected (1.668906ms)
+✔ translation routing promotes only measured language pairs (0.360254ms)
+ℹ tests 96
+ℹ suites 0
+ℹ pass 96
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2032.461027
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

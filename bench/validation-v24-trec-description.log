@@ -1,0 +1,20 @@
+{
+  domain: 'trec',
+  mode: 'description',
+  model: 'Xenova/all-MiniLM-L6-v2',
+  revision: '751bff37182d3f1213fa05d7196b954e230abad9',
+  modelBytes: 23685047,
+  threads: 2,
+  batchSize: 8,
+  node: 'v24.24.0',
+  platform: 'linux',
+  arch: 'x64',
+  modelWarmupMs: 544.136753,
+  prepareMs: 24.174980000000005,
+  maxSampledRss: 183713792,
+  correct: 233,
+  total: 500,
+  errors: 0,
+  meanMsPerExample: 2.2401864639999967,
+  meanMsWithPreparation: 2.2885364239999966
+}

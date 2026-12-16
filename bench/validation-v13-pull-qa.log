@@ -1,0 +1,11 @@
+Cached config.json
+Cached merges.txt
+Cached onnx/model_quantized.onnx
+Cached special_tokens_map.json
+Cached tokenizer.json
+Cached tokenizer_config.json
+Cached vocab.json
+{
+  path: '/workspace/scratch/758bbf1fa28e/local-ai/.integration-cache/onnx/verified/onnx-community/roberta-base-squad2-ONNX/6d1aeed784b6386659454d3be72de76fad8b73db',
+  verified: true
+}

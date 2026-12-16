@@ -1,0 +1,3624 @@
+{
+  "summary": {
+    "domain": "sentiment",
+    "mode": "seed2",
+    "model": "Xenova/all-MiniLM-L6-v2",
+    "revision": "751bff37182d3f1213fa05d7196b954e230abad9",
+    "modelBytes": 23685047,
+    "threads": 2,
+    "batchSize": 8,
+    "node": "v24.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "modelWarmupMs": 516.282961,
+    "prepareMs": 83.479423,
+    "maxSampledRss": 191025152,
+    "correct": 117,
+    "total": 200,
+    "errors": 0,
+    "meanMsPerExample": 5.886623270000016,
+    "meanMsWithPreparation": 6.304020385000016
+  },
+  "rows": [
+    {
+      "index": 12,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5412752742038278
+        },
+        {
+          "label": "negative",
+          "similarity": 0.49309064725025636
+        }
+      ],
+      "error": null,
+      "batch": 0,
+      "batchSize": 8,
+      "batchMs": 26.106221000000005
+    },
+    {
+      "index": 35,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.31657474967656307
+        },
+        {
+          "label": "positive",
+          "similarity": 0.2922474844509051
+        }
+      ],
+      "error": null,
+      "batch": 0,
+      "batchSize": 8,
+      "batchMs": 26.106221000000005
+    },
+    {
+      "index": 63,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.5751608328141509
+        },
+        {
+          "label": "positive",
+          "similarity": 0.5015837885465557
+        }
+      ],
+      "error": null,
+      "batch": 0,
+      "batchSize": 8,
+      "batchMs": 26.106221000000005
+    },
+    {
+      "index": 65,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3460800711036836
+        },
+        {
+          "label": "positive",
+          "similarity": 0.2948832126616096
+        }
+      ],
+      "error": null,
+      "batch": 0,
+      "batchSize": 8,
+      "batchMs": 26.106221000000005
+    },
+    {
+      "index": 75,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.334935005475208
+        },
+        {
+          "label": "negative",
+          "similarity": 0.33362652239062823
+        }
+      ],
+      "error": null,
+      "batch": 0,
+      "batchSize": 8,
+      "batchMs": 26.106221000000005
+    },
+    {
+      "index": 78,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.4138086700338786
+        },
+        {
+          "label": "positive",
+          "similarity": 0.2798366272130048
+        }
+      ],
+      "error": null,
+      "batch": 0,
+      "batchSize": 8,
+      "batchMs": 26.106221000000005
+    },
+    {
+      "index": 93,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.5065262148356937
+        },
+        {
+          "label": "positive",
+          "similarity": 0.4465923665673721
+        }
+      ],
+      "error": null,
+      "batch": 0,
+      "batchSize": 8,
+      "batchMs": 26.106221000000005
+    },
+    {
+      "index": 98,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.49729840487274896
+        },
+        {
+          "label": "positive",
+          "similarity": 0.42869086946140916
+        }
+      ],
+      "error": null,
+      "batch": 0,
+      "batchSize": 8,
+      "batchMs": 26.106221000000005
+    },
+    {
+      "index": 102,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.42499194454907196
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3577167099289075
+        }
+      ],
+      "error": null,
+      "batch": 1,
+      "batchSize": 8,
+      "batchMs": 47.79647499999999
+    },
+    {
+      "index": 106,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5381421003712498
+        },
+        {
+          "label": "negative",
+          "similarity": 0.49481538733742686
+        }
+      ],
+      "error": null,
+      "batch": 1,
+      "batchSize": 8,
+      "batchMs": 47.79647499999999
+    },
+    {
+      "index": 111,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3350957846405837
+        },
+        {
+          "label": "positive",
+          "similarity": 0.32044833050488764
+        }
+      ],
+      "error": null,
+      "batch": 1,
+      "batchSize": 8,
+      "batchMs": 47.79647499999999
+    },
+    {
+      "index": 123,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5429732612918664
+        },
+        {
+          "label": "negative",
+          "similarity": 0.4226982437666962
+        }
+      ],
+      "error": null,
+      "batch": 1,
+      "batchSize": 8,
+      "batchMs": 47.79647499999999
+    },
+    {
+      "index": 161,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5500952709479963
+        },
+        {
+          "label": "negative",
+          "similarity": 0.5364253333835056
+        }
+      ],
+      "error": null,
+      "batch": 1,
+      "batchSize": 8,
+      "batchMs": 47.79647499999999
+    },
+    {
+      "index": 163,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3711680277671813
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3329473620916631
+        }
+      ],
+      "error": null,
+      "batch": 1,
+      "batchSize": 8,
+      "batchMs": 47.79647499999999
+    },
+    {
+      "index": 164,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3626720107951663
+        },
+        {
+          "label": "positive",
+          "similarity": 0.32295264976406457
+        }
+      ],
+      "error": null,
+      "batch": 1,
+      "batchSize": 8,
+      "batchMs": 47.79647499999999
+    },
+    {
+      "index": 173,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.34546813581619745
+        },
+        {
+          "label": "negative",
+          "similarity": 0.3444106841791359
+        }
+      ],
+      "error": null,
+      "batch": 1,
+      "batchSize": 8,
+      "batchMs": 47.79647499999999
+    },
+    {
+      "index": 179,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5687866553685872
+        },
+        {
+          "label": "negative",
+          "similarity": 0.4919123491124392
+        }
+      ],
+      "error": null,
+      "batch": 2,
+      "batchSize": 8,
+      "batchMs": 32.36442800000009
+    },
+    {
+      "index": 181,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.18446594680583203
+        },
+        {
+          "label": "positive",
+          "similarity": 0.16072369606960812
+        }
+      ],
+      "error": null,
+      "batch": 2,
+      "batchSize": 8,
+      "batchMs": 32.36442800000009
+    },
+    {
+      "index": 182,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.46442030608500295
+        },
+        {
+          "label": "negative",
+          "similarity": 0.3388018565847749
+        }
+      ],
+      "error": null,
+      "batch": 2,
+      "batchSize": 8,
+      "batchMs": 32.36442800000009
+    },
+    {
+      "index": 209,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3228887673801306
+        },
+        {
+          "label": "positive",
+          "similarity": 0.29797010223673775
+        }
+      ],
+      "error": null,
+      "batch": 2,
+      "batchSize": 8,
+      "batchMs": 32.36442800000009
+    },
+    {
+      "index": 243,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.31923907017469016
+        },
+        {
+          "label": "negative",
+          "similarity": 0.2696085954197581
+        }
+      ],
+      "error": null,
+      "batch": 2,
+      "batchSize": 8,
+      "batchMs": 32.36442800000009
+    },
+    {
+      "index": 245,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.4129747018191576
+        },
+        {
+          "label": "positive",
+          "similarity": 0.30845844042139176
+        }
+      ],
+      "error": null,
+      "batch": 2,
+      "batchSize": 8,
+      "batchMs": 32.36442800000009
+    },
+    {
+      "index": 266,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.40300190266715147
+        },
+        {
+          "label": "negative",
+          "similarity": 0.3506497982995715
+        }
+      ],
+      "error": null,
+      "batch": 2,
+      "batchSize": 8,
+      "batchMs": 32.36442800000009
+    },
+    {
+      "index": 267,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.430738226908729
+        },
+        {
+          "label": "negative",
+          "similarity": 0.39970472412392155
+        }
+      ],
+      "error": null,
+      "batch": 2,
+      "batchSize": 8,
+      "batchMs": 32.36442800000009
+    },
+    {
+      "index": 271,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.22694273646023588
+        },
+        {
+          "label": "positive",
+          "similarity": 0.18409619976676092
+        }
+      ],
+      "error": null,
+      "batch": 3,
+      "batchSize": 8,
+      "batchMs": 34.15693399999998
+    },
+    {
+      "index": 277,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.26312000501786903
+        },
+        {
+          "label": "positive",
+          "similarity": 0.15824261854421098
+        }
+      ],
+      "error": null,
+      "batch": 3,
+      "batchSize": 8,
+      "batchMs": 34.15693399999998
+    },
+    {
+      "index": 289,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5651828316495846
+        },
+        {
+          "label": "negative",
+          "similarity": 0.518145405211858
+        }
+      ],
+      "error": null,
+      "batch": 3,
+      "batchSize": 8,
+      "batchMs": 34.15693399999998
+    },
+    {
+      "index": 308,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.4862047177670487
+        },
+        {
+          "label": "negative",
+          "similarity": 0.45499533680075444
+        }
+      ],
+      "error": null,
+      "batch": 3,
+      "batchSize": 8,
+      "batchMs": 34.15693399999998
+    },
+    {
+      "index": 309,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5406378381478477
+        },
+        {
+          "label": "negative",
+          "similarity": 0.5306810845994415
+        }
+      ],
+      "error": null,
+      "batch": 3,
+      "batchSize": 8,
+      "batchMs": 34.15693399999998
+    },
+    {
+      "index": 315,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.42203788511466633
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3939602519301204
+        }
+      ],
+      "error": null,
+      "batch": 3,
+      "batchSize": 8,
+      "batchMs": 34.15693399999998
+    },
+    {
+      "index": 319,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.5419268624070694
+        },
+        {
+          "label": "positive",
+          "similarity": 0.5324508033020274
+        }
+      ],
+      "error": null,
+      "batch": 3,
+      "batchSize": 8,
+      "batchMs": 34.15693399999998
+    },
+    {
+      "index": 320,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.2539905029063774
+        },
+        {
+          "label": "positive",
+          "similarity": 0.19345794350519707
+        }
+      ],
+      "error": null,
+      "batch": 3,
+      "batchSize": 8,
+      "batchMs": 34.15693399999998
+    },
+    {
+      "index": 330,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.3045148579658148
+        },
+        {
+          "label": "negative",
+          "similarity": 0.2954396043023387
+        }
+      ],
+      "error": null,
+      "batch": 4,
+      "batchSize": 8,
+      "batchMs": 34.85935800000004
+    },
+    {
+      "index": 340,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.28413274433929364
+        },
+        {
+          "label": "positive",
+          "similarity": 0.2186653389348496
+        }
+      ],
+      "error": null,
+      "batch": 4,
+      "batchSize": 8,
+      "batchMs": 34.85935800000004
+    },
+    {
+      "index": 344,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.4153027912260865
+        },
+        {
+          "label": "positive",
+          "similarity": 0.4020117995732105
+        }
+      ],
+      "error": null,
+      "batch": 4,
+      "batchSize": 8,
+      "batchMs": 34.85935800000004
+    },
+    {
+      "index": 362,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3515883816657367
+        },
+        {
+          "label": "positive",
+          "similarity": 0.2636068913554147
+        }
+      ],
+      "error": null,
+      "batch": 4,
+      "batchSize": 8,
+      "batchMs": 34.85935800000004
+    },
+    {
+      "index": 384,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.49079707474658446
+        },
+        {
+          "label": "negative",
+          "similarity": 0.46969224883610794
+        }
+      ],
+      "error": null,
+      "batch": 4,
+      "batchSize": 8,
+      "batchMs": 34.85935800000004
+    },
+    {
+      "index": 397,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5079672533254669
+        },
+        {
+          "label": "negative",
+          "similarity": 0.4809761640417962
+        }
+      ],
+      "error": null,
+      "batch": 4,
+      "batchSize": 8,
+      "batchMs": 34.85935800000004
+    },
+    {
+      "index": 398,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.5131887437663609
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3308674938178445
+        }
+      ],
+      "error": null,
+      "batch": 4,
+      "batchSize": 8,
+      "batchMs": 34.85935800000004
+    },
+    {
+      "index": 401,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5915851422985755
+        },
+        {
+          "label": "negative",
+          "similarity": 0.5520490170250362
+        }
+      ],
+      "error": null,
+      "batch": 4,
+      "batchSize": 8,
+      "batchMs": 34.85935800000004
+    },
+    {
+      "index": 405,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.328846328123264
+        },
+        {
+          "label": "positive",
+          "similarity": 0.28771367216055055
+        }
+      ],
+      "error": null,
+      "batch": 5,
+      "batchSize": 8,
+      "batchMs": 33.32781
+    },
+    {
+      "index": 410,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3484300492602644
+        },
+        {
+          "label": "positive",
+          "similarity": 0.28026264048362204
+        }
+      ],
+      "error": null,
+      "batch": 5,
+      "batchSize": 8,
+      "batchMs": 33.32781
+    },
+    {
+      "index": 415,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.15717453304848597
+        },
+        {
+          "label": "positive",
+          "similarity": 0.03781439665310556
+        }
+      ],
+      "error": null,
+      "batch": 5,
+      "batchSize": 8,
+      "batchMs": 33.32781
+    },
+    {
+      "index": 425,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.1648288331797687
+        },
+        {
+          "label": "positive",
+          "similarity": 0.1611237857299729
+        }
+      ],
+      "error": null,
+      "batch": 5,
+      "batchSize": 8,
+      "batchMs": 33.32781
+    },
+    {
+      "index": 432,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.2376429332733314
+        },
+        {
+          "label": "positive",
+          "similarity": 0.23250915347598228
+        }
+      ],
+      "error": null,
+      "batch": 5,
+      "batchSize": 8,
+      "batchMs": 33.32781
+    },
+    {
+      "index": 457,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.35367041281187406
+        },
+        {
+          "label": "negative",
+          "similarity": 0.300308183607169
+        }
+      ],
+      "error": null,
+      "batch": 5,
+      "batchSize": 8,
+      "batchMs": 33.32781
+    },
+    {
+      "index": 459,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.41628539387954655
+        },
+        {
+          "label": "negative",
+          "similarity": 0.4145560883138072
+        }
+      ],
+      "error": null,
+      "batch": 5,
+      "batchSize": 8,
+      "batchMs": 33.32781
+    },
+    {
+      "index": 460,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.37736184029502623
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3360343989797798
+        }
+      ],
+      "error": null,
+      "batch": 5,
+      "batchSize": 8,
+      "batchMs": 33.32781
+    },
+    {
+      "index": 461,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5927302753036864
+        },
+        {
+          "label": "negative",
+          "similarity": 0.5121828143377146
+        }
+      ],
+      "error": null,
+      "batch": 6,
+      "batchSize": 8,
+      "batchMs": 49.76398700000004
+    },
+    {
+      "index": 462,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.46870898239485426
+        },
+        {
+          "label": "positive",
+          "similarity": 0.4524429872765691
+        }
+      ],
+      "error": null,
+      "batch": 6,
+      "batchSize": 8,
+      "batchMs": 49.76398700000004
+    },
+    {
+      "index": 463,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.4802526270795998
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3611504545863798
+        }
+      ],
+      "error": null,
+      "batch": 6,
+      "batchSize": 8,
+      "batchMs": 49.76398700000004
+    },
+    {
+      "index": 469,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.18889582911531283
+        },
+        {
+          "label": "positive",
+          "similarity": 0.10870280114158545
+        }
+      ],
+      "error": null,
+      "batch": 6,
+      "batchSize": 8,
+      "batchMs": 49.76398700000004
+    },
+    {
+      "index": 470,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.2964092288090464
+        },
+        {
+          "label": "positive",
+          "similarity": 0.25763659639868125
+        }
+      ],
+      "error": null,
+      "batch": 6,
+      "batchSize": 8,
+      "batchMs": 49.76398700000004
+    },
+    {
+      "index": 485,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.42199412321603297
+        },
+        {
+          "label": "negative",
+          "similarity": 0.30814989928925207
+        }
+      ],
+      "error": null,
+      "batch": 6,
+      "batchSize": 8,
+      "batchMs": 49.76398700000004
+    },
+    {
+      "index": 502,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.33126145226464615
+        },
+        {
+          "label": "negative",
+          "similarity": 0.2779938555891132
+        }
+      ],
+      "error": null,
+      "batch": 6,
+      "batchSize": 8,
+      "batchMs": 49.76398700000004
+    },
+    {
+      "index": 508,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3493624421789627
+        },
+        {
+          "label": "positive",
+          "similarity": 0.275731571012667
+        }
+      ],
+      "error": null,
+      "batch": 6,
+      "batchSize": 8,
+      "batchMs": 49.76398700000004
+    },
+    {
+      "index": 517,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5084685727231438
+        },
+        {
+          "label": "negative",
+          "similarity": 0.5004287059299227
+        }
+      ],
+      "error": null,
+      "batch": 7,
+      "batchSize": 8,
+      "batchMs": 33.52935400000001
+    },
+    {
+      "index": 518,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.31594562835378165
+        },
+        {
+          "label": "positive",
+          "similarity": 0.2528011495822014
+        }
+      ],
+      "error": null,
+      "batch": 7,
+      "batchSize": 8,
+      "batchMs": 33.52935400000001
+    },
+    {
+      "index": 524,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.47668811692760027
+        },
+        {
+          "label": "negative",
+          "similarity": 0.43827956716546973
+        }
+      ],
+      "error": null,
+      "batch": 7,
+      "batchSize": 8,
+      "batchMs": 33.52935400000001
+    },
+    {
+      "index": 531,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5240440907288354
+        },
+        {
+          "label": "negative",
+          "similarity": 0.501910733778841
+        }
+      ],
+      "error": null,
+      "batch": 7,
+      "batchSize": 8,
+      "batchMs": 33.52935400000001
+    },
+    {
+      "index": 534,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.4922617709452883
+        },
+        {
+          "label": "negative",
+          "similarity": 0.45499268564082884
+        }
+      ],
+      "error": null,
+      "batch": 7,
+      "batchSize": 8,
+      "batchMs": 33.52935400000001
+    },
+    {
+      "index": 539,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5084098243822469
+        },
+        {
+          "label": "negative",
+          "similarity": 0.4096215870345348
+        }
+      ],
+      "error": null,
+      "batch": 7,
+      "batchSize": 8,
+      "batchMs": 33.52935400000001
+    },
+    {
+      "index": 570,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.25479860692776396
+        },
+        {
+          "label": "positive",
+          "similarity": 0.251635765543768
+        }
+      ],
+      "error": null,
+      "batch": 7,
+      "batchSize": 8,
+      "batchMs": 33.52935400000001
+    },
+    {
+      "index": 571,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.523637280124465
+        },
+        {
+          "label": "negative",
+          "similarity": 0.4937020791658398
+        }
+      ],
+      "error": null,
+      "batch": 7,
+      "batchSize": 8,
+      "batchMs": 33.52935400000001
+    },
+    {
+      "index": 575,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.36610926121271486
+        },
+        {
+          "label": "positive",
+          "similarity": 0.33633551174501797
+        }
+      ],
+      "error": null,
+      "batch": 8,
+      "batchSize": 8,
+      "batchMs": 54.95307399999979
+    },
+    {
+      "index": 590,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.4314089838956806
+        },
+        {
+          "label": "negative",
+          "similarity": 0.41520780050834916
+        }
+      ],
+      "error": null,
+      "batch": 8,
+      "batchSize": 8,
+      "batchMs": 54.95307399999979
+    },
+    {
+      "index": 596,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.2853718477630116
+        },
+        {
+          "label": "negative",
+          "similarity": 0.15266944489293818
+        }
+      ],
+      "error": null,
+      "batch": 8,
+      "batchSize": 8,
+      "batchMs": 54.95307399999979
+    },
+    {
+      "index": 621,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.598037074072378
+        },
+        {
+          "label": "positive",
+          "similarity": 0.5966212907754944
+        }
+      ],
+      "error": null,
+      "batch": 8,
+      "batchSize": 8,
+      "batchMs": 54.95307399999979
+    },
+    {
+      "index": 636,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.49819593823859576
+        },
+        {
+          "label": "positive",
+          "similarity": 0.4202770426574093
+        }
+      ],
+      "error": null,
+      "batch": 8,
+      "batchSize": 8,
+      "batchMs": 54.95307399999979
+    },
+    {
+      "index": 662,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.43045681435426136
+        },
+        {
+          "label": "negative",
+          "similarity": 0.40413239573825
+        }
+      ],
+      "error": null,
+      "batch": 8,
+      "batchSize": 8,
+      "batchMs": 54.95307399999979
+    },
+    {
+      "index": 667,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.6163074647147724
+        },
+        {
+          "label": "negative",
+          "similarity": 0.5387146153441491
+        }
+      ],
+      "error": null,
+      "batch": 8,
+      "batchSize": 8,
+      "batchMs": 54.95307399999979
+    },
+    {
+      "index": 672,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.5310026484720888
+        },
+        {
+          "label": "positive",
+          "similarity": 0.48445925110188776
+        }
+      ],
+      "error": null,
+      "batch": 8,
+      "batchSize": 8,
+      "batchMs": 54.95307399999979
+    },
+    {
+      "index": 678,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3216127766260863
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3019467026883283
+        }
+      ],
+      "error": null,
+      "batch": 9,
+      "batchSize": 8,
+      "batchMs": 50.42442700000015
+    },
+    {
+      "index": 679,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.4209760543044127
+        },
+        {
+          "label": "positive",
+          "similarity": 0.37209976698181846
+        }
+      ],
+      "error": null,
+      "batch": 9,
+      "batchSize": 8,
+      "batchMs": 50.42442700000015
+    },
+    {
+      "index": 693,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.24441771054015682
+        },
+        {
+          "label": "positive",
+          "similarity": 0.19865676941779176
+        }
+      ],
+      "error": null,
+      "batch": 9,
+      "batchSize": 8,
+      "batchMs": 50.42442700000015
+    },
+    {
+      "index": 695,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.19637492150303526
+        },
+        {
+          "label": "negative",
+          "similarity": 0.16022327274805845
+        }
+      ],
+      "error": null,
+      "batch": 9,
+      "batchSize": 8,
+      "batchMs": 50.42442700000015
+    },
+    {
+      "index": 706,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.4006591645369272
+        },
+        {
+          "label": "positive",
+          "similarity": 0.36949131621768316
+        }
+      ],
+      "error": null,
+      "batch": 9,
+      "batchSize": 8,
+      "batchMs": 50.42442700000015
+    },
+    {
+      "index": 730,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.37626699849591205
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3753810696737168
+        }
+      ],
+      "error": null,
+      "batch": 9,
+      "batchSize": 8,
+      "batchMs": 50.42442700000015
+    },
+    {
+      "index": 736,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.5486203621681869
+        },
+        {
+          "label": "positive",
+          "similarity": 0.5033778197770516
+        }
+      ],
+      "error": null,
+      "batch": 9,
+      "batchSize": 8,
+      "batchMs": 50.42442700000015
+    },
+    {
+      "index": 739,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5938650769551442
+        },
+        {
+          "label": "negative",
+          "similarity": 0.5017463101138385
+        }
+      ],
+      "error": null,
+      "batch": 9,
+      "batchSize": 8,
+      "batchMs": 50.42442700000015
+    },
+    {
+      "index": 748,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.4740826832458749
+        },
+        {
+          "label": "negative",
+          "similarity": 0.4214639543683773
+        }
+      ],
+      "error": null,
+      "batch": 10,
+      "batchSize": 8,
+      "batchMs": 75.98054300000013
+    },
+    {
+      "index": 752,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.4521944684718832
+        },
+        {
+          "label": "negative",
+          "similarity": 0.40700671696858226
+        }
+      ],
+      "error": null,
+      "batch": 10,
+      "batchSize": 8,
+      "batchMs": 75.98054300000013
+    },
+    {
+      "index": 757,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.34836787069061487
+        },
+        {
+          "label": "positive",
+          "similarity": 0.22752755912009826
+        }
+      ],
+      "error": null,
+      "batch": 10,
+      "batchSize": 8,
+      "batchMs": 75.98054300000013
+    },
+    {
+      "index": 792,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.3471626085566862
+        },
+        {
+          "label": "negative",
+          "similarity": 0.2572184033220827
+        }
+      ],
+      "error": null,
+      "batch": 10,
+      "batchSize": 8,
+      "batchMs": 75.98054300000013
+    },
+    {
+      "index": 794,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.44007925270767306
+        },
+        {
+          "label": "negative",
+          "similarity": 0.3783749278280042
+        }
+      ],
+      "error": null,
+      "batch": 10,
+      "batchSize": 8,
+      "batchMs": 75.98054300000013
+    },
+    {
+      "index": 800,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.1836547218359368
+        },
+        {
+          "label": "positive",
+          "similarity": 0.16105162939983575
+        }
+      ],
+      "error": null,
+      "batch": 10,
+      "batchSize": 8,
+      "batchMs": 75.98054300000013
+    },
+    {
+      "index": 801,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5909890701650754
+        },
+        {
+          "label": "negative",
+          "similarity": 0.4906601144720716
+        }
+      ],
+      "error": null,
+      "batch": 10,
+      "batchSize": 8,
+      "batchMs": 75.98054300000013
+    },
+    {
+      "index": 805,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.5062535659163869
+        },
+        {
+          "label": "positive",
+          "similarity": 0.5017200586197701
+        }
+      ],
+      "error": null,
+      "batch": 10,
+      "batchSize": 8,
+      "batchMs": 75.98054300000013
+    },
+    {
+      "index": 807,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.45249554896308947
+        },
+        {
+          "label": "negative",
+          "similarity": 0.45145257692304774
+        }
+      ],
+      "error": null,
+      "batch": 11,
+      "batchSize": 8,
+      "batchMs": 73.26966100000004
+    },
+    {
+      "index": 834,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5732397715149634
+        },
+        {
+          "label": "negative",
+          "similarity": 0.45068488261714945
+        }
+      ],
+      "error": null,
+      "batch": 11,
+      "batchSize": 8,
+      "batchMs": 73.26966100000004
+    },
+    {
+      "index": 843,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.4876918710546637
+        },
+        {
+          "label": "positive",
+          "similarity": 0.43468939231936626
+        }
+      ],
+      "error": null,
+      "batch": 11,
+      "batchSize": 8,
+      "batchMs": 73.26966100000004
+    },
+    {
+      "index": 869,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.26342440812105206
+        },
+        {
+          "label": "positive",
+          "similarity": 0.2275197878212694
+        }
+      ],
+      "error": null,
+      "batch": 11,
+      "batchSize": 8,
+      "batchMs": 73.26966100000004
+    },
+    {
+      "index": 873,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.4001096505006519
+        },
+        {
+          "label": "negative",
+          "similarity": 0.3576207008716033
+        }
+      ],
+      "error": null,
+      "batch": 11,
+      "batchSize": 8,
+      "batchMs": 73.26966100000004
+    },
+    {
+      "index": 876,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.4668576715779352
+        },
+        {
+          "label": "positive",
+          "similarity": 0.41462404827031585
+        }
+      ],
+      "error": null,
+      "batch": 11,
+      "batchSize": 8,
+      "batchMs": 73.26966100000004
+    },
+    {
+      "index": 878,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.27504133740562225
+        },
+        {
+          "label": "positive",
+          "similarity": 0.17078816753819898
+        }
+      ],
+      "error": null,
+      "batch": 11,
+      "batchSize": 8,
+      "batchMs": 73.26966100000004
+    },
+    {
+      "index": 879,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.3425808907396643
+        },
+        {
+          "label": "negative",
+          "similarity": 0.3079616531719495
+        }
+      ],
+      "error": null,
+      "batch": 11,
+      "batchSize": 8,
+      "batchMs": 73.26966100000004
+    },
+    {
+      "index": 901,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.31568114341678755
+        },
+        {
+          "label": "positive",
+          "similarity": 0.23622558594859988
+        }
+      ],
+      "error": null,
+      "batch": 12,
+      "batchSize": 8,
+      "batchMs": 62.94811400000003
+    },
+    {
+      "index": 902,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.4465164674335153
+        },
+        {
+          "label": "negative",
+          "similarity": 0.3994773185574214
+        }
+      ],
+      "error": null,
+      "batch": 12,
+      "batchSize": 8,
+      "batchMs": 62.94811400000003
+    },
+    {
+      "index": 946,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.27407998981864473
+        },
+        {
+          "label": "positive",
+          "similarity": 0.23185790349661728
+        }
+      ],
+      "error": null,
+      "batch": 12,
+      "batchSize": 8,
+      "batchMs": 62.94811400000003
+    },
+    {
+      "index": 961,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.5759059288623822
+        },
+        {
+          "label": "positive",
+          "similarity": 0.47202233586870507
+        }
+      ],
+      "error": null,
+      "batch": 12,
+      "batchSize": 8,
+      "batchMs": 62.94811400000003
+    },
+    {
+      "index": 966,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.6253765416143096
+        },
+        {
+          "label": "negative",
+          "similarity": 0.4846809908944506
+        }
+      ],
+      "error": null,
+      "batch": 12,
+      "batchSize": 8,
+      "batchMs": 62.94811400000003
+    },
+    {
+      "index": 970,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5583000070384893
+        },
+        {
+          "label": "negative",
+          "similarity": 0.48554886662323926
+        }
+      ],
+      "error": null,
+      "batch": 12,
+      "batchSize": 8,
+      "batchMs": 62.94811400000003
+    },
+    {
+      "index": 979,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.18197697479681366
+        },
+        {
+          "label": "positive",
+          "similarity": 0.11266940932298532
+        }
+      ],
+      "error": null,
+      "batch": 12,
+      "batchSize": 8,
+      "batchMs": 62.94811400000003
+    },
+    {
+      "index": 983,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3528171312820204
+        },
+        {
+          "label": "positive",
+          "similarity": 0.2923589315322084
+        }
+      ],
+      "error": null,
+      "batch": 12,
+      "batchSize": 8,
+      "batchMs": 62.94811400000003
+    },
+    {
+      "index": 1009,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.42802864170029065
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3733027651626528
+        }
+      ],
+      "error": null,
+      "batch": 13,
+      "batchSize": 8,
+      "batchMs": 81.00802799999997
+    },
+    {
+      "index": 1013,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.30075645557930186
+        },
+        {
+          "label": "positive",
+          "similarity": 0.2352905752708368
+        }
+      ],
+      "error": null,
+      "batch": 13,
+      "batchSize": 8,
+      "batchMs": 81.00802799999997
+    },
+    {
+      "index": 1029,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.49478437411442444
+        },
+        {
+          "label": "positive",
+          "similarity": 0.42589492444046917
+        }
+      ],
+      "error": null,
+      "batch": 13,
+      "batchSize": 8,
+      "batchMs": 81.00802799999997
+    },
+    {
+      "index": 1032,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.37224000014061515
+        },
+        {
+          "label": "positive",
+          "similarity": 0.27422687190729134
+        }
+      ],
+      "error": null,
+      "batch": 13,
+      "batchSize": 8,
+      "batchMs": 81.00802799999997
+    },
+    {
+      "index": 1046,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3806534172944237
+        },
+        {
+          "label": "positive",
+          "similarity": 0.33221903684523946
+        }
+      ],
+      "error": null,
+      "batch": 13,
+      "batchSize": 8,
+      "batchMs": 81.00802799999997
+    },
+    {
+      "index": 1053,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.16632653053440472
+        },
+        {
+          "label": "negative",
+          "similarity": 0.1609995502163805
+        }
+      ],
+      "error": null,
+      "batch": 13,
+      "batchSize": 8,
+      "batchMs": 81.00802799999997
+    },
+    {
+      "index": 1058,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.25639364898435824
+        },
+        {
+          "label": "negative",
+          "similarity": 0.23918020094525397
+        }
+      ],
+      "error": null,
+      "batch": 13,
+      "batchSize": 8,
+      "batchMs": 81.00802799999997
+    },
+    {
+      "index": 1061,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.40416230993771607
+        },
+        {
+          "label": "positive",
+          "similarity": 0.37624682034516305
+        }
+      ],
+      "error": null,
+      "batch": 13,
+      "batchSize": 8,
+      "batchMs": 81.00802799999997
+    },
+    {
+      "index": 1067,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.4452438487828365
+        },
+        {
+          "label": "negative",
+          "similarity": 0.4420131007118713
+        }
+      ],
+      "error": null,
+      "batch": 14,
+      "batchSize": 8,
+      "batchMs": 53.73101399999996
+    },
+    {
+      "index": 1069,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.39083523344883153
+        },
+        {
+          "label": "negative",
+          "similarity": 0.35415014388788835
+        }
+      ],
+      "error": null,
+      "batch": 14,
+      "batchSize": 8,
+      "batchMs": 53.73101399999996
+    },
+    {
+      "index": 1077,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.33716344647122104
+        },
+        {
+          "label": "positive",
+          "similarity": 0.23505774676939437
+        }
+      ],
+      "error": null,
+      "batch": 14,
+      "batchSize": 8,
+      "batchMs": 53.73101399999996
+    },
+    {
+      "index": 1078,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.3790197348143611
+        },
+        {
+          "label": "negative",
+          "similarity": 0.3442490171959188
+        }
+      ],
+      "error": null,
+      "batch": 14,
+      "batchSize": 8,
+      "batchMs": 53.73101399999996
+    },
+    {
+      "index": 1080,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.4246766980814953
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3665809336353327
+        }
+      ],
+      "error": null,
+      "batch": 14,
+      "batchSize": 8,
+      "batchMs": 53.73101399999996
+    },
+    {
+      "index": 1094,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.15069828709471852
+        },
+        {
+          "label": "positive",
+          "similarity": 0.11239939159398571
+        }
+      ],
+      "error": null,
+      "batch": 14,
+      "batchSize": 8,
+      "batchMs": 53.73101399999996
+    },
+    {
+      "index": 1109,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.37532141124634233
+        },
+        {
+          "label": "positive",
+          "similarity": 0.2700080072160148
+        }
+      ],
+      "error": null,
+      "batch": 14,
+      "batchSize": 8,
+      "batchMs": 53.73101399999996
+    },
+    {
+      "index": 1111,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.2038623399505897
+        },
+        {
+          "label": "positive",
+          "similarity": 0.18585605274443456
+        }
+      ],
+      "error": null,
+      "batch": 14,
+      "batchSize": 8,
+      "batchMs": 53.73101399999996
+    },
+    {
+      "index": 1112,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3294216722427294
+        },
+        {
+          "label": "positive",
+          "similarity": 0.29596853384053445
+        }
+      ],
+      "error": null,
+      "batch": 15,
+      "batchSize": 8,
+      "batchMs": 48.33112700000015
+    },
+    {
+      "index": 1133,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.2130524171089854
+        },
+        {
+          "label": "negative",
+          "similarity": 0.2041679797161584
+        }
+      ],
+      "error": null,
+      "batch": 15,
+      "batchSize": 8,
+      "batchMs": 48.33112700000015
+    },
+    {
+      "index": 1140,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.45412064474777014
+        },
+        {
+          "label": "positive",
+          "similarity": 0.40119061552379987
+        }
+      ],
+      "error": null,
+      "batch": 15,
+      "batchSize": 8,
+      "batchMs": 48.33112700000015
+    },
+    {
+      "index": 1141,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.4799878222207068
+        },
+        {
+          "label": "positive",
+          "similarity": 0.47415429384335117
+        }
+      ],
+      "error": null,
+      "batch": 15,
+      "batchSize": 8,
+      "batchMs": 48.33112700000015
+    },
+    {
+      "index": 1153,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.5452253611678127
+        },
+        {
+          "label": "positive",
+          "similarity": 0.5360996525508213
+        }
+      ],
+      "error": null,
+      "batch": 15,
+      "batchSize": 8,
+      "batchMs": 48.33112700000015
+    },
+    {
+      "index": 1157,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.6857714682212779
+        },
+        {
+          "label": "negative",
+          "similarity": 0.5974688374997371
+        }
+      ],
+      "error": null,
+      "batch": 15,
+      "batchSize": 8,
+      "batchMs": 48.33112700000015
+    },
+    {
+      "index": 1161,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.47540071930913846
+        },
+        {
+          "label": "negative",
+          "similarity": 0.42989138028926693
+        }
+      ],
+      "error": null,
+      "batch": 15,
+      "batchSize": 8,
+      "batchMs": 48.33112700000015
+    },
+    {
+      "index": 1162,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.45498143236260896
+        },
+        {
+          "label": "positive",
+          "similarity": 0.43745013115661
+        }
+      ],
+      "error": null,
+      "batch": 15,
+      "batchSize": 8,
+      "batchMs": 48.33112700000015
+    },
+    {
+      "index": 1171,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.11322611653960325
+        },
+        {
+          "label": "positive",
+          "similarity": 0.08621539094433596
+        }
+      ],
+      "error": null,
+      "batch": 16,
+      "batchSize": 8,
+      "batchMs": 61.222042999999985
+    },
+    {
+      "index": 1172,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.21362466109293693
+        },
+        {
+          "label": "positive",
+          "similarity": 0.17422292050511917
+        }
+      ],
+      "error": null,
+      "batch": 16,
+      "batchSize": 8,
+      "batchMs": 61.222042999999985
+    },
+    {
+      "index": 1179,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.4125533628368634
+        },
+        {
+          "label": "positive",
+          "similarity": 0.34696760615403455
+        }
+      ],
+      "error": null,
+      "batch": 16,
+      "batchSize": 8,
+      "batchMs": 61.222042999999985
+    },
+    {
+      "index": 1186,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.527594449703243
+        },
+        {
+          "label": "positive",
+          "similarity": 0.4456965539689028
+        }
+      ],
+      "error": null,
+      "batch": 16,
+      "batchSize": 8,
+      "batchMs": 61.222042999999985
+    },
+    {
+      "index": 1195,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3961799249735507
+        },
+        {
+          "label": "positive",
+          "similarity": 0.35980064445272314
+        }
+      ],
+      "error": null,
+      "batch": 16,
+      "batchSize": 8,
+      "batchMs": 61.222042999999985
+    },
+    {
+      "index": 1214,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.41587727093947363
+        },
+        {
+          "label": "negative",
+          "similarity": 0.3608094177249829
+        }
+      ],
+      "error": null,
+      "batch": 16,
+      "batchSize": 8,
+      "batchMs": 61.222042999999985
+    },
+    {
+      "index": 1222,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.4551099494898252
+        },
+        {
+          "label": "negative",
+          "similarity": 0.44473917281809244
+        }
+      ],
+      "error": null,
+      "batch": 16,
+      "batchSize": 8,
+      "batchMs": 61.222042999999985
+    },
+    {
+      "index": 1238,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.3048800842044249
+        },
+        {
+          "label": "negative",
+          "similarity": 0.30477293370840913
+        }
+      ],
+      "error": null,
+      "batch": 16,
+      "batchSize": 8,
+      "batchMs": 61.222042999999985
+    },
+    {
+      "index": 1273,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.15653385960041027
+        },
+        {
+          "label": "positive",
+          "similarity": 0.12006509096125934
+        }
+      ],
+      "error": null,
+      "batch": 17,
+      "batchSize": 8,
+      "batchMs": 28.18736799999988
+    },
+    {
+      "index": 1280,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.44748419202611506
+        },
+        {
+          "label": "negative",
+          "similarity": 0.39637372018692696
+        }
+      ],
+      "error": null,
+      "batch": 17,
+      "batchSize": 8,
+      "batchMs": 28.18736799999988
+    },
+    {
+      "index": 1283,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.33746671006174206
+        },
+        {
+          "label": "positive",
+          "similarity": 0.2654773807080585
+        }
+      ],
+      "error": null,
+      "batch": 17,
+      "batchSize": 8,
+      "batchMs": 28.18736799999988
+    },
+    {
+      "index": 1296,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.38833296215876256
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3792317794116806
+        }
+      ],
+      "error": null,
+      "batch": 17,
+      "batchSize": 8,
+      "batchMs": 28.18736799999988
+    },
+    {
+      "index": 1303,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5734442340029587
+        },
+        {
+          "label": "negative",
+          "similarity": 0.5587054239151967
+        }
+      ],
+      "error": null,
+      "batch": 17,
+      "batchSize": 8,
+      "batchMs": 28.18736799999988
+    },
+    {
+      "index": 1308,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.18627213699826967
+        },
+        {
+          "label": "negative",
+          "similarity": 0.16208340585018188
+        }
+      ],
+      "error": null,
+      "batch": 17,
+      "batchSize": 8,
+      "batchMs": 28.18736799999988
+    },
+    {
+      "index": 1316,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.4246104739612073
+        },
+        {
+          "label": "positive",
+          "similarity": 0.4068480595332347
+        }
+      ],
+      "error": null,
+      "batch": 17,
+      "batchSize": 8,
+      "batchMs": 28.18736799999988
+    },
+    {
+      "index": 1334,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.45109804319219754
+        },
+        {
+          "label": "negative",
+          "similarity": 0.4097368507354139
+        }
+      ],
+      "error": null,
+      "batch": 17,
+      "batchSize": 8,
+      "batchMs": 28.18736799999988
+    },
+    {
+      "index": 1335,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.269668282448941
+        },
+        {
+          "label": "negative",
+          "similarity": 0.2576407992536001
+        }
+      ],
+      "error": null,
+      "batch": 18,
+      "batchSize": 8,
+      "batchMs": 64.75014399999986
+    },
+    {
+      "index": 1342,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.2991087445592711
+        },
+        {
+          "label": "negative",
+          "similarity": 0.18766104954910426
+        }
+      ],
+      "error": null,
+      "batch": 18,
+      "batchSize": 8,
+      "batchMs": 64.75014399999986
+    },
+    {
+      "index": 1353,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.4035923048330765
+        },
+        {
+          "label": "negative",
+          "similarity": 0.34303994399164556
+        }
+      ],
+      "error": null,
+      "batch": 18,
+      "batchSize": 8,
+      "batchMs": 64.75014399999986
+    },
+    {
+      "index": 1355,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.1358412033632965
+        },
+        {
+          "label": "positive",
+          "similarity": 0.05078040076134943
+        }
+      ],
+      "error": null,
+      "batch": 18,
+      "batchSize": 8,
+      "batchMs": 64.75014399999986
+    },
+    {
+      "index": 1380,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.44433806601965176
+        },
+        {
+          "label": "negative",
+          "similarity": 0.3846384694727898
+        }
+      ],
+      "error": null,
+      "batch": 18,
+      "batchSize": 8,
+      "batchMs": 64.75014399999986
+    },
+    {
+      "index": 1383,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.49100796338421765
+        },
+        {
+          "label": "negative",
+          "similarity": 0.45864969959527024
+        }
+      ],
+      "error": null,
+      "batch": 18,
+      "batchSize": 8,
+      "batchMs": 64.75014399999986
+    },
+    {
+      "index": 1389,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.44017858517667435
+        },
+        {
+          "label": "negative",
+          "similarity": 0.4037321990588688
+        }
+      ],
+      "error": null,
+      "batch": 18,
+      "batchSize": 8,
+      "batchMs": 64.75014399999986
+    },
+    {
+      "index": 1395,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.4582810508024388
+        },
+        {
+          "label": "positive",
+          "similarity": 0.4019515533554224
+        }
+      ],
+      "error": null,
+      "batch": 18,
+      "batchSize": 8,
+      "batchMs": 64.75014399999986
+    },
+    {
+      "index": 1420,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5552235346104037
+        },
+        {
+          "label": "negative",
+          "similarity": 0.5118633671546716
+        }
+      ],
+      "error": null,
+      "batch": 19,
+      "batchSize": 8,
+      "batchMs": 32.82126200000016
+    },
+    {
+      "index": 1441,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5052914425246687
+        },
+        {
+          "label": "negative",
+          "similarity": 0.47378252742349086
+        }
+      ],
+      "error": null,
+      "batch": 19,
+      "batchSize": 8,
+      "batchMs": 32.82126200000016
+    },
+    {
+      "index": 1450,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.29807420810666885
+        },
+        {
+          "label": "positive",
+          "similarity": 0.1769383176468773
+        }
+      ],
+      "error": null,
+      "batch": 19,
+      "batchSize": 8,
+      "batchMs": 32.82126200000016
+    },
+    {
+      "index": 1456,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.3236732950707317
+        },
+        {
+          "label": "negative",
+          "similarity": 0.32113210528154046
+        }
+      ],
+      "error": null,
+      "batch": 19,
+      "batchSize": 8,
+      "batchMs": 32.82126200000016
+    },
+    {
+      "index": 1461,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3254367094499543
+        },
+        {
+          "label": "positive",
+          "similarity": 0.28423245617514736
+        }
+      ],
+      "error": null,
+      "batch": 19,
+      "batchSize": 8,
+      "batchMs": 32.82126200000016
+    },
+    {
+      "index": 1474,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.5435499183176633
+        },
+        {
+          "label": "positive",
+          "similarity": 0.5248718599275616
+        }
+      ],
+      "error": null,
+      "batch": 19,
+      "batchSize": 8,
+      "batchMs": 32.82126200000016
+    },
+    {
+      "index": 1477,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.3583059293150764
+        },
+        {
+          "label": "negative",
+          "similarity": 0.2591868013799058
+        }
+      ],
+      "error": null,
+      "batch": 19,
+      "batchSize": 8,
+      "batchMs": 32.82126200000016
+    },
+    {
+      "index": 1488,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.4682650607173906
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3902510653677715
+        }
+      ],
+      "error": null,
+      "batch": 19,
+      "batchSize": 8,
+      "batchMs": 32.82126200000016
+    },
+    {
+      "index": 1496,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.30925872550668226
+        },
+        {
+          "label": "positive",
+          "similarity": 0.24910389594359394
+        }
+      ],
+      "error": null,
+      "batch": 20,
+      "batchSize": 8,
+      "batchMs": 27.86181600000009
+    },
+    {
+      "index": 1497,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3741887161084579
+        },
+        {
+          "label": "positive",
+          "similarity": 0.2807641460435633
+        }
+      ],
+      "error": null,
+      "batch": 20,
+      "batchSize": 8,
+      "batchMs": 27.86181600000009
+    },
+    {
+      "index": 1509,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3697426035050655
+        },
+        {
+          "label": "positive",
+          "similarity": 0.2981998245528942
+        }
+      ],
+      "error": null,
+      "batch": 20,
+      "batchSize": 8,
+      "batchMs": 27.86181600000009
+    },
+    {
+      "index": 1510,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.4472923620606519
+        },
+        {
+          "label": "positive",
+          "similarity": 0.4006784646631365
+        }
+      ],
+      "error": null,
+      "batch": 20,
+      "batchSize": 8,
+      "batchMs": 27.86181600000009
+    },
+    {
+      "index": 1527,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.062400607272126055
+        },
+        {
+          "label": "positive",
+          "similarity": 0.027572442200654232
+        }
+      ],
+      "error": null,
+      "batch": 20,
+      "batchSize": 8,
+      "batchMs": 27.86181600000009
+    },
+    {
+      "index": 1530,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.17509324918936522
+        },
+        {
+          "label": "positive",
+          "similarity": 0.08603408405397973
+        }
+      ],
+      "error": null,
+      "batch": 20,
+      "batchSize": 8,
+      "batchMs": 27.86181600000009
+    },
+    {
+      "index": 1536,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.46453602969435914
+        },
+        {
+          "label": "negative",
+          "similarity": 0.38613008736833415
+        }
+      ],
+      "error": null,
+      "batch": 20,
+      "batchSize": 8,
+      "batchMs": 27.86181600000009
+    },
+    {
+      "index": 1538,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.23551171515066815
+        },
+        {
+          "label": "positive",
+          "similarity": 0.1712320488436092
+        }
+      ],
+      "error": null,
+      "batch": 20,
+      "batchSize": 8,
+      "batchMs": 27.86181600000009
+    },
+    {
+      "index": 1550,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5645135974977701
+        },
+        {
+          "label": "negative",
+          "similarity": 0.5363597355934889
+        }
+      ],
+      "error": null,
+      "batch": 21,
+      "batchSize": 8,
+      "batchMs": 30.255304000000024
+    },
+    {
+      "index": 1552,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5559637024938241
+        },
+        {
+          "label": "negative",
+          "similarity": 0.49392233958463433
+        }
+      ],
+      "error": null,
+      "batch": 21,
+      "batchSize": 8,
+      "batchMs": 30.255304000000024
+    },
+    {
+      "index": 1559,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.34838663559385075
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3028777461743516
+        }
+      ],
+      "error": null,
+      "batch": 21,
+      "batchSize": 8,
+      "batchMs": 30.255304000000024
+    },
+    {
+      "index": 1561,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.4883297817766429
+        },
+        {
+          "label": "negative",
+          "similarity": 0.40137171371867864
+        }
+      ],
+      "error": null,
+      "batch": 21,
+      "batchSize": 8,
+      "batchMs": 30.255304000000024
+    },
+    {
+      "index": 1562,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.3160477245076843
+        },
+        {
+          "label": "positive",
+          "similarity": 0.18902154541278898
+        }
+      ],
+      "error": null,
+      "batch": 21,
+      "batchSize": 8,
+      "batchMs": 30.255304000000024
+    },
+    {
+      "index": 1581,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5229424905558155
+        },
+        {
+          "label": "negative",
+          "similarity": 0.4588760038071748
+        }
+      ],
+      "error": null,
+      "batch": 21,
+      "batchSize": 8,
+      "batchMs": 30.255304000000024
+    },
+    {
+      "index": 1589,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.22182855276189326
+        },
+        {
+          "label": "positive",
+          "similarity": 0.20030483006009292
+        }
+      ],
+      "error": null,
+      "batch": 21,
+      "batchSize": 8,
+      "batchMs": 30.255304000000024
+    },
+    {
+      "index": 1598,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.3884300857690445
+        },
+        {
+          "label": "negative",
+          "similarity": 0.3844428974025986
+        }
+      ],
+      "error": null,
+      "batch": 21,
+      "batchSize": 8,
+      "batchMs": 30.255304000000024
+    },
+    {
+      "index": 1608,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.30427917986653824
+        },
+        {
+          "label": "negative",
+          "similarity": 0.1820058152534314
+        }
+      ],
+      "error": null,
+      "batch": 22,
+      "batchSize": 8,
+      "batchMs": 45.89826200000016
+    },
+    {
+      "index": 1627,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.1967391400075824
+        },
+        {
+          "label": "negative",
+          "similarity": 0.19413239616884514
+        }
+      ],
+      "error": null,
+      "batch": 22,
+      "batchSize": 8,
+      "batchMs": 45.89826200000016
+    },
+    {
+      "index": 1635,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.41158401872451267
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3535987714899177
+        }
+      ],
+      "error": null,
+      "batch": 22,
+      "batchSize": 8,
+      "batchMs": 45.89826200000016
+    },
+    {
+      "index": 1644,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.1866197488771128
+        },
+        {
+          "label": "positive",
+          "similarity": 0.07624630544262476
+        }
+      ],
+      "error": null,
+      "batch": 22,
+      "batchSize": 8,
+      "batchMs": 45.89826200000016
+    },
+    {
+      "index": 1648,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5256308754580169
+        },
+        {
+          "label": "negative",
+          "similarity": 0.4751949841903839
+        }
+      ],
+      "error": null,
+      "batch": 22,
+      "batchSize": 8,
+      "batchMs": 45.89826200000016
+    },
+    {
+      "index": 1659,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.479887318372415
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3928055312353494
+        }
+      ],
+      "error": null,
+      "batch": 22,
+      "batchSize": 8,
+      "batchMs": 45.89826200000016
+    },
+    {
+      "index": 1679,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5823941904993075
+        },
+        {
+          "label": "negative",
+          "similarity": 0.5747733129722374
+        }
+      ],
+      "error": null,
+      "batch": 22,
+      "batchSize": 8,
+      "batchMs": 45.89826200000016
+    },
+    {
+      "index": 1691,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.2988163904784313
+        },
+        {
+          "label": "negative",
+          "similarity": 0.27940946147078766
+        }
+      ],
+      "error": null,
+      "batch": 22,
+      "batchSize": 8,
+      "batchMs": 45.89826200000016
+    },
+    {
+      "index": 1697,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.25331316119895847
+        },
+        {
+          "label": "positive",
+          "similarity": 0.15025006595872464
+        }
+      ],
+      "error": null,
+      "batch": 23,
+      "batchSize": 8,
+      "batchMs": 48.47794899999985
+    },
+    {
+      "index": 1700,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.34247520635731804
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3332473120277291
+        }
+      ],
+      "error": null,
+      "batch": 23,
+      "batchSize": 8,
+      "batchMs": 48.47794899999985
+    },
+    {
+      "index": 1717,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.2281745400869351
+        },
+        {
+          "label": "positive",
+          "similarity": 0.1736625742726305
+        }
+      ],
+      "error": null,
+      "batch": 23,
+      "batchSize": 8,
+      "batchMs": 48.47794899999985
+    },
+    {
+      "index": 1727,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5439614994225636
+        },
+        {
+          "label": "negative",
+          "similarity": 0.45644010603213736
+        }
+      ],
+      "error": null,
+      "batch": 23,
+      "batchSize": 8,
+      "batchMs": 48.47794899999985
+    },
+    {
+      "index": 1735,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.20390407499069987
+        },
+        {
+          "label": "negative",
+          "similarity": 0.17458900063289493
+        }
+      ],
+      "error": null,
+      "batch": 23,
+      "batchSize": 8,
+      "batchMs": 48.47794899999985
+    },
+    {
+      "index": 1738,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.442784877880756
+        },
+        {
+          "label": "negative",
+          "similarity": 0.41621096524581425
+        }
+      ],
+      "error": null,
+      "batch": 23,
+      "batchSize": 8,
+      "batchMs": 48.47794899999985
+    },
+    {
+      "index": 1742,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.20304145462753093
+        },
+        {
+          "label": "positive",
+          "similarity": 0.19694520416798322
+        }
+      ],
+      "error": null,
+      "batch": 23,
+      "batchSize": 8,
+      "batchMs": 48.47794899999985
+    },
+    {
+      "index": 1743,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.3719831947636279
+        },
+        {
+          "label": "negative",
+          "similarity": 0.29631802585597344
+        }
+      ],
+      "error": null,
+      "batch": 23,
+      "batchSize": 8,
+      "batchMs": 48.47794899999985
+    },
+    {
+      "index": 1753,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.2877671966398085
+        },
+        {
+          "label": "positive",
+          "similarity": 0.23669003344379536
+        }
+      ],
+      "error": null,
+      "batch": 24,
+      "batchSize": 8,
+      "batchMs": 45.299950999999965
+    },
+    {
+      "index": 1759,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.17400555614145194
+        },
+        {
+          "label": "positive",
+          "similarity": 0.00110482022783617
+        }
+      ],
+      "error": null,
+      "batch": 24,
+      "batchSize": 8,
+      "batchMs": 45.299950999999965
+    },
+    {
+      "index": 1771,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.36289699668990266
+        },
+        {
+          "label": "negative",
+          "similarity": 0.3212058876688298
+        }
+      ],
+      "error": null,
+      "batch": 24,
+      "batchSize": 8,
+      "batchMs": 45.299950999999965
+    },
+    {
+      "index": 1783,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.5543998828969043
+        },
+        {
+          "label": "negative",
+          "similarity": 0.4888731917468345
+        }
+      ],
+      "error": null,
+      "batch": 24,
+      "batchSize": 8,
+      "batchMs": 45.299950999999965
+    },
+    {
+      "index": 1785,
+      "expected": "positive",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.4526882140776226
+        },
+        {
+          "label": "negative",
+          "similarity": 0.4142321762794335
+        }
+      ],
+      "error": null,
+      "batch": 24,
+      "batchSize": 8,
+      "batchMs": 45.299950999999965
+    },
+    {
+      "index": 1786,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "positive",
+          "similarity": 0.4569831713276376
+        },
+        {
+          "label": "negative",
+          "similarity": 0.44207916439327744
+        }
+      ],
+      "error": null,
+      "batch": 24,
+      "batchSize": 8,
+      "batchMs": 45.299950999999965
+    },
+    {
+      "index": 1808,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.37231082406083377
+        },
+        {
+          "label": "positive",
+          "similarity": 0.3667515235048829
+        }
+      ],
+      "error": null,
+      "batch": 24,
+      "batchSize": 8,
+      "batchMs": 45.299950999999965
+    },
+    {
+      "index": 1809,
+      "expected": "negative",
+      "result": [
+        {
+          "label": "negative",
+          "similarity": 0.25680895654262803
+        },
+        {
+          "label": "positive",
+          "similarity": 0.18602464552201428
+        }
+      ],
+      "error": null,
+      "batch": 24,
+      "batchSize": 8,
+      "batchMs": 45.299950999999965
+    }
+  ]
+}

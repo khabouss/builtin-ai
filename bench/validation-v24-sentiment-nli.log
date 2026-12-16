@@ -1,0 +1,20 @@
+{
+  domain: 'sentiment',
+  mode: 'nli',
+  model: 'Xenova/nli-deberta-v3-xsmall',
+  revision: '2a4f614a701367a02d51389039afc998faeda637',
+  modelBytes: 95904560,
+  threads: 2,
+  batchSize: 1,
+  node: 'v24.24.0',
+  platform: 'linux',
+  arch: 'x64',
+  modelWarmupMs: 3281.8288500000003,
+  prepareMs: 0,
+  maxSampledRss: 666337280,
+  correct: 174,
+  total: 200,
+  errors: 0,
+  meanMsPerExample: 32.71281579000006,
+  meanMsWithPreparation: 32.71281579000006
+}

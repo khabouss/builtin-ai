@@ -1,0 +1,8 @@
+Xenova/nli-deberta-v3-xsmall {
+  path: '/workspace/scratch/758bbf1fa28e/local-ai/.integration-cache/onnx/verified/Xenova/nli-deberta-v3-xsmall/2a4f614a701367a02d51389039afc998faeda637',
+  verified: true
+}
+Xenova/nli-deberta-v3-small {
+  path: '/workspace/scratch/758bbf1fa28e/local-ai/.integration-cache/onnx/verified/Xenova/nli-deberta-v3-small/6bc2a55c7c0f7e2bc68de60bb248e523e2612abb',
+  verified: true
+}

@@ -1,0 +1,439 @@
+{
+  "gguf": [
+    {
+      "model": "qwen2.5-0.5b",
+      "valid": true
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "valid": false
+    }
+  ],
+  "onnx": [
+    {
+      "model": "onnx-community/roberta-base-squad2-ONNX",
+      "revision": "6d1aeed784b6386659454d3be72de76fad8b73db",
+      "complete": true,
+      "files": [
+        {
+          "path": "config.json",
+          "bytes": 817,
+          "valid": true
+        },
+        {
+          "path": "merges.txt",
+          "bytes": 456318,
+          "valid": true
+        },
+        {
+          "path": "onnx/model_quantized.onnx",
+          "bytes": 125257626,
+          "valid": true
+        },
+        {
+          "path": "special_tokens_map.json",
+          "bytes": 957,
+          "valid": true
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 3558642,
+          "valid": true
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 1302,
+          "valid": true
+        },
+        {
+          "path": "vocab.json",
+          "bytes": 798293,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "model": "onnx-community/Florence-2-base-ft",
+      "revision": "e88a44eaf3791a35eae0c5a47b3dbcd36e67eb6f",
+      "complete": false,
+      "files": [
+        {
+          "path": "added_tokens.json",
+          "bytes": 22410,
+          "valid": false
+        },
+        {
+          "path": "config.json",
+          "bytes": 5432,
+          "valid": false
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 292,
+          "valid": false
+        },
+        {
+          "path": "merges.txt",
+          "bytes": 456318,
+          "valid": false
+        },
+        {
+          "path": "onnx/decoder_model_merged_q4.onnx",
+          "bytes": 64393474,
+          "valid": false
+        },
+        {
+          "path": "onnx/embed_tokens_q4.onnx",
+          "bytes": 157560063,
+          "valid": false
+        },
+        {
+          "path": "onnx/encoder_model_q4.onnx",
+          "bytes": 30058778,
+          "valid": false
+        },
+        {
+          "path": "onnx/vision_encoder_q4.onnx",
+          "bytes": 81236858,
+          "valid": false
+        },
+        {
+          "path": "preprocessor_config.json",
+          "bytes": 2673,
+          "valid": false
+        },
+        {
+          "path": "special_tokens_map.json",
+          "bytes": 146627,
+          "valid": false
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 2297961,
+          "valid": false
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 197658,
+          "valid": false
+        },
+        {
+          "path": "vocab.json",
+          "bytes": 1099884,
+          "valid": false
+        }
+      ]
+    },
+    {
+      "model": "Xenova/speecht5_hifigan",
+      "revision": "cf980c3610d7b7f20919960031066ef7905737bd",
+      "complete": false,
+      "files": [
+        {
+          "path": "config.json",
+          "bytes": 636,
+          "valid": false
+        },
+        {
+          "path": "onnx/model.onnx",
+          "bytes": 55432026,
+          "valid": false
+        }
+      ]
+    },
+    {
+      "model": "Xenova/whisper-tiny",
+      "revision": "5332fcc35e32a33b86612b9a57a89be7906102b1",
+      "complete": false,
+      "files": [
+        {
+          "path": "config.json",
+          "bytes": 2248,
+          "valid": false
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 3716,
+          "valid": false
+        },
+        {
+          "path": "onnx/decoder_model_merged_quantized.onnx",
+          "bytes": 30727765,
+          "valid": false
+        },
+        {
+          "path": "onnx/encoder_model_quantized.onnx",
+          "bytes": 10124910,
+          "valid": false
+        },
+        {
+          "path": "preprocessor_config.json",
+          "bytes": 339,
+          "valid": false
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 2480466,
+          "valid": false
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 282683,
+          "valid": false
+        }
+      ]
+    },
+    {
+      "model": "Xenova/speecht5_tts",
+      "revision": "1723781b8ce2d02f0400c8337be04ae8ee3d6d56",
+      "complete": false,
+      "files": [
+        {
+          "path": "config.json",
+          "bytes": 2129,
+          "valid": false
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 185,
+          "valid": false
+        },
+        {
+          "path": "onnx/decoder_model_merged.onnx",
+          "bytes": 244486683,
+          "valid": false
+        },
+        {
+          "path": "onnx/encoder_model.onnx",
+          "bytes": 342803468,
+          "valid": false
+        },
+        {
+          "path": "preprocessor_config.json",
+          "bytes": 458,
+          "valid": false
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 5269,
+          "valid": false
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 324,
+          "valid": false
+        }
+      ]
+    },
+    {
+      "model": "Xenova/distilbart-cnn-6-6",
+      "revision": "6b476295a3cf27d5b20e8c8b847a54ab8e5d0df9",
+      "complete": false,
+      "files": [
+        {
+          "path": "config.json",
+          "bytes": 1852,
+          "valid": false
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 363,
+          "valid": false
+        },
+        {
+          "path": "onnx/decoder_model_merged_quantized.onnx",
+          "bytes": 155102167,
+          "valid": false
+        },
+        {
+          "path": "onnx/encoder_model_quantized.onnx",
+          "bytes": 128819737,
+          "valid": false
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 2108614,
+          "valid": false
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 1335,
+          "valid": false
+        }
+      ]
+    },
+    {
+      "model": "Xenova/m2m100_418M",
+      "revision": "9c374f0b7aca709787cea97b047bfbbd1559d177",
+      "complete": false,
+      "files": [
+        {
+          "path": "config.json",
+          "bytes": 908,
+          "valid": false
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 233,
+          "valid": false
+        },
+        {
+          "path": "onnx/decoder_model_merged_quantized.onnx",
+          "bytes": 344128178,
+          "valid": false
+        },
+        {
+          "path": "onnx/encoder_model_quantized.onnx",
+          "bytes": 287856370,
+          "valid": false
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 7988527,
+          "valid": false
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 1813,
+          "valid": false
+        }
+      ]
+    },
+    {
+      "model": "Xenova/vit-gpt2-image-captioning",
+      "revision": "077550ae0729f9af280c9d885ea9b0380fc8e815",
+      "complete": false,
+      "files": [
+        {
+          "path": "config.json",
+          "bytes": 4888,
+          "valid": false
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 184,
+          "valid": false
+        },
+        {
+          "path": "onnx/decoder_model_merged_quantized.onnx",
+          "bytes": 158599996,
+          "valid": false
+        },
+        {
+          "path": "onnx/encoder_model_quantized.onnx",
+          "bytes": 87453213,
+          "valid": false
+        },
+        {
+          "path": "preprocessor_config.json",
+          "bytes": 378,
+          "valid": false
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 2107928,
+          "valid": false
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 456,
+          "valid": false
+        }
+      ]
+    },
+    {
+      "model": "Xenova/all-MiniLM-L6-v2",
+      "revision": "751bff37182d3f1213fa05d7196b954e230abad9",
+      "complete": true,
+      "files": [
+        {
+          "path": "config.json",
+          "bytes": 650,
+          "valid": true
+        },
+        {
+          "path": "onnx/model_quantized.onnx",
+          "bytes": 22972370,
+          "valid": true
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 711661,
+          "valid": true
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 366,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "model": "Xenova/opus-mt-en-fr",
+      "revision": "28726206f80896b90035bd99cccd5cc1e151f916",
+      "complete": false,
+      "files": [
+        {
+          "path": "config.json",
+          "bytes": 1411,
+          "valid": false
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 293,
+          "valid": false
+        },
+        {
+          "path": "onnx/decoder_model_merged_quantized.onnx",
+          "bytes": 57381512,
+          "valid": false
+        },
+        {
+          "path": "onnx/encoder_model_quantized.onnx",
+          "bytes": 50090398,
+          "valid": false
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 5637839,
+          "valid": false
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 280,
+          "valid": false
+        }
+      ]
+    },
+    {
+      "model": "Xenova/nli-deberta-v3-xsmall",
+      "revision": "2a4f614a701367a02d51389039afc998faeda637",
+      "complete": true,
+      "files": [
+        {
+          "path": "config.json",
+          "bytes": 1038,
+          "valid": true
+        },
+        {
+          "path": "onnx/model_quantized.onnx",
+          "bytes": 87246587,
+          "valid": true
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 8656551,
+          "valid": true
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 384,
+          "valid": true
+        }
+      ]
+    }
+  ],
+  "speaker": {
+    "valid": false
+  }
+}

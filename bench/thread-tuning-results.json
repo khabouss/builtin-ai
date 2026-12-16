@@ -1,0 +1,40 @@
+{
+  "note": "One process, model weights cached, small sequential embedding tasks; not a portable performance claim.",
+  "rows": [
+    {
+      "threads": "runtime-default",
+      "coldMs": 395,
+      "medianWarmMs": 3.199,
+      "p90WarmMs": 3.622,
+      "dimension": 384
+    },
+    {
+      "threads": 1,
+      "coldMs": 91,
+      "medianWarmMs": 1.733,
+      "p90WarmMs": 2.68,
+      "dimension": 384
+    },
+    {
+      "threads": 2,
+      "coldMs": 70,
+      "medianWarmMs": 1.806,
+      "p90WarmMs": 2.121,
+      "dimension": 384
+    },
+    {
+      "threads": 4,
+      "coldMs": 349,
+      "medianWarmMs": 2.723,
+      "p90WarmMs": 3.21,
+      "dimension": 384
+    },
+    {
+      "threads": 8,
+      "coldMs": 95,
+      "medianWarmMs": 2.545,
+      "p90WarmMs": 3.518,
+      "dimension": 384
+    }
+  ]
+}

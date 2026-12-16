@@ -1,0 +1,20 @@
+{
+  domain: 'sentiment',
+  mode: 'description',
+  model: 'Xenova/all-MiniLM-L6-v2',
+  revision: '751bff37182d3f1213fa05d7196b954e230abad9',
+  modelBytes: 23685047,
+  threads: 2,
+  batchSize: 8,
+  node: 'v24.24.0',
+  platform: 'linux',
+  arch: 'x64',
+  modelWarmupMs: 449.68967,
+  prepareMs: 8.356203999999934,
+  maxSampledRss: 189227008,
+  correct: 130,
+  total: 200,
+  errors: 0,
+  meanMsPerExample: 4.702667200000003,
+  meanMsWithPreparation: 4.744448220000002
+}

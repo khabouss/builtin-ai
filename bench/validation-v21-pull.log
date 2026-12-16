@@ -1,0 +1,8 @@
+Cached config.json
+Cached onnx/model_quantized.onnx
+Cached tokenizer.json
+Cached tokenizer_config.json
+{
+  path: '/workspace/scratch/758bbf1fa28e/local-ai/.integration-cache/onnx/verified/Xenova/nli-deberta-v3-small/6bc2a55c7c0f7e2bc68de60bb248e523e2612abb',
+  verified: true
+}

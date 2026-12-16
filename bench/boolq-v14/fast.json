@@ -1,0 +1,364 @@
+{
+  "profile": "fast",
+  "model": "qwen2.5-0.5b",
+  "weightBytes": 491400032,
+  "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "warmupMs": 1751.825712,
+  "peakRssBytes": 949202944,
+  "elapsedMs": 17775.528468,
+  "summary": {
+    "correct": 15,
+    "total": 24,
+    "invalid": 0,
+    "errors": 0,
+    "labels": {
+      "yes": {
+        "total": 15,
+        "correct": 10
+      },
+      "no": {
+        "total": 9,
+        "correct": 5
+      }
+    },
+    "meanMs": 666.8826703333333
+  },
+  "records": [
+    {
+      "index": 11,
+      "expected": "no",
+      "normalized": "no",
+      "response": "No.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 210,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 594.9232929999998
+    },
+    {
+      "index": 37,
+      "expected": "yes",
+      "normalized": "yes",
+      "response": "Yes.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 270,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 838.1599729999998
+    },
+    {
+      "index": 111,
+      "expected": "yes",
+      "normalized": "yes",
+      "response": "Yes.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 258,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 738.3205900000003
+    },
+    {
+      "index": 292,
+      "expected": "yes",
+      "normalized": "yes",
+      "response": "Yes.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 234,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 645.5069619999995
+    },
+    {
+      "index": 296,
+      "expected": "yes",
+      "normalized": "yes",
+      "response": "Yes.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 209,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 572.6790940000001
+    },
+    {
+      "index": 542,
+      "expected": "yes",
+      "normalized": "yes",
+      "response": "Yes.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 310,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 990.6326389999995
+    },
+    {
+      "index": 663,
+      "expected": "yes",
+      "normalized": "yes",
+      "response": "Yes.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 171,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 695.437347
+    },
+    {
+      "index": 705,
+      "expected": "no",
+      "normalized": "yes",
+      "response": "Yes.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 175,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": false,
+      "ms": 661.2544990000006
+    },
+    {
+      "index": 810,
+      "expected": "yes",
+      "normalized": "no",
+      "response": "No.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 209,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": false,
+      "ms": 606.7199069999988
+    },
+    {
+      "index": 949,
+      "expected": "yes",
+      "normalized": "yes",
+      "response": "Yes.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 213,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 732.4531500000012
+    },
+    {
+      "index": 1087,
+      "expected": "no",
+      "normalized": "no",
+      "response": "No.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 161,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 623.7562390000003
+    },
+    {
+      "index": 1125,
+      "expected": "no",
+      "normalized": "yes",
+      "response": "Yes.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 233,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": false,
+      "ms": 735.1673730000002
+    },
+    {
+      "index": 1254,
+      "expected": "yes",
+      "normalized": "yes",
+      "response": "Yes.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 240,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 810.5031680000011
+    },
+    {
+      "index": 1405,
+      "expected": "no",
+      "normalized": "no",
+      "response": "No.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 131,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 445.9544220000007
+    },
+    {
+      "index": 1564,
+      "expected": "yes",
+      "normalized": "no",
+      "response": "No.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 203,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": false,
+      "ms": 607.9279019999994
+    },
+    {
+      "index": 1853,
+      "expected": "no",
+      "normalized": "no",
+      "response": "No.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 164,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 480.3863220000003
+    },
+    {
+      "index": 1990,
+      "expected": "no",
+      "normalized": "yes",
+      "response": "Yes.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 193,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": false,
+      "ms": 515.9164010000004
+    },
+    {
+      "index": 1997,
+      "expected": "no",
+      "normalized": "no",
+      "response": "No",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 250,
+        "evaluatedOutputTokens": 2
+      },
+      "pass": true,
+      "ms": 666.40452
+    },
+    {
+      "index": 2122,
+      "expected": "yes",
+      "normalized": "no",
+      "response": "No.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 157,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": false,
+      "ms": 488.06792400000086
+    },
+    {
+      "index": 2367,
+      "expected": "no",
+      "normalized": "yes",
+      "response": "Yes.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 331,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": false,
+      "ms": 847.3585629999998
+    },
+    {
+      "index": 2489,
+      "expected": "yes",
+      "normalized": "yes",
+      "response": "Yes.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 227,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 607.6032809999997
+    },
+    {
+      "index": 2603,
+      "expected": "yes",
+      "normalized": "no",
+      "response": "No.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 182,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": false,
+      "ms": 651.445995
+    },
+    {
+      "index": 2666,
+      "expected": "yes",
+      "normalized": "yes",
+      "response": "Yes.",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 240,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 678.9815649999982
+    },
+    {
+      "index": 2766,
+      "expected": "yes",
+      "normalized": "no",
+      "response": "No",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 290,
+        "evaluatedOutputTokens": 2
+      },
+      "pass": false,
+      "ms": 769.6229590000003
+    }
+  ]
+}

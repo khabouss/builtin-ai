@@ -1,0 +1,22 @@
+(100, 1) median ratio 1.4522726442326943
+(100, 5) median ratio 0.6498950800013777
+(100, 100) median ratio 1.0808833160148985
+(1000, 1) median ratio 2.266260654024535
+(1000, 5) median ratio 2.2266231037805047
+(1000, 100) median ratio 2.067198269434229
+(5000, 1) median ratio 2.2359718122021928
+(5000, 5) median ratio 2.080669806200104
+(5000, 100) median ratio 2.0627720262555576
+(10000, 1) median ratio 2.2294017941521638
+(10000, 5) median ratio 2.1543471893489405
+(10000, 100) median ratio 2.252834795736465
+compact ('en-fr', 'en', 'fr') correct single/batch 54 56 top1 agree 94 top5 agree 26 ms 607.7409329999996 615.8132750000004
+compact ('en-fr', 'fr', 'en') correct single/batch 58 58 top1 agree 95 top5 agree 35 ms 670.1333009999998 1182.1359659999998
+compact ('ar-en', 'ar', 'en') correct single/batch 10 8 top1 agree 81 top5 agree 21 ms 693.6444290000018 1492.324826000001
+compact ('ar-en', 'en', 'ar') correct single/batch 9 9 top1 agree 81 top5 agree 15 ms 386.5289780000003 426.04293499999767
+compact total {'count': 398, 'singleCorrect': 131, 'batchCorrect': 131, 'top1Agree': 351, 'top5Agree': 97, 'singleMs': 2358.0476410000015, 'batchMs': 3716.317001999999}
+multilingual ('en-fr', 'en', 'fr') correct single/batch 93 92 top1 agree 99 top5 agree 62 ms 1557.7911099999974 1418.4102189999994
+multilingual ('en-fr', 'fr', 'en') correct single/batch 93 93 top1 agree 100 top5 agree 59 ms 2753.505547999999 1958.141260999997
+multilingual ('ar-en', 'ar', 'en') correct single/batch 82 81 top1 agree 98 top5 agree 48 ms 1072.2067510000088 1021.966336999998
+multilingual ('ar-en', 'en', 'ar') correct single/batch 86 86 top1 agree 99 top5 agree 45 ms 1124.9815709999966 1212.643172
+multilingual total {'count': 398, 'singleCorrect': 354, 'batchCorrect': 352, 'top1Agree': 396, 'top5Agree': 214, 'singleMs': 6508.484980000002, 'batchMs': 5611.1609889999945}

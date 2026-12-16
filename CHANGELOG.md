@@ -1,0 +1,30 @@
+# Changelog
+
+## 1.0.0
+
+First release on npm as `builtin-ai` (developed as the `local-ai` preview). Everything from 0.27.0 below, plus:
+- Renamed: package and CLI `builtin-ai`, class `BuiltinAI`, errors `BuiltinAIError` etc., error codes `BUILTIN_AI_*`, environment variables `BUILTIN_AI_*`, cache `~/.cache/builtin-ai`.
+
+## 0.27.0 (preview, unreleased)
+
+### Breaking
+- **Default model:** `performance: 'auto'` (the default) now uses Qwen 2.5 0.5B instead of 1.5B when RAM allows. Use `'quality'`, or `'balanced'` for the old RAM-based choice.
+- **Cache location:** the default cache moved from `~/.cache/local-ai` to a dedicated folder.
+- **Memory:** models stay loaded between calls (the chat model plus up to four ONNX models). Set `lowMemory: true` for the previous one-model-at-a-time behavior.
+- **Context:** a prompt plus `maxTokens` that does not fit `contextSize` throws `ContextOverflowError` instead of being silently truncated. An explicit `contextSize` above 131072 or above the model's trained context throws.
+- **Stricter input:** empty or non-string text, unknown OpenAI-style option names (`max_tokens`, `top_p`, …), URLs or missing files for `describe`/`transcribe`, unknown translation languages, specialized `translate` without `from`, and `chat()` with both a system message and `options.system` now throw `InvalidInputError` before any model work.
+- **QA:** the default `minAnswerMargin` is 1 (was 3); a quote that repeats in a chunk cites its first occurrence instead of abstaining.
+- **Server:** any `model` name is accepted and echoed back; requests during the startup model download may get `503` with `retry-after`.
+
+### Added
+- `prefetch()`, `lowMemory`, sampling options (`topP`, `seed`, `stop`, `frequencyPenalty`, `presencePenalty`, `json`), and `BuiltinAIError`/`InvalidInputError`/`ContextOverflowError`/`ModelNotCachedError` with stable codes.
+- Resumable downloads (HTTP Range), a 60 s inactivity timeout instead of a 30-minute whole-file deadline, a cross-process download lock, and cleanup of abandoned temporary files.
+- Server: background model prefetch, `response_format`, `stream_options.include_usage`, text-part message content, `stop`/`top_p`/`seed`/penalties, opt-in CORS (`allowedOrigins`, CLI `--allow-origin`), specific 400/503 errors and stderr logging.
+- CLI: `--version`, typo suggestions, missing-input guidance, `--low-memory`, `--json` for `verify`, a note when output hits `--max-tokens`.
+- `speak()` splits long text into sentence chunks (SpeechT5 previously dropped everything after ~600 characters).
+
+### Fixed
+- Mixing tasks (for example embed → generate) no longer reloads models on every switch (about 5× faster in the RAG loop).
+- The llama context is reused across calls instead of recreated per request.
+- `summarize('')` with the specialized model no longer invents text; `describe()` no longer downloads a model before failing on a bad path.
+- Transformers.js warnings no longer print in user applications.

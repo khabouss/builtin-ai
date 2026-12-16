@@ -1,0 +1,42 @@
+Xenova/vit-gpt2-image-captioning {
+  name: 'astronaut',
+  expected: 'astronaut or spacesuit',
+  caption: 'a man in a suit and hat is holding a large brown bear',
+  keywordMatch: false,
+  ms: 4605
+}
+Xenova/vit-gpt2-image-captioning {
+  name: 'coffee',
+  expected: 'coffee',
+  caption: 'a cup of coffee sitting on a table',
+  keywordMatch: true,
+  ms: 603
+}
+Xenova/vit-gpt2-image-captioning {
+  name: 'cat',
+  expected: 'cat',
+  caption: "a cat with a green and white stripe on it's face",
+  keywordMatch: true,
+  ms: 879
+}
+onnx-community/Florence-2-base-ft {
+  name: 'astronaut',
+  expected: 'astronaut or spacesuit',
+  caption: 'A woman in a space suit posing for a picture.',
+  keywordMatch: true,
+  ms: 5041
+}
+onnx-community/Florence-2-base-ft {
+  name: 'coffee',
+  expected: 'coffee',
+  caption: 'A cup of coffee and a spoon on a saucer.',
+  keywordMatch: true,
+  ms: 2538
+}
+onnx-community/Florence-2-base-ft {
+  name: 'cat',
+  expected: 'cat',
+  caption: "A close up of a cat's face with green eyes.",
+  keywordMatch: true,
+  ms: 2919
+}

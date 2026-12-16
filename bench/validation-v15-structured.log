@@ -1,0 +1,72 @@
+fast 7 true "{\n    \"answer\": 160\n}" 
+fast 16 false "{\n    \"answer\": 130\n}" 
+fast 109 false "{\n    \"answer\": 300\n}" 
+fast 271 false "{\n    \"answer\": 14\n}" 
+fast 315 false "{\n    \"answer\": 18\n}" 
+fast 395 false "{\n    \"answer\": 20\n}" 
+fast 435 false "{\n    \"answer\": 15\n}" 
+fast 471 false "{\n    \"answer\": 12\n}" 
+fast 498 false "{\n    \"answer\": 10\n}" 
+fast 501 false "{\n    \"answer\": 364\n}" 
+fast 549 false "{\n    \"answer\": 160\n}" 
+fast 722 false "{\n    \"answer\": 450\n}" 
+fast 764 false "{\n    \"answer\": 30\n}" 
+fast 782 false "{\n    \"answer\": 15\n}" 
+fast 847 false "{\n    \"answer\": 300\n}" 
+fast 902 false "{\n    \"answer\": 10\n}" 
+fast 1051 true "{\n    \"answer\": 15\n}" 
+fast 1055 false "{\n    \"answer\": 144\n}" 
+fast 1165 false "{\n    \"answer\": 120\n}" 
+fast 1210 false "{\n    \"answer\": 120\n}" 
+quality 7 false "{\n    \"answer\": 120\n}" 
+quality 16 true "{\n    \"answer\": 230\n}" 
+quality 109 false "{\n    \"answer\": 30\n}" 
+quality 271 false "{\n    \"answer\": 24\n}" 
+quality 315 false "{\n    \"answer\": 20\n}" 
+quality 395 false "{\n    \"answer\": 18\n}" 
+quality 435 false "{\n    \"answer\": 4\n}" 
+quality 471 false "{\n    \"answer\": 120\n}" 
+quality 498 false "{\n    \"answer\": 11\n}" 
+quality 501 false "{\n    \"answer\": 182\n}" 
+quality 549 false "{\n    \"answer\": 160\n}" 
+quality 722 false "{\n    \"answer\": 140\n}" 
+quality 764 false "{\n    \"answer\": 16\n}" 
+quality 782 false "{\n    \"answer\": 45\n}" 
+quality 847 false "{\n    \"answer\": 450\n}" 
+quality 902 true "{\n    \"answer\": 8\n}" 
+quality 1051 false "{\n    \"answer\": 12\n}" 
+quality 1055 false "{\n    \"answer\": 1584\n}" 
+quality 1165 false "{\n    \"answer\": 1440\n}" 
+quality 1210 false "{\n    \"answer\": 60\n}" 
+{
+  "summary": [
+    {
+      "model": "qwen2.5-0.5b",
+      "peakRssBytes": 997670912,
+      "correct": 2,
+      "total": 20,
+      "invalid": 0,
+      "wrongNumeric": 18,
+      "errors": 0,
+      "truncated": 0,
+      "meanMs": 626.6308492499999
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "peakRssBytes": 2150670336,
+      "correct": 2,
+      "total": 20,
+      "invalid": 0,
+      "wrongNumeric": 18,
+      "errors": 0,
+      "truncated": 0,
+      "meanMs": 1199.0322672
+    }
+  ],
+  "paired": {
+    "bothCorrect": 0,
+    "smallOnly": 2,
+    "mediumOnly": 2,
+    "bothWrong": 16
+  }
+}

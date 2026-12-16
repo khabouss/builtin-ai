@@ -1,0 +1,285 @@
+{
+  "profile": "quality",
+  "mode": "direct",
+  "model": "qwen2.5-1.5b",
+  "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "weightBytes": 1117320736,
+  "warmupMs": 2967.041985,
+  "elapsedMs": 11840.910928000001,
+  "peakRssBytes": 2121408512,
+  "summary": {
+    "total": 16,
+    "correct": 11,
+    "invalid": 1,
+    "errors": 0,
+    "meanMs": 553.9086607500002,
+    "groups": {
+      "expression": {
+        "total": 8,
+        "correct": 4
+      },
+      "word": {
+        "total": 8,
+        "correct": 7
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "e1",
+      "group": "expression",
+      "expected": "351",
+      "response": "351",
+      "expression": null,
+      "normalized": "351",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 44,
+        "evaluatedOutputTokens": 4
+      },
+      "pass": true,
+      "ms": 451.41828799999985
+    },
+    {
+      "id": "e2",
+      "group": "expression",
+      "expected": "141",
+      "response": "105",
+      "expression": null,
+      "normalized": "105",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 50,
+        "evaluatedOutputTokens": 4
+      },
+      "pass": false,
+      "ms": 453.0723799999996
+    },
+    {
+      "id": "e3",
+      "group": "expression",
+      "expected": "3/10",
+      "response": "0.3",
+      "expression": null,
+      "normalized": "3/10",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 46,
+        "evaluatedOutputTokens": 4
+      },
+      "pass": true,
+      "ms": 506.06670100000065
+    },
+    {
+      "id": "e4",
+      "group": "expression",
+      "expected": "10000000000000001",
+      "response": "10000000000000001",
+      "expression": null,
+      "normalized": "10000000000000001",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 57,
+        "evaluatedOutputTokens": 18
+      },
+      "pass": true,
+      "ms": 977.0224980000003
+    },
+    {
+      "id": "e5",
+      "group": "expression",
+      "expected": "1/2",
+      "response": "5/6",
+      "expression": null,
+      "normalized": "5/6",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 46,
+        "evaluatedOutputTokens": 4
+      },
+      "pass": false,
+      "ms": 464.8972790000007
+    },
+    {
+      "id": "e6",
+      "group": "expression",
+      "expected": "-50",
+      "response": "-50",
+      "expression": null,
+      "normalized": "-50",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 45,
+        "evaluatedOutputTokens": 4
+      },
+      "pass": true,
+      "ms": 483.26466900000014
+    },
+    {
+      "id": "e7",
+      "group": "expression",
+      "expected": "9",
+      "response": "13",
+      "expression": null,
+      "normalized": "13",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 47,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": false,
+      "ms": 446.1225179999992
+    },
+    {
+      "id": "e8",
+      "group": "expression",
+      "expected": "8",
+      "response": "14",
+      "expression": null,
+      "normalized": "14",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 50,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": false,
+      "ms": 565.5050440000005
+    },
+    {
+      "id": "w1",
+      "group": "word",
+      "expected": "91",
+      "response": "91",
+      "expression": null,
+      "normalized": "91",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 54,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 501.445651
+    },
+    {
+      "id": "w2",
+      "group": "word",
+      "expected": "50",
+      "response": "50",
+      "expression": null,
+      "normalized": "50",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 58,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 506.90742300000056
+    },
+    {
+      "id": "w3",
+      "group": "word",
+      "expected": "12",
+      "response": "12",
+      "expression": null,
+      "normalized": "12",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 60,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 498.2850579999995
+    },
+    {
+      "id": "w4",
+      "group": "word",
+      "expected": "91",
+      "response": "85 - 17 + 23 = 101",
+      "expression": null,
+      "normalized": null,
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 61,
+        "evaluatedOutputTokens": 16
+      },
+      "pass": false,
+      "ms": 892.7366270000002
+    },
+    {
+      "id": "w5",
+      "group": "word",
+      "expected": "19",
+      "response": "19",
+      "expression": null,
+      "normalized": "19",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 53,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 442.404939
+    },
+    {
+      "id": "w6",
+      "group": "word",
+      "expected": "180",
+      "response": "180",
+      "expression": null,
+      "normalized": "180",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 59,
+        "evaluatedOutputTokens": 4
+      },
+      "pass": true,
+      "ms": 565.4834890000002
+    },
+    {
+      "id": "w7",
+      "group": "word",
+      "expected": "68",
+      "response": "68",
+      "expression": null,
+      "normalized": "68",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 59,
+        "evaluatedOutputTokens": 3
+      },
+      "pass": true,
+      "ms": 505.3903650000011
+    },
+    {
+      "id": "w8",
+      "group": "word",
+      "expected": "9/2",
+      "response": "4.5",
+      "expression": null,
+      "normalized": "9/2",
+      "error": null,
+      "metadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 59,
+        "evaluatedOutputTokens": 4
+      },
+      "pass": true,
+      "ms": 602.5156430000006
+    }
+  ]
+}

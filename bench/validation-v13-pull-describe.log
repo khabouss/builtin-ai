@@ -1,0 +1,11 @@
+Cached config.json
+Cached generation_config.json
+Cached onnx/decoder_model_merged_quantized.onnx
+Cached onnx/encoder_model_quantized.onnx
+Cached preprocessor_config.json
+Cached tokenizer.json
+Cached tokenizer_config.json
+{
+  path: '/workspace/scratch/758bbf1fa28e/local-ai/.integration-cache/onnx/verified/Xenova/vit-gpt2-image-captioning/077550ae0729f9af280c9d885ea9b0380fc8e815',
+  verified: true
+}

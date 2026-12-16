@@ -1,0 +1,18 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "cacheDir": "/home/agent/.cache/local-ai",
+  "offline": false,
+  "runtimes": {
+    "llama": {
+      "package": "node-llama-cpp",
+      "installed": true
+    },
+    "onnx": {
+      "package": "@huggingface/transformers",
+      "installed": true
+    }
+  },
+  "note": "Module resolution only; run inference to verify native binaries and model availability."
+}

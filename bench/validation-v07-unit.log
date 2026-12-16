@@ -1,0 +1,45 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> local-ai@0.7.0 test
+> npm run build && node --test test/*.test.mjs
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> local-ai@0.7.0 build
+> tsc -p tsconfig.json
+
+✔ routes all specialized tasks and preserves SDK return shapes (8.139083ms)
+✔ structured extraction, explicit tool invocation, invalid schema result rejected (28.513882ms)
+✔ chat history, plugin registration and runtime switching (2.696209ms)
+✔ WAV encode/decode and resampling (0.879321ms)
+✔ loopback OpenAI subset: auth, embeddings, chat, SSE, unsupported requests (55.793839ms)
+✔ queue bounded, queued cancellation resolves before active job, FIFO and close drain (9.337803ms)
+✔ zero-wait queue can be reused immediately after success or failure (2.225442ms)
+✔ HTTP rejects unsafe host, browser origin, content type, bad JSON, oversized fixed/chunked body (47.111411ms)
+✔ HTTP returns overload promptly and deadline even for non-cooperative backend; recovers (169.28396ms)
+✔ HTTP forwards true finish reason and usage; stream reports length, close idempotent (9.061934ms)
+✔ HTTP disconnect aborts active request (5.330481ms)
+✔ active non-cooperative SDK backend discards results after cancellation (1.46473ms)
+✔ slow HTTP streaming client cannot accumulate unlimited pending writes (26.773978ms)
+✔ Florence-2 is explicit, pinned q4 only and not routed to unrelated tasks (0.577026ms)
+✔ CPU-oriented model selection (1.120943ms)
+✔ offline cache never downloads (8.114116ms)
+✔ SDK passes requests to the backend and streams chunks (3.734558ms)
+✔ concurrent requests are serialized; failure does not poison the queue (37.946177ms)
+✔ stream propagates backend failure (2.969979ms)
+✔ model download caches atomically and deduplicates (10.768142ms)
+✔ pinned model SHA-256 rejects altered downloads and cached files (14.830432ms)
+✔ verified store pins revision, deduplicates downloads and verifies both hash algorithms (21.154459ms)
+✔ corrupted downloads fail closed and leave no partial weights (4.785036ms)
+✔ offline legacy migration verifies old files before copying (8.550281ms)
+✔ oversized assets and path traversal are rejected (3.192985ms)
+✔ unknown models require explicit trust and invalid threads are rejected (1.106292ms)
+✔ translation routing promotes only measured language pairs (0.31292ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 451.876073

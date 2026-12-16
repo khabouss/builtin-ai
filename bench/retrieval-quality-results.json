@@ -1,0 +1,344 @@
+{
+  "model": "Xenova/all-MiniLM-L6-v2@751bff37182d3f1213fa05d7196b954e230abad9:q8:mean-normalized-v1",
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "threads": 2,
+  "documents": 32,
+  "queries": 32,
+  "indexMs": 347.99913,
+  "semantic": {
+    "top1": 28,
+    "top3": 32,
+    "mrr": 0.9375
+  },
+  "lexical": {
+    "top1": 12,
+    "top3": 16,
+    "mrr": 0.4777796852963705
+  },
+  "meanQueryMs": 1.9584208437499981,
+  "note": "Hand-written small English diagnostic, one relevant document per query; BM25 lexical baseline (k1=1.2, b=.75; English stopwords, no stemming); not a representative benchmark.",
+  "results": [
+    {
+      "query": "Where can I sleep overnight near the beach?",
+      "expected": "hotel",
+      "semanticRank": 1,
+      "lexicalRank": 12,
+      "semanticTop": "hotel",
+      "lexicalTop": "weather",
+      "score": 0.5836431346747722,
+      "ms": 3.9729240000000345
+    },
+    {
+      "query": "How do I travel by rail from downtown?",
+      "expected": "train",
+      "semanticRank": 2,
+      "lexicalRank": 29,
+      "semanticTop": "train-cancel",
+      "lexicalTop": "train-cancel",
+      "score": 0.4302195077788561,
+      "ms": 2.4387609999999995
+    },
+    {
+      "query": "Can I get my money back for an item I bought?",
+      "expected": "refund",
+      "semanticRank": 1,
+      "lexicalRank": 1,
+      "semanticTop": "refund",
+      "lexicalTop": "refund",
+      "score": 0.5304068760382169,
+      "ms": 2.4937229999999886
+    },
+    {
+      "query": "I forgot my login secret, how do I regain entry?",
+      "expected": "password",
+      "semanticRank": 1,
+      "lexicalRank": 1,
+      "semanticTop": "password",
+      "lexicalTop": "password",
+      "score": 0.698328626759827,
+      "ms": 2.8835980000000063
+    },
+    {
+      "query": "Should I bring an umbrella later today?",
+      "expected": "weather",
+      "semanticRank": 1,
+      "lexicalRank": 31,
+      "semanticTop": "weather",
+      "lexicalTop": "train-cancel",
+      "score": 0.33607851266636174,
+      "ms": 2.4392119999999977
+    },
+    {
+      "query": "Instructions for making a cocoa dessert",
+      "expected": "recipe",
+      "semanticRank": 1,
+      "lexicalRank": 1,
+      "semanticTop": "recipe",
+      "lexicalTop": "recipe",
+      "score": 0.6607284353925778,
+      "ms": 2.295786000000021
+    },
+    {
+      "query": "How can I arrange to see a doctor?",
+      "expected": "medical",
+      "semanticRank": 1,
+      "lexicalRank": 1,
+      "semanticTop": "medical",
+      "lexicalTop": "medical",
+      "score": 0.3489846439661478,
+      "ms": 2.4241890000000126
+    },
+    {
+      "query": "When do workers receive their pay?",
+      "expected": "salary",
+      "semanticRank": 1,
+      "lexicalRank": 24,
+      "semanticTop": "salary",
+      "lexicalTop": "conference",
+      "score": 0.5914570900481748,
+      "ms": 2.381514999999979
+    },
+    {
+      "query": "Where are uploaded files kept in the cloud?",
+      "expected": "storage",
+      "semanticRank": 1,
+      "lexicalRank": 27,
+      "semanticTop": "storage",
+      "lexicalTop": "book-buy",
+      "score": 0.4980822025227103,
+      "ms": 1.9088150000000041
+    },
+    {
+      "query": "How can I speed up relational queries?",
+      "expected": "database",
+      "semanticRank": 1,
+      "lexicalRank": 7,
+      "semanticTop": "database",
+      "lexicalTop": "book-buy",
+      "score": 0.6008271903509825,
+      "ms": 1.6909890000000019
+    },
+    {
+      "query": "Avoid computing the same response on every call",
+      "expected": "cache",
+      "semanticRank": 2,
+      "lexicalRank": 5,
+      "semanticTop": "cache-invalidate",
+      "lexicalTop": "medical",
+      "score": 0.2873839137314758,
+      "ms": 1.62741299999999
+    },
+    {
+      "query": "Protect my account with an additional login code",
+      "expected": "security",
+      "semanticRank": 2,
+      "lexicalRank": 2,
+      "semanticTop": "mfa-recovery",
+      "lexicalTop": "mfa-recovery",
+      "score": 0.417374227958349,
+      "ms": 1.5954449999999838
+    },
+    {
+      "query": "Lifting weights to become physically stronger",
+      "expected": "fitness",
+      "semanticRank": 1,
+      "lexicalRank": 11,
+      "semanticTop": "fitness",
+      "lexicalTop": "weather",
+      "score": 0.61483467723592,
+      "ms": 1.3989199999999755
+    },
+    {
+      "query": "Where can I borrow a novel?",
+      "expected": "library",
+      "semanticRank": 1,
+      "lexicalRank": 13,
+      "semanticTop": "library",
+      "lexicalTop": "book-buy",
+      "score": 0.4271844620571936,
+      "ms": 1.88450899999998
+    },
+    {
+      "query": "Who directs the instrumental performers?",
+      "expected": "music",
+      "semanticRank": 1,
+      "lexicalRank": 16,
+      "semanticTop": "music",
+      "lexicalTop": "book-buy",
+      "score": 0.5886068082475792,
+      "ms": 1.3212629999999876
+    },
+    {
+      "query": "When should I change lubricant in my automobile?",
+      "expected": "car",
+      "semanticRank": 1,
+      "lexicalRank": 4,
+      "semanticTop": "car",
+      "lexicalTop": "book-buy",
+      "score": 0.22447554065074846,
+      "ms": 1.624729000000002
+    },
+    {
+      "query": "Where can I leave my car for a few hours?",
+      "expected": "parking",
+      "semanticRank": 1,
+      "lexicalRank": 1,
+      "semanticTop": "parking",
+      "lexicalTop": "parking",
+      "score": 0.47740300550315434,
+      "ms": 1.6011640000000398
+    },
+    {
+      "query": "Turn English text into French",
+      "expected": "translation",
+      "semanticRank": 1,
+      "lexicalRank": 30,
+      "semanticTop": "translation",
+      "lexicalTop": "recipe",
+      "score": 0.47536905277270003,
+      "ms": 1.2442980000000148
+    },
+    {
+      "query": "How long are old personal records kept?",
+      "expected": "privacy",
+      "semanticRank": 1,
+      "lexicalRank": 2,
+      "semanticTop": "privacy",
+      "lexicalTop": "parking-ticket",
+      "score": 0.5102178447635015,
+      "ms": 1.4831159999999954
+    },
+    {
+      "query": "Where do I get my event badge?",
+      "expected": "conference",
+      "semanticRank": 1,
+      "lexicalRank": 1,
+      "semanticTop": "conference",
+      "lexicalTop": "conference",
+      "score": 0.4392408387584796,
+      "ms": 1.561665000000005
+    },
+    {
+      "query": "Will I be charged for calling off my stay?",
+      "expected": "hotel-cancel",
+      "semanticRank": 1,
+      "lexicalRank": 16,
+      "semanticTop": "hotel-cancel",
+      "lexicalTop": "parking",
+      "score": 0.3780153769331491,
+      "ms": 2.099171999999953
+    },
+    {
+      "query": "Can I move my railway journey to a different time?",
+      "expected": "train-cancel",
+      "semanticRank": 1,
+      "lexicalRank": 29,
+      "semanticTop": "train-cancel",
+      "lexicalTop": "security",
+      "score": 0.5086642221961315,
+      "ms": 1.8720299999999952
+    },
+    {
+      "query": "I lost the phone that generates my login codes",
+      "expected": "mfa-recovery",
+      "semanticRank": 1,
+      "lexicalRank": 15,
+      "semanticTop": "mfa-recovery",
+      "lexicalTop": "hotel-cancel",
+      "score": 0.44467216411829463,
+      "ms": 1.5980289999999968
+    },
+    {
+      "query": "How do I replace the electronic mail associated with my profile?",
+      "expected": "email-change",
+      "semanticRank": 1,
+      "lexicalRank": 2,
+      "semanticTop": "email-change",
+      "lexicalTop": "password",
+      "score": 0.5865643012104578,
+      "ms": 1.5523200000000088
+    },
+    {
+      "query": "Remove a particular uploaded image by its identifier",
+      "expected": "object-delete",
+      "semanticRank": 1,
+      "lexicalRank": 2,
+      "semanticTop": "object-delete",
+      "lexicalTop": "cache-invalidate",
+      "score": 0.3324623576674057,
+      "ms": 1.4475940000000378
+    },
+    {
+      "query": "Recover yesterday’s version of the SQL data",
+      "expected": "database-backup",
+      "semanticRank": 1,
+      "lexicalRank": 1,
+      "semanticTop": "database-backup",
+      "lexicalTop": "database-backup",
+      "score": 0.4625814245486467,
+      "ms": 1.9168080000000032
+    },
+    {
+      "query": "Stop serving stale responses after a record changes",
+      "expected": "cache-invalidate",
+      "semanticRank": 1,
+      "lexicalRank": 1,
+      "semanticTop": "cache-invalidate",
+      "lexicalTop": "cache-invalidate",
+      "score": 0.6736616851939691,
+      "ms": 1.351197999999954
+    },
+    {
+      "query": "Why is take-home pay lower than my gross wage?",
+      "expected": "salary-tax",
+      "semanticRank": 1,
+      "lexicalRank": 25,
+      "semanticTop": "salary-tax",
+      "lexicalTop": "conference",
+      "score": 0.3043327380095087,
+      "ms": 1.920362999999952
+    },
+    {
+      "query": "Where can I purchase a novel instead of borrowing?",
+      "expected": "book-buy",
+      "semanticRank": 1,
+      "lexicalRank": 1,
+      "semanticTop": "book-buy",
+      "lexicalTop": "book-buy",
+      "score": 0.5380660308577058,
+      "ms": 1.8147839999999746
+    },
+    {
+      "query": "What does the fine for leaving a vehicle in the wrong place contain?",
+      "expected": "parking-ticket",
+      "semanticRank": 2,
+      "lexicalRank": 1,
+      "semanticTop": "parking",
+      "lexicalTop": "parking-ticket",
+      "score": 0.5048093190165719,
+      "ms": 2.143047000000024
+    },
+    {
+      "query": "Are there warnings about dangerous gusts and thunderstorms?",
+      "expected": "weather-alert",
+      "semanticRank": 1,
+      "lexicalRank": 1,
+      "semanticTop": "weather-alert",
+      "lexicalTop": "weather-alert",
+      "score": 0.7991327749063712,
+      "ms": 2.5934730000000172
+    },
+    {
+      "query": "How do I submit my slides before giving a presentation?",
+      "expected": "conference-talk",
+      "semanticRank": 1,
+      "lexicalRank": 1,
+      "semanticTop": "conference-talk",
+      "lexicalTop": "conference-talk",
+      "score": 0.5716841372248979,
+      "ms": 2.0886150000000043
+    }
+  ]
+}

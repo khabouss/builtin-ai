@@ -1,0 +1,17 @@
+✔ real CPU embedding, normalized and cached (253.16243ms)
+✔ native JSON grammar and chat (2208.000316ms)
+✔ real zero-shot classification (1294.938595ms)
+﹣ optional multimodal real-model smoke tests (0.595844ms) # SKIP
+✔ real extractive QA cites exact source and abstains for missing information (1395.141517ms)
+✔ real cached MiniLM semantic retrieval, persistence and source provenance (313.997447ms)
+✔ real measured routing uses the verified small model within weight budget (3076.48145ms)
+﹣ real accuracy routing switches between generation and extraction models (0.628463ms) # SKIP
+﹣ real cached models through loopback HTTP API (0.696366ms) # SKIP
+ℹ tests 9
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 3
+ℹ todo 0
+ℹ duration_ms 9591.551531

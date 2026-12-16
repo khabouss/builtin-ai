@@ -1,0 +1,146 @@
+fast direct e1 false {"response":"27 * 13 = 351","expression":null,"normalized":null,"error":null}
+fast direct e2 false {"response":"78","expression":null,"normalized":"78","error":null}
+fast direct e3 true {"response":"0.3","expression":null,"normalized":"3/10","error":null}
+fast direct e4 false {"response":"10000000000000000","expression":null,"normalized":"10000000000000000","error":null}
+fast direct e5 false {"response":"2/6","expression":null,"normalized":"1/3","error":null}
+fast direct e6 true {"response":"-50","expression":null,"normalized":"-50","error":null}
+fast direct e7 false {"response":"14.0","expression":null,"normalized":"14","error":null}
+fast direct e8 false {"response":"12","expression":null,"normalized":"12","error":null}
+fast direct w1 true {"response":"91","expression":null,"normalized":"91","error":null}
+fast direct w2 true {"response":"50.00","expression":null,"normalized":"50","error":null}
+fast direct w3 true {"response":"12","expression":null,"normalized":"12","error":null}
+fast direct w4 false {"response":"65","expression":null,"normalized":"65","error":null}
+fast direct w5 false {"response":"29","expression":null,"normalized":"29","error":null}
+fast direct w6 true {"response":"180","expression":null,"normalized":"180","error":null}
+fast direct w7 false {"response":"72","expression":null,"normalized":"72","error":null}
+fast direct w8 false {"response":"4.25","expression":null,"normalized":"17/4","error":null}
+fast tool e1 true {"response":null,"expression":"27 * 13","normalized":"351","error":null}
+fast tool e2 false {"response":null,"expression":"17 + 8 * 6 - 9","normalized":"56","error":null}
+fast tool e3 true {"response":null,"expression":"0.1 + 0.2","normalized":"3/10","error":null}
+fast tool e4 true {"response":null,"expression":"9999999999999999 + 2","normalized":"10000000000000001","error":null}
+fast tool e5 true {"response":null,"expression":"1/3 + 1/6","normalized":"1/2","error":null}
+fast tool e6 true {"response":null,"expression":"-12.5 * 4","normalized":"-50","error":null}
+fast tool e7 true {"response":null,"expression":"126 / 9 - 5","normalized":"9","error":null}
+fast tool e8 true {"response":null,"expression":"18 - (9 - 4) * 2","normalized":"8","error":null}
+fast tool w1 false {"response":null,"expression":"7 * 13 = 91","normalized":null,"error":"Unsupported expression character"}
+fast tool w2 true {"response":null,"expression":"4 * 12.50","normalized":"50","error":null}
+fast tool w3 false {"response":null,"expression":"96 / 8 = 12","normalized":null,"error":"Unsupported expression character"}
+fast tool w4 true {"response":null,"expression":"85 - 17 + 23","normalized":"91","error":null}
+fast tool w5 true {"response":null,"expression":"1/4 * 76","normalized":"19","error":null}
+fast tool w6 true {"response":null,"expression":"72 * 2.5","normalized":"180","error":null}
+fast tool w7 false {"response":null,"expression":"80 * (1 - 0.15)}","normalized":null,"error":"Unsupported expression character"}
+fast tool w8 true {"response":null,"expression":"0.75 * 6","normalized":"9/2","error":null}
+quality direct e1 true {"response":"351","expression":null,"normalized":"351","error":null}
+quality direct e2 false {"response":"105","expression":null,"normalized":"105","error":null}
+quality direct e3 true {"response":"0.3","expression":null,"normalized":"3/10","error":null}
+quality direct e4 true {"response":"10000000000000001","expression":null,"normalized":"10000000000000001","error":null}
+quality direct e5 false {"response":"5/6","expression":null,"normalized":"5/6","error":null}
+quality direct e6 true {"response":"-50","expression":null,"normalized":"-50","error":null}
+quality direct e7 false {"response":"13","expression":null,"normalized":"13","error":null}
+quality direct e8 false {"response":"14","expression":null,"normalized":"14","error":null}
+quality direct w1 true {"response":"91","expression":null,"normalized":"91","error":null}
+quality direct w2 true {"response":"50","expression":null,"normalized":"50","error":null}
+quality direct w3 true {"response":"12","expression":null,"normalized":"12","error":null}
+quality direct w4 false {"response":"85 - 17 + 23 = 101","expression":null,"normalized":null,"error":null}
+quality direct w5 true {"response":"19","expression":null,"normalized":"19","error":null}
+quality direct w6 true {"response":"180","expression":null,"normalized":"180","error":null}
+quality direct w7 true {"response":"68","expression":null,"normalized":"68","error":null}
+quality direct w8 true {"response":"4.5","expression":null,"normalized":"9/2","error":null}
+quality tool e1 true {"response":null,"expression":"27 * 13","normalized":"351","error":null}
+quality tool e2 true {"response":null,"expression":"(17 + 8) * 6 - 9","normalized":"141","error":null}
+quality tool e3 true {"response":null,"expression":"0.1 + 0.2","normalized":"3/10","error":null}
+quality tool e4 true {"response":null,"expression":"9999999999999999 + 2","normalized":"10000000000000001","error":null}
+quality tool e5 true {"response":null,"expression":"1/3 + 1/6","normalized":"1/2","error":null}
+quality tool e6 true {"response":null,"expression":"-12.5 * 4","normalized":"-50","error":null}
+quality tool e7 true {"response":null,"expression":"126 / 9 - 5","normalized":"9","error":null}
+quality tool e8 true {"response":null,"expression":"18 - (9 - 4) * 2","normalized":"8","error":null}
+quality tool w1 true {"response":null,"expression":"7 * 13","normalized":"91","error":null}
+quality tool w2 true {"response":null,"expression":"12.50 * 4","normalized":"50","error":null}
+quality tool w3 true {"response":null,"expression":"96 / 8","normalized":"12","error":null}
+quality tool w4 true {"response":null,"expression":"85 - 17 + 23","normalized":"91","error":null}
+quality tool w5 true {"response":null,"expression":"0.25 * 76","normalized":"19","error":null}
+quality tool w6 true {"response":null,"expression":"72 * 2.5","normalized":"180","error":null}
+quality tool w7 true {"response":null,"expression":"80 * (1 - 0.15)","normalized":"68","error":null}
+quality tool w8 true {"response":null,"expression":"0.75 * 6","normalized":"9/2","error":null}
+[
+  {
+    "model": "qwen2.5-0.5b",
+    "mode": "direct",
+    "peakRssBytes": 977698816,
+    "total": 16,
+    "correct": 6,
+    "invalid": 1,
+    "errors": 0,
+    "meanMs": 269.5358021249998,
+    "groups": {
+      "expression": {
+        "total": 8,
+        "correct": 2
+      },
+      "word": {
+        "total": 8,
+        "correct": 4
+      }
+    }
+  },
+  {
+    "model": "qwen2.5-0.5b",
+    "mode": "tool",
+    "peakRssBytes": 1016434688,
+    "total": 16,
+    "correct": 12,
+    "invalid": 3,
+    "errors": 3,
+    "meanMs": 523.3249893750001,
+    "groups": {
+      "expression": {
+        "total": 8,
+        "correct": 7
+      },
+      "word": {
+        "total": 8,
+        "correct": 5
+      }
+    }
+  },
+  {
+    "model": "qwen2.5-1.5b",
+    "mode": "direct",
+    "peakRssBytes": 2121408512,
+    "total": 16,
+    "correct": 11,
+    "invalid": 1,
+    "errors": 0,
+    "meanMs": 553.9086607500002,
+    "groups": {
+      "expression": {
+        "total": 8,
+        "correct": 4
+      },
+      "word": {
+        "total": 8,
+        "correct": 7
+      }
+    }
+  },
+  {
+    "model": "qwen2.5-1.5b",
+    "mode": "tool",
+    "peakRssBytes": 2179366912,
+    "total": 16,
+    "correct": 16,
+    "invalid": 0,
+    "errors": 0,
+    "meanMs": 1199.03641,
+    "groups": {
+      "expression": {
+        "total": 8,
+        "correct": 8
+      },
+      "word": {
+        "total": 8,
+        "correct": 8
+      }
+    }
+  }
+]

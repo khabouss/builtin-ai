@@ -1,0 +1,4 @@
+All runtime TypeScript source files byte-identical to v0.16.0 baseline.
+local-ai 55128 32ed17c9be462595132c6a7b8d326c4140bf567addaae666c002d8d3dc3c8059 39 entries; all dist files match
+local-ai-text 54770 81a693030305bc2559d7e8a9b5732426fc0a5d02eb6780ea792598e894697338 39 entries; all dist files match
+local-ai-tasks 54750 cc19409f66c1ffedc0c747d9298afb449bea086b73c182504d4c7a997a80ff49 39 entries; all dist files match

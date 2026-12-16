@@ -1,0 +1,51 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> local-ai@0.8.0 test:packages
+> node scripts/test-packages.mjs
+
+{
+  profile: 'full',
+  name: 'local-ai',
+  version: '0.8.0',
+  dependencies: {
+    '@huggingface/transformers': '4.3.2',
+    ajv: '8.20.0',
+    'node-llama-cpp': '3.22.4'
+  },
+  installedBytes: 1230876379,
+  typescript: true,
+  answer: 'Paris',
+  embedding: 384,
+  runtimes: {
+    llama: { package: 'node-llama-cpp', installed: true },
+    onnx: { package: '@huggingface/transformers', installed: true }
+  }
+}
+{
+  profile: 'text',
+  name: 'local-ai-text',
+  version: '0.8.0',
+  dependencies: { ajv: '8.20.0', 'node-llama-cpp': '3.22.4' },
+  installedBytes: 743421750,
+  typescript: true,
+  answer: 'Paris',
+  embedding: null,
+  runtimes: {
+    llama: { package: 'node-llama-cpp', installed: true },
+    onnx: { package: '@huggingface/transformers', installed: false }
+  }
+}
+{
+  profile: 'tasks',
+  name: 'local-ai-tasks',
+  version: '0.8.0',
+  dependencies: { '@huggingface/transformers': '4.3.2', ajv: '8.20.0' },
+  installedBytes: 489743423,
+  typescript: true,
+  answer: null,
+  embedding: 384,
+  runtimes: {
+    llama: { package: 'node-llama-cpp', installed: false },
+    onnx: { package: '@huggingface/transformers', installed: true }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "mode": "multilingual",
+  "embeddingId": "Xenova/paraphrase-multilingual-MiniLM-L12-v2@2c4055b12046f11709e9df2c122e59ffbdc2f900:q8:mean-normalized-v1",
+  "node": "v24.24.0",
+  "arch": "x64",
+  "platform": "linux",
+  "threads": 2,
+  "batchSize": 8,
+  "reports": [
+    {
+      "config": "en-fr",
+      "queryLang": "en",
+      "targetLang": "fr",
+      "count": 100,
+      "singleCorrect": 93,
+      "batchCorrect": 92,
+      "top1Agree": 99,
+      "top5Agree": 62,
+      "maxCommonScoreDiff": 0.03126740884381862,
+      "singleMs": 1557.7911099999974,
+      "batchMs": 1418.4102189999994
+    },
+    {
+      "config": "en-fr",
+      "queryLang": "fr",
+      "targetLang": "en",
+      "count": 100,
+      "singleCorrect": 93,
+      "batchCorrect": 93,
+      "top1Agree": 100,
+      "top5Agree": 59,
+      "maxCommonScoreDiff": 0.042064832627939364,
+      "singleMs": 2753.505547999999,
+      "batchMs": 1958.141260999997
+    },
+    {
+      "config": "ar-en",
+      "queryLang": "ar",
+      "targetLang": "en",
+      "count": 99,
+      "singleCorrect": 82,
+      "batchCorrect": 81,
+      "top1Agree": 98,
+      "top5Agree": 48,
+      "maxCommonScoreDiff": 0.07050646717343645,
+      "singleMs": 1072.2067510000088,
+      "batchMs": 1021.966336999998
+    },
+    {
+      "config": "ar-en",
+      "queryLang": "en",
+      "targetLang": "ar",
+      "count": 99,
+      "singleCorrect": 86,
+      "batchCorrect": 86,
+      "top1Agree": 99,
+      "top5Agree": 45,
+      "maxCommonScoreDiff": 0.05514929923837619,
+      "singleMs": 1124.9815709999966,
+      "batchMs": 1212.643172
+    }
+  ]
+}

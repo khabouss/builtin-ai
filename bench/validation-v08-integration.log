@@ -1,0 +1,14 @@
+✔ real CPU embedding, normalized and cached (1516.814096ms)
+✔ native JSON grammar and chat (48159.541184ms)
+✔ real zero-shot classification (5652.972548ms)
+WARNING: `MarianTokenizer` is not yet supported by Hugging Face's "fast" tokenizers library. Therefore, you may experience slightly inaccurate results.
+✔ optional multimodal real-model smoke tests (26738.469042ms)
+✔ real cached models through loopback HTTP API (20444.260068ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 83760.109639

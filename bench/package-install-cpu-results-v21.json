@@ -1,0 +1,184 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "installMode": "cpu",
+  "note": "Independent npm install from each tarball with --ignore-scripts; CPU mode additionally omits optional dependencies and explicitly installs pinned native CPU/image packages. Installed bytes sum directory and regular file stat sizes, excluding symlinks; model weights external. JS offline guard during inference, not installation. TypeScript strict with skipLibCheck on llama.cpp editions only.",
+  "reports": [
+    {
+      "profile": "full",
+      "name": "local-ai",
+      "version": "0.21.0",
+      "dependencies": {
+        "@huggingface/transformers": "4.3.2",
+        "ajv": "8.20.0",
+        "node-llama-cpp": "3.22.4"
+      },
+      "installMode": "cpu",
+      "directNative": [
+        "@node-llama-cpp/linux-x64@3.22.4",
+        "sharp@0.35.6",
+        "@img/sharp-linux-x64@0.35.6",
+        "@img/sharp-libvips-linux-x64@1.3.5"
+      ],
+      "nativeLlamaBytes": {
+        "linux-x64": 34656297
+      },
+      "runtimeVersions": {
+        "node-llama-cpp": "3.22.4",
+        "@huggingface/transformers": "4.3.2",
+        "onnxruntime-node": "1.30.0",
+        "sharp": "0.35.6",
+        "ajv": "8.20.0"
+      },
+      "installedBytes": 575628316,
+      "typescript": true,
+      "classification": "sports",
+      "largerClassification": "sports",
+      "generationMetadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 85,
+        "evaluatedOutputTokens": 2,
+        "idealThreads": 1,
+        "currentThreads": 1
+      },
+      "answer": "Paris",
+      "embedding": 384,
+      "retrieval": "bank",
+      "qa": null,
+      "routing": "qwen2.5-0.5b",
+      "vision": null,
+      "extracted": {
+        "count": 3
+      },
+      "calculator": {
+        "exact": "3/10",
+        "numerator": "3",
+        "denominator": "10"
+      },
+      "toolCalculation": "351",
+      "constrainedCalculation": "351",
+      "runtimes": {
+        "llama": {
+          "package": "node-llama-cpp",
+          "installed": true
+        },
+        "onnx": {
+          "package": "@huggingface/transformers",
+          "installed": true
+        }
+      },
+      "calculatorCli": "-10"
+    },
+    {
+      "profile": "text",
+      "name": "local-ai-text",
+      "version": "0.21.0",
+      "dependencies": {
+        "ajv": "8.20.0",
+        "node-llama-cpp": "3.22.4"
+      },
+      "installMode": "cpu",
+      "directNative": [
+        "@node-llama-cpp/linux-x64@3.22.4"
+      ],
+      "nativeLlamaBytes": {
+        "linux-x64": 34656297
+      },
+      "runtimeVersions": {
+        "node-llama-cpp": "3.22.4",
+        "ajv": "8.20.0"
+      },
+      "installedBytes": 88170502,
+      "typescript": true,
+      "classification": null,
+      "largerClassification": null,
+      "generationMetadata": {
+        "finishReason": "stop",
+        "evaluatedInputTokens": 85,
+        "evaluatedOutputTokens": 2,
+        "idealThreads": 1,
+        "currentThreads": 1
+      },
+      "answer": "Paris",
+      "embedding": null,
+      "retrieval": null,
+      "qa": null,
+      "routing": "qwen2.5-0.5b",
+      "vision": null,
+      "extracted": {
+        "count": 3
+      },
+      "calculator": {
+        "exact": "3/10",
+        "numerator": "3",
+        "denominator": "10"
+      },
+      "toolCalculation": "351",
+      "constrainedCalculation": "351",
+      "runtimes": {
+        "llama": {
+          "package": "node-llama-cpp",
+          "installed": true
+        },
+        "onnx": {
+          "package": "@huggingface/transformers",
+          "installed": false
+        }
+      },
+      "calculatorCli": "-10"
+    },
+    {
+      "profile": "tasks",
+      "name": "local-ai-tasks",
+      "version": "0.21.0",
+      "dependencies": {
+        "@huggingface/transformers": "4.3.2",
+        "ajv": "8.20.0"
+      },
+      "installMode": "cpu",
+      "directNative": [
+        "sharp@0.35.6",
+        "@img/sharp-linux-x64@0.35.6",
+        "@img/sharp-libvips-linux-x64@1.3.5"
+      ],
+      "nativeLlamaBytes": {},
+      "runtimeVersions": {
+        "@huggingface/transformers": "4.3.2",
+        "onnxruntime-node": "1.30.0",
+        "sharp": "0.35.6",
+        "ajv": "8.20.0"
+      },
+      "installedBytes": 489824420,
+      "typescript": true,
+      "classification": "sports",
+      "largerClassification": "sports",
+      "generationMetadata": null,
+      "answer": null,
+      "embedding": 384,
+      "retrieval": "bank",
+      "qa": null,
+      "routing": null,
+      "vision": null,
+      "extracted": null,
+      "calculator": {
+        "exact": "3/10",
+        "numerator": "3",
+        "denominator": "10"
+      },
+      "toolCalculation": null,
+      "constrainedCalculation": null,
+      "runtimes": {
+        "llama": {
+          "package": "node-llama-cpp",
+          "installed": false
+        },
+        "onnx": {
+          "package": "@huggingface/transformers",
+          "installed": true
+        }
+      },
+      "calculatorCli": "-10"
+    }
+  ]
+}

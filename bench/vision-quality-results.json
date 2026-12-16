@@ -1,0 +1,66 @@
+{
+  "threads": 4,
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "source": "scikit-image 0.26.0 data.astronaut(), data.coffee(), data.chelsea()",
+  "note": "Keyword check only; false extra details are not detected by the metric. First latency includes loading. Not a representative benchmark.",
+  "models": [
+    {
+      "model": "Xenova/vit-gpt2-image-captioning",
+      "dtype": "q8",
+      "matches": 2,
+      "results": [
+        {
+          "name": "astronaut",
+          "expected": "astronaut or spacesuit",
+          "caption": "a man in a suit and hat is holding a large brown bear",
+          "keywordMatch": false,
+          "ms": 4605
+        },
+        {
+          "name": "coffee",
+          "expected": "coffee",
+          "caption": "a cup of coffee sitting on a table",
+          "keywordMatch": true,
+          "ms": 603
+        },
+        {
+          "name": "cat",
+          "expected": "cat",
+          "caption": "a cat with a green and white stripe on it's face",
+          "keywordMatch": true,
+          "ms": 879
+        }
+      ]
+    },
+    {
+      "model": "onnx-community/Florence-2-base-ft",
+      "dtype": "q4",
+      "matches": 3,
+      "results": [
+        {
+          "name": "astronaut",
+          "expected": "astronaut or spacesuit",
+          "caption": "A woman in a space suit posing for a picture.",
+          "keywordMatch": true,
+          "ms": 5041
+        },
+        {
+          "name": "coffee",
+          "expected": "coffee",
+          "caption": "A cup of coffee and a spoon on a saucer.",
+          "keywordMatch": true,
+          "ms": 2538
+        },
+        {
+          "name": "cat",
+          "expected": "cat",
+          "caption": "A close up of a cat's face with green eyes.",
+          "keywordMatch": true,
+          "ms": 2919
+        }
+      ]
+    }
+  ]
+}

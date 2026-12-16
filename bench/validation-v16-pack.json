@@ -1,0 +1,211 @@
+[
+  {
+    "id": "local-ai@0.16.0",
+    "name": "local-ai",
+    "version": "0.16.0",
+    "size": 54610,
+    "unpackedSize": 192692,
+    "shasum": "5819b7d82937b157cafb6dbf349fd7d56274a8ff",
+    "integrity": "sha512-9/vN3nnGMEmMRpK467TgK32NcjhUdA5DhzJxHq1q2rGF7DsynW0Z+fR2/62992/1YoMyBasbzND3GF5ZBM41TQ==",
+    "filename": "local-ai-0.16.0.tgz",
+    "files": [
+      {
+        "path": "LICENSE",
+        "size": 1070,
+        "mode": 420
+      },
+      {
+        "path": "README.md",
+        "size": 36793,
+        "mode": 420
+      },
+      {
+        "path": "dist/backend.d.ts",
+        "size": 1206,
+        "mode": 420
+      },
+      {
+        "path": "dist/backend.js",
+        "size": 2362,
+        "mode": 420
+      },
+      {
+        "path": "dist/calculator.d.ts",
+        "size": 1437,
+        "mode": 420
+      },
+      {
+        "path": "dist/calculator.js",
+        "size": 5249,
+        "mode": 420
+      },
+      {
+        "path": "dist/cli.d.ts",
+        "size": 31,
+        "mode": 420
+      },
+      {
+        "path": "dist/cli.js",
+        "size": 13099,
+        "mode": 420
+      },
+      {
+        "path": "dist/index.d.ts",
+        "size": 6224,
+        "mode": 420
+      },
+      {
+        "path": "dist/index.js",
+        "size": 20796,
+        "mode": 420
+      },
+      {
+        "path": "dist/manifests.d.ts",
+        "size": 270,
+        "mode": 420
+      },
+      {
+        "path": "dist/manifests.js",
+        "size": 17037,
+        "mode": 420
+      },
+      {
+        "path": "dist/models.d.ts",
+        "size": 2151,
+        "mode": 420
+      },
+      {
+        "path": "dist/models.js",
+        "size": 7141,
+        "mode": 420
+      },
+      {
+        "path": "dist/qa.d.ts",
+        "size": 1657,
+        "mode": 420
+      },
+      {
+        "path": "dist/qa.js",
+        "size": 3008,
+        "mode": 420
+      },
+      {
+        "path": "dist/queue.d.ts",
+        "size": 546,
+        "mode": 420
+      },
+      {
+        "path": "dist/queue.js",
+        "size": 2408,
+        "mode": 420
+      },
+      {
+        "path": "dist/routing-evidence.d.ts",
+        "size": 195,
+        "mode": 420
+      },
+      {
+        "path": "dist/routing-evidence.js",
+        "size": 828,
+        "mode": 420
+      },
+      {
+        "path": "dist/routing.d.ts",
+        "size": 1027,
+        "mode": 420
+      },
+      {
+        "path": "dist/routing.js",
+        "size": 1814,
+        "mode": 420
+      },
+      {
+        "path": "dist/runtime.d.ts",
+        "size": 675,
+        "mode": 420
+      },
+      {
+        "path": "dist/runtime.js",
+        "size": 1131,
+        "mode": 420
+      },
+      {
+        "path": "dist/semantic.d.ts",
+        "size": 2383,
+        "mode": 420
+      },
+      {
+        "path": "dist/semantic.js",
+        "size": 14221,
+        "mode": 420
+      },
+      {
+        "path": "dist/server.d.ts",
+        "size": 668,
+        "mode": 420
+      },
+      {
+        "path": "dist/server.js",
+        "size": 12259,
+        "mode": 420
+      },
+      {
+        "path": "dist/shared-work.d.ts",
+        "size": 170,
+        "mode": 420
+      },
+      {
+        "path": "dist/shared-work.js",
+        "size": 1727,
+        "mode": 420
+      },
+      {
+        "path": "dist/structured.d.ts",
+        "size": 578,
+        "mode": 420
+      },
+      {
+        "path": "dist/structured.js",
+        "size": 588,
+        "mode": 420
+      },
+      {
+        "path": "dist/task-profile.d.ts",
+        "size": 2736,
+        "mode": 420
+      },
+      {
+        "path": "dist/task-profile.js",
+        "size": 2195,
+        "mode": 420
+      },
+      {
+        "path": "dist/tasks.d.ts",
+        "size": 2085,
+        "mode": 420
+      },
+      {
+        "path": "dist/tasks.js",
+        "size": 13096,
+        "mode": 420
+      },
+      {
+        "path": "dist/verified.d.ts",
+        "size": 1435,
+        "mode": 420
+      },
+      {
+        "path": "dist/verified.js",
+        "size": 7974,
+        "mode": 420
+      },
+      {
+        "path": "package.json",
+        "size": 2422,
+        "mode": 420
+      }
+    ],
+    "entryCount": 39,
+    "bundled": []
+  }
+]

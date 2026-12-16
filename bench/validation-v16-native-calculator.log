@@ -1,0 +1,1 @@
+{"parent":"net:[4026532459]","child":"net:[4026532349]","interfaces":["lo"],"denied":"ENETUNREACH","result":{"exact":"10000000000000001","numerator":"10000000000000001","denominator":"1"},"emptyCache":true}

@@ -1,0 +1,169 @@
+{
+  "note": "Small hand-written diagnostic, actual SDK single-text calls and verified local weights, 4 ONNX threads; score is character n-gram F beta=2 (whitespace/punctuation normalization and best reference). Not a representative quality benchmark.",
+  "results": [
+    {
+      "model": "Xenova/m2m100_418M",
+      "elapsedMs": 13285,
+      "meanChrF": 0.7871661934286804,
+      "examples": [
+        {
+          "input": "Hello, how are you?",
+          "references": [
+            "Bonjour, comment allez-vous ?",
+            "Salut, comment vas-tu ?"
+          ],
+          "output": "Bonjour, comment est-ce que vous?",
+          "ms": 7913,
+          "score": 0.6473205338722581
+        },
+        {
+          "input": "The hotel is near the train station.",
+          "references": [
+            "L’hôtel est près de la gare.",
+            "L’hôtel est proche de la gare."
+          ],
+          "output": "L'hôtel est situé à proximité de la gare.",
+          "ms": 949,
+          "score": 0.7046636931158318
+        },
+        {
+          "input": "Your reservation is confirmed.",
+          "references": [
+            "Votre réservation est confirmée."
+          ],
+          "output": "Votre réservation est confirmée.",
+          "ms": 612,
+          "score": 1
+        },
+        {
+          "input": "Please enter your email address.",
+          "references": [
+            "Veuillez saisir votre adresse e-mail.",
+            "Veuillez entrer votre adresse électronique."
+          ],
+          "output": "Veuillez entrer votre adresse e-mail.",
+          "ms": 819,
+          "score": 0.7796128013039779
+        },
+        {
+          "input": "I do not understand the question.",
+          "references": [
+            "Je ne comprends pas la question."
+          ],
+          "output": "Je ne comprends pas la question.",
+          "ms": 572,
+          "score": 1
+        },
+        {
+          "input": "The train leaves at eight tomorrow morning.",
+          "references": [
+            "Le train part demain matin à huit heures."
+          ],
+          "output": "Le train part à 8h demain matin.",
+          "ms": 702,
+          "score": 0.6266238579129692
+        },
+        {
+          "input": "Cancel the order without charging the customer.",
+          "references": [
+            "Annulez la commande sans facturer le client."
+          ],
+          "output": "Annuler la commande sans faire payer le client.",
+          "ms": 753,
+          "score": 0.7520619683063937
+        },
+        {
+          "input": "The room has two beds and a private bathroom.",
+          "references": [
+            "La chambre dispose de deux lits et d’une salle de bain privée."
+          ],
+          "output": "La chambre dispose de deux lits et d'un bain privé.",
+          "ms": 963,
+          "score": 0.7870466929180115
+        }
+      ]
+    },
+    {
+      "model": "Xenova/opus-mt-en-fr",
+      "elapsedMs": 2319,
+      "meanChrF": 0.9332991681656191,
+      "examples": [
+        {
+          "input": "Hello, how are you?",
+          "references": [
+            "Bonjour, comment allez-vous ?",
+            "Salut, comment vas-tu ?"
+          ],
+          "output": "Bonjour, comment allez-vous?",
+          "ms": 723,
+          "score": 1
+        },
+        {
+          "input": "The hotel is near the train station.",
+          "references": [
+            "L’hôtel est près de la gare.",
+            "L’hôtel est proche de la gare."
+          ],
+          "output": "L'hôtel est proche de la gare.",
+          "ms": 138,
+          "score": 1
+        },
+        {
+          "input": "Your reservation is confirmed.",
+          "references": [
+            "Votre réservation est confirmée."
+          ],
+          "output": "Votre réservation est confirmée.",
+          "ms": 96,
+          "score": 1
+        },
+        {
+          "input": "Please enter your email address.",
+          "references": [
+            "Veuillez saisir votre adresse e-mail.",
+            "Veuillez entrer votre adresse électronique."
+          ],
+          "output": "Veuillez saisir votre adresse e-mail.",
+          "ms": 131,
+          "score": 1
+        },
+        {
+          "input": "I do not understand the question.",
+          "references": [
+            "Je ne comprends pas la question."
+          ],
+          "output": "Je ne comprends pas la question.",
+          "ms": 191,
+          "score": 1
+        },
+        {
+          "input": "The train leaves at eight tomorrow morning.",
+          "references": [
+            "Le train part demain matin à huit heures."
+          ],
+          "output": "Le train part demain matin à 8 heures.",
+          "ms": 283,
+          "score": 0.8419722706187555
+        },
+        {
+          "input": "Cancel the order without charging the customer.",
+          "references": [
+            "Annulez la commande sans facturer le client."
+          ],
+          "output": "Annuler la commande sans charger le client.",
+          "ms": 206,
+          "score": 0.72178114155919
+        },
+        {
+          "input": "The room has two beds and a private bathroom.",
+          "references": [
+            "La chambre dispose de deux lits et d’une salle de bain privée."
+          ],
+          "output": "La chambre dispose de deux lits et d'une salle de bains privative.",
+          "ms": 549,
+          "score": 0.9026399331470074
+        }
+      ]
+    }
+  ]
+}

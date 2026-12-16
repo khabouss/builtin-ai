@@ -1,0 +1,56 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "note": "Same-run measured npm node_modules footprint, excludes weights and npm cache. No claim of RAM savings or cross-platform applicability.",
+  "profiles": [
+    {
+      "profile": "full",
+      "version": "0.13.0",
+      "standardBytes": 1230930443,
+      "cpuBytes": 575600101,
+      "savedBytes": 655330342,
+      "reductionPercent": 53.238616830601856,
+      "standardLlamaPackages": {
+        "linux-arm64": 21064030,
+        "linux-armv7l": 14009256,
+        "linux-x64": 34656297,
+        "linux-x64-cuda": 220859827,
+        "linux-x64-cuda-ext": 322792942,
+        "linux-x64-vulkan": 76125131
+      },
+      "cpuLlamaPackages": {
+        "linux-x64": 34656297
+      }
+    },
+    {
+      "profile": "text",
+      "version": "0.13.0",
+      "standardBytes": 743475406,
+      "cpuBytes": 88145112,
+      "savedBytes": 655330294,
+      "reductionPercent": 88.14417917678907,
+      "standardLlamaPackages": {
+        "linux-arm64": 21064030,
+        "linux-armv7l": 14009256,
+        "linux-x64": 34656297,
+        "linux-x64-cuda": 220859827,
+        "linux-x64-cuda-ext": 322792942,
+        "linux-x64-vulkan": 76125131
+      },
+      "cpuLlamaPackages": {
+        "linux-x64": 34656297
+      }
+    },
+    {
+      "profile": "tasks",
+      "version": "0.13.0",
+      "standardBytes": 489797079,
+      "cpuBytes": 489797031,
+      "savedBytes": 48,
+      "reductionPercent": 0.000009799976777730028,
+      "standardLlamaPackages": {},
+      "cpuLlamaPackages": {}
+    }
+  ]
+}

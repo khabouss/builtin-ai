@@ -1,0 +1,156 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> local-ai@0.17.0 bench:gsm8k:calculator
+> npm run build && node bench/gsm8k-calculator.mjs
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> local-ai@0.17.0 build
+> tsc -p tsconfig.json
+
+fast direct 116 false {"response":"120/7 * 13 = 180","expression":null,"normalized":null,"error":null}
+fast direct 223 false {"response":"$15000 + $15000/3 = $50000/3 = $16666.","expression":null,"normalized":null,"error":null}
+fast direct 412 false {"response":"120","expression":null,"normalized":"120","error":null}
+fast direct 517 false {"response":"48","expression":null,"normalized":"48","error":null}
+fast direct 547 false {"response":"12","expression":null,"normalized":"12","error":null}
+fast direct 594 false {"response":"1200","expression":null,"normalized":"1200","error":null}
+fast direct 643 false {"response":"220","expression":null,"normalized":"220","error":null}
+fast direct 655 false {"response":"5","expression":null,"normalized":"5","error":null}
+fast direct 669 false {"response":"16 tablespoons","expression":null,"normalized":null,"error":null}
+fast direct 714 true {"response":"10","expression":null,"normalized":"10","error":null}
+fast direct 731 false {"response":"18","expression":null,"normalized":"18","error":null}
+fast direct 740 true {"response":"25","expression":null,"normalized":"25","error":null}
+fast direct 799 false {"response":"5","expression":null,"normalized":"5","error":null}
+fast direct 822 false {"response":"126","expression":null,"normalized":"126","error":null}
+fast direct 954 false {"response":"12","expression":null,"normalized":"12","error":null}
+fast direct 1082 false {"response":"8","expression":null,"normalized":"8","error":null}
+fast direct 1189 true {"response":"6","expression":null,"normalized":"6","error":null}
+fast direct 1197 false {"response":"$1500.00","expression":null,"normalized":null,"error":null}
+fast direct 1290 false {"response":"120","expression":null,"normalized":"120","error":null}
+fast direct 1312 false {"response":"$220","expression":null,"normalized":null,"error":null}
+fast tool 116 false {"response":null,"expression":"7/13 * 120","normalized":"840/13","error":null}
+fast tool 223 false {"response":null,"expression":"15000 * (1/3 + 1/3)","normalized":"10000","error":null}
+fast tool 412 false {"response":null,"expression":"2 * 30","normalized":"60","error":null}
+fast tool 517 false {"response":null,"expression":"8 * (1/4 * 36) = 72","normalized":null,"error":"Unsupported expression character"}
+fast tool 547 false {"response":null,"expression":null,"normalized":null,"error":"Model did not return valid JSON (possibly truncated)"}
+fast tool 594 false {"response":null,"expression":"200 * 3 / 100}","normalized":null,"error":"Unsupported expression character"}
+fast tool 643 false {"response":null,"expression":"20 + 10 * 28","normalized":"300","error":null}
+fast tool 655 true {"response":null,"expression":"15 - (1/3 * 15)","normalized":"10","error":null}
+fast tool 669 false {"response":null,"expression":"5 * 3 * 0.25 * 16","normalized":"60","error":null}
+fast tool 714 false {"response":null,"expression":"30 * 1.5 + 20 = 75","normalized":null,"error":"Unsupported expression character"}
+fast tool 731 false {"response":null,"expression":"3 * 8 * 2 + 6 * 1 = 60","normalized":null,"error":"Unsupported expression character"}
+fast tool 740 false {"response":null,"expression":"50 - 10 - 5 = 35","normalized":null,"error":"Unsupported expression character"}
+fast tool 799 false {"response":null,"expression":"3 * $2 - 2 * $1 = $4","normalized":null,"error":"Unsupported expression character"}
+fast tool 822 true {"response":null,"expression":"30 * 5 * 1.20 * 7","normalized":"1260","error":null}
+fast tool 954 false {"response":null,"expression":"2/3 * 24 + 6","normalized":"22","error":null}
+fast tool 1082 false {"response":null,"expression":"4 + 4 / 2","normalized":"6","error":null}
+fast tool 1189 false {"response":null,"expression":"8 - 1 - 1 - 1 = 6","normalized":null,"error":"Unsupported expression character"}
+fast tool 1197 false {"response":null,"expression":"10 * 600 + 2 * (10 * 50% + 10 * 50%)","normalized":null,"error":"Unsupported expression character"}
+fast tool 1290 false {"response":null,"expression":"3 * 12 + 0.5 * 12 = 42","normalized":null,"error":"Unsupported expression character"}
+fast tool 1312 false {"response":null,"expression":"6 * 2 * (5 + 5) * 2}","normalized":null,"error":"Unsupported expression character"}
+quality direct 116 false {"response":"7","expression":null,"normalized":"7","error":null}
+quality direct 223 false {"response":"5000","expression":null,"normalized":"5000","error":null}
+quality direct 412 false {"response":"12","expression":null,"normalized":"12","error":null}
+quality direct 517 false {"response":"36","expression":null,"normalized":"36","error":null}
+quality direct 547 false {"response":"27","expression":null,"normalized":"27","error":null}
+quality direct 594 false {"response":"60","expression":null,"normalized":"60","error":null}
+quality direct 643 false {"response":"560","expression":null,"normalized":"560","error":null}
+quality direct 655 false {"response":"5","expression":null,"normalized":"5","error":null}
+quality direct 669 false {"response":"12.8","expression":null,"normalized":"64/5","error":null}
+quality direct 714 false {"response":"115","expression":null,"normalized":"115","error":null}
+quality direct 731 false {"response":"18","expression":null,"normalized":"18","error":null}
+quality direct 740 true {"response":"25","expression":null,"normalized":"25","error":null}
+quality direct 799 false {"response":"5","expression":null,"normalized":"5","error":null}
+quality direct 822 true {"response":"1260","expression":null,"normalized":"1260","error":null}
+quality direct 954 false {"response":"48","expression":null,"normalized":"48","error":null}
+quality direct 1082 true {"response":"2","expression":null,"normalized":"2","error":null}
+quality direct 1189 false {"response":"8","expression":null,"normalized":"8","error":null}
+quality direct 1197 false {"response":"675","expression":null,"normalized":"675","error":null}
+quality direct 1290 false {"response":"21","expression":null,"normalized":"21","error":null}
+quality direct 1312 false {"response":"60","expression":null,"normalized":"60","error":null}
+quality tool 116 true {"response":null,"expression":"7 * 120 / (7 + 13)","normalized":"42","error":null}
+quality tool 223 true {"response":null,"expression":"15000 + 15000 / 3","normalized":"20000","error":null}
+quality tool 412 true {"response":null,"expression":"2 * 30 / 12","normalized":"5","error":null}
+quality tool 517 true {"response":null,"expression":"36 * 1/4 * 2","normalized":"18","error":null}
+quality tool 547 true {"response":null,"expression":"3 * 3 * 3 * 3","normalized":"81","error":null}
+quality tool 594 true {"response":null,"expression":"200 * 3 / 100 * 7","normalized":"42","error":null}
+quality tool 643 true {"response":null,"expression":"20 * 28 + 10 * 28","normalized":"840","error":null}
+quality tool 655 true {"response":null,"expression":"15 * (1 - 1/3)","normalized":"10","error":null}
+quality tool 669 true {"response":null,"expression":"5 * 16 + 3 * 16 + 0.25 * 16","normalized":"132","error":null}
+quality tool 714 false {"response":null,"expression":"$20 + 30 * 1.5 / 2.5","normalized":null,"error":"Unsupported expression character"}
+quality tool 731 false {"response":null,"expression":"3 * 9 * 2 + 6 * 1","normalized":"60","error":null}
+quality tool 740 false {"response":null,"expression":"50 - (10 + 5) * 2","normalized":"20","error":null}
+quality tool 799 false {"response":null,"expression":"2*3 + 1*2","normalized":"8","error":null}
+quality tool 822 true {"response":null,"expression":"30 * 5 * 1.20 * 7","normalized":"1260","error":null}
+quality tool 954 false {"response":null,"expression":"2 * 84 / 3 + 6","normalized":"62","error":null}
+quality tool 1082 true {"response":null,"expression":"4 * 2 / 4","normalized":"2","error":null}
+quality tool 1189 false {"response":null,"expression":"8 - 1 - (1 + (1 + 1))","normalized":"4","error":null}
+quality tool 1197 false {"response":null,"expression":"600 + 2 * (600 / 1.5) * 2","normalized":"2200","error":null}
+quality tool 1290 false {"response":null,"expression":"3 * 12 + 50 * 3 * 12 / 100","normalized":"54","error":null}
+quality tool 1312 false {"response":null,"expression":"6 * 2 * 5 + 6 * 5 + 6 * 5","normalized":"120","error":null}
+{
+  "results": [
+    {
+      "model": "qwen2.5-0.5b",
+      "mode": "direct",
+      "peakRssBytes": 947167232,
+      "total": 20,
+      "correct": 3,
+      "invalid": 5,
+      "wrongNumeric": 12,
+      "errors": 0,
+      "truncated": 1,
+      "meanMs": 416.8162558
+    },
+    {
+      "model": "qwen2.5-0.5b",
+      "mode": "tool",
+      "peakRssBytes": 1036681216,
+      "total": 20,
+      "correct": 2,
+      "invalid": 11,
+      "wrongNumeric": 7,
+      "errors": 11,
+      "truncated": 1,
+      "meanMs": 874.3192938499999
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "mode": "direct",
+      "peakRssBytes": 2078908416,
+      "total": 20,
+      "correct": 3,
+      "invalid": 0,
+      "wrongNumeric": 17,
+      "errors": 0,
+      "truncated": 0,
+      "meanMs": 794.2565945500002
+    },
+    {
+      "model": "qwen2.5-1.5b",
+      "mode": "tool",
+      "peakRssBytes": 2144071680,
+      "total": 20,
+      "correct": 11,
+      "invalid": 1,
+      "wrongNumeric": 8,
+      "errors": 1,
+      "truncated": 0,
+      "meanMs": 1616.3753170000002
+    }
+  ],
+  "paired": {
+    "fast": {
+      "bothCorrect": 0,
+      "directOnly": 3,
+      "toolOnly": 2,
+      "neither": 15
+    },
+    "quality": {
+      "bothCorrect": 2,
+      "directOnly": 1,
+      "toolOnly": 9,
+      "neither": 8
+    }
+  }
+}

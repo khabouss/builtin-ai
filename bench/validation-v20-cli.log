@@ -1,0 +1,5 @@
+Cached config.json
+Cached onnx/model_quantized.onnx
+Cached tokenizer_config.json
+Cached tokenizer.json
+[{"label":"sports","score":0.973183389836683},{"label":"business","score":0.026816610163317052}]
