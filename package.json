@@ -41,7 +41,7 @@
     }
   },
   "bin": {
-    "builtin-ai": "./dist/cli.js"
+    "builtin-ai": "dist/cli.js"
   },
   "files": [
     "dist",
