@@ -148,13 +148,14 @@ export async function serve(options:ServerOptions={}){
       if(data.model!==undefined&&(typeof data.model!=='string'||!data.model.trim()))throw new RequestError(400,'model must be a string')
       if(path==='/v1/embeddings'){
         const model=(data.model as string|undefined)??'local-embedding'
-        if(data.encoding_format!==undefined&&data.encoding_format!=='float')throw new RequestError(400,'Only float encoding supported')
+        // The official OpenAI SDKs request base64 (little-endian float32) by default.
+        if(data.encoding_format!==undefined&&data.encoding_format!=='float'&&data.encoding_format!=='base64')throw new RequestError(400,'encoding_format must be float or base64')
         const texts=typeof data.input==='string'?[data.input]:data.input
         if(!Array.isArray(texts)||!texts.length||texts.length>64||texts.some(x=>typeof x!=='string'||!x.trim()))throw new RequestError(400,'Input must be text or up to 64 texts')
         await ready('embed')
         const values=await engine.embedBatch(texts,{signal:controller.signal})
         controller.signal.throwIfAborted()
-        json(res,200,{object:'list',model,data:values.map((embedding,index)=>({object:'embedding',index,embedding})),usage:{prompt_tokens:0,total_tokens:0}});return
+        json(res,200,{object:'list',model,data:values.map((embedding,index)=>({object:'embedding',index,embedding:data.encoding_format==='base64'?Buffer.from(Float32Array.from(embedding).buffer).toString('base64'):embedding})),usage:{prompt_tokens:0,total_tokens:0}});return
       }
       const model=(data.model as string|undefined)??'builtin-ai'
       // OpenAI clients may send content as an array of text parts and explicit nulls for unset options.

@@ -258,3 +258,12 @@ test('second review: files from the pre-0.27 cache are reused instead of downloa
  const store=new ModelStore(join(dir,'new'),true,undefined,legacy)
  assert.deepEqual(await readFile(await store.get(model)),data)
 })
+
+test('embeddings support base64 encoding (OpenAI SDK default)',async t=>{
+ const {ai}=await engine(t)
+ const server=await serve({engine:ai,port:0});t.after(()=>server.close())
+ const body=await (await post(server,'/v1/embeddings',{input:'x',encoding_format:'base64'})).json()
+ const bytes=Buffer.from(body.data[0].embedding,'base64')
+ assert.deepEqual(Array.from(new Float32Array(bytes.buffer,bytes.byteOffset,bytes.length/4)),[Math.fround(0.6),Math.fround(0.8)])
+ assert.equal((await post(server,'/v1/embeddings',{input:'x',encoding_format:'int8'})).status,400)
+})

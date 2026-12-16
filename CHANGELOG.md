@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+### Fixed
+- Server: `/v1/embeddings` accepts `encoding_format: "base64"`, which the official OpenAI SDKs request by default, so `client.embeddings.create()` works.
+
 ## 1.0.0
 
 First release on npm as `builtin-ai` (developed as the `local-ai` preview). Everything from 0.27.0 below, plus:
