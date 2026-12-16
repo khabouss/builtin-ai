@@ -6,6 +6,7 @@
 
 [![npm](https://img.shields.io/npm/v/builtin-ai)](https://www.npmjs.com/package/builtin-ai)
 [![CI](https://github.com/khabouss/builtin-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/khabouss/builtin-ai/actions/workflows/ci.yml)
+[![macOS](https://github.com/khabouss/builtin-ai/actions/workflows/macos.yml/badge.svg)](https://github.com/khabouss/builtin-ai/actions/workflows/macos.yml)
 [![license](https://img.shields.io/npm/l/builtin-ai)](LICENSE)
 [![node](https://img.shields.io/node/v/builtin-ai)](https://nodejs.org)
 

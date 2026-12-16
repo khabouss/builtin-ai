@@ -1,11 +1,15 @@
 name: CI
-on: [push, pull_request]
+# Tags are tested by publish.yml, so only branches and pull requests run here.
+on:
+  push:
+    branches: [main]
+  pull_request:
 jobs:
   test:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, windows-latest]
         node: [22, 24]
     runs-on: ${{ matrix.os }}
     env:

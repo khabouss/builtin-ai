@@ -1,0 +1,22 @@
+name: CI (macOS)
+# Separate from CI: GitHub's hosted macOS runners are often unavailable for long periods,
+# and a job that never starts should not mark the main build as failing.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    env:
+      ONNXRUNTIME_NODE_INSTALL: skip
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
