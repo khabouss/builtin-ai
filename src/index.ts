@@ -25,7 +25,7 @@ import type { DownloadProgress, Performance, Model } from './models.js'
 import { OnnxBackend, routes, embeddingModels, decodeWav, translationModel, languageCode, m2m100Languages } from './tasks.js'
 import type { Task, TaskBackend, TaskOptions, ClassificationOptions, Classification, Speech, TaskDownloadProgress } from './tasks.js'
 import { assertText, assertOptions, assertLocalFile, rejectMisspelledOptions } from './validate.js'
-import { InvalidInputError, ContextOverflowError } from './errors.js'
+import { InvalidInputError, ContextOverflowError, BuiltinAIError } from './errors.js'
 export { BuiltinAIError, ContextOverflowError, ModelNotCachedError, InvalidInputError } from './errors.js'
 import { parseStructured, validateSchema } from './structured.js'
 import type { Schema, SchemaResult, Tool } from './structured.js'
@@ -134,7 +134,7 @@ export class BuiltinAI {
   get capabilities(){return {generation:!(this.backend instanceof LlamaBackend)||runtimeAvailable('llama'),tasks:!(this.tasks instanceof OnnxBackend)||runtimeAvailable('onnx')}}
   get queueStats(){return this.queue.stats}
   async prepareTask(task:Task,options:TaskOptions & {from?:string;to?:string}={}){
-    if(this.closed)throw new Error('BuiltinAI is closed')
+    if(this.closed)throw closedError()
     if(!Object.hasOwn(routes,task))throw new Error('Unknown task')
     if(!(this.tasks instanceof OnnxBackend))throw new Error('prepareTask requires the built-in ONNX backend')
     requireRuntime('onnx')
@@ -145,7 +145,7 @@ export class BuiltinAI {
   }
   /** Inspect the decision without downloading or loading model weights. Offline auto checks verified cache availability. */
   async planGeneration(task:GenerationTask='generate',signal?:AbortSignal):Promise<GenerationPlan>{
-    if(this.closed)throw Error('BuiltinAI is closed')
+    if(this.closed)throw closedError()
     return this.planGenerationInternal(task,signal)
   }
   // Already accepted jobs drain during close; public planning rejects new work.
@@ -180,7 +180,7 @@ export class BuiltinAI {
    * 'generate' fetches the planned GGUF; 'embed' fetches the built-in embedding model. Unavailable runtimes are skipped.
    */
   async prefetch(kind:'generate'|'embed',callerSignal?:AbortSignal):Promise<void>{
-    if(this.closed)throw Error('BuiltinAI is closed')
+    if(this.closed)throw closedError()
     const signal=callerSignal?AbortSignal.any([callerSignal,this.lifetime.signal]):this.lifetime.signal
     if(kind==='generate'){
       if(this.backend instanceof LlamaBackend&&!runtimeAvailable('llama'))return
@@ -197,15 +197,15 @@ export class BuiltinAI {
     return this.store.get(model,signal)
   }
   generate(prompt: string, options: GenerateOptions = {}): Promise<string> {
-    if (this.closed) return Promise.reject(new Error('BuiltinAI is closed'))
+    if (this.closed) return Promise.reject(closedError())
     try{assertText(prompt,'Prompt');assertOptions(options);rejectMisspelledOptions(options)}catch(e){return Promise.reject(e)}
-    if (options.maxTokens !== undefined && (!Number.isSafeInteger(options.maxTokens) || options.maxTokens < 1)) return Promise.reject(new Error('maxTokens must be a positive integer'))
-    if (options.temperature !== undefined && (!Number.isFinite(options.temperature) || options.temperature < 0)) return Promise.reject(new Error('temperature must be a non-negative number'))
+    if (options.maxTokens !== undefined && (!Number.isSafeInteger(options.maxTokens) || options.maxTokens < 1)) return Promise.reject(new InvalidInputError('maxTokens must be a positive integer'))
+    if (options.temperature !== undefined && (!Number.isFinite(options.temperature) || options.temperature < 0)) return Promise.reject(new InvalidInputError('temperature must be a non-negative number'))
     const sampling=([['topP',0,1],['frequencyPenalty',0,2],['presencePenalty',0,2]] as const).find(([k,min,max])=>options[k]!==undefined&&(!Number.isFinite(options[k])||options[k]!<min||options[k]!>max))
     if(sampling)return Promise.reject(new InvalidInputError(sampling[0]+' must be a number between '+sampling[1]+' and '+sampling[2]))
     if(options.seed!==undefined&&!Number.isSafeInteger(options.seed))return Promise.reject(new InvalidInputError('seed must be an integer'))
     if(options.stop!==undefined&&(!Array.isArray(options.stop)||options.stop.length>8||options.stop.some(x=>typeof x!=='string'||!x)))return Promise.reject(new InvalidInputError('stop must be an array of up to 8 non-empty strings'))
-    if(options.grammar!==undefined&&(typeof options.grammar!=='string'||!options.grammar.trim()||options.grammar.length>16384))return Promise.reject(new Error('grammar must be a non-empty GBNF string of at most 16384 characters'))
+    if(options.grammar!==undefined&&(typeof options.grammar!=='string'||!options.grammar.trim()||options.grammar.length>16384))return Promise.reject(new InvalidInputError('grammar must be a non-empty GBNF string of at most 16384 characters'))
     return this.queue.enqueue(async () => {
       options.signal?.throwIfAborted()
       if(this.backend instanceof LlamaBackend)requireRuntime('llama')
@@ -250,7 +250,7 @@ export class BuiltinAI {
     this.activeRuntime=runtime
   }
   private task<T>(task:Task,input:unknown,parameters:Record<string,unknown>,options:TaskOptions,transform:(value:unknown)=>T):Promise<T>{
-    if(this.closed)return Promise.reject(new Error('BuiltinAI is closed'))
+    if(this.closed)return Promise.reject(closedError())
     return this.queue.enqueue(async()=>{
       options.signal?.throwIfAborted()
       if(this.tasks instanceof OnnxBackend)requireRuntime('onnx')
@@ -272,18 +272,18 @@ export class BuiltinAI {
     return (texts:string[],signal?:AbortSignal)=>this.embedBatch(texts,model?{model,signal}:{signal})
   }
   createIndex(options:IndexOptions={}):SemanticIndex{
-    if(this.closed)throw Error('BuiltinAI is closed')
+    if(this.closed)throw closedError()
     const fixed=this.indexOptions(options)
     return new SemanticIndex(this.indexEmbedder(fixed.embeddingId),fixed)
   }
   async openIndex(path:string,options:IndexOptions={}):Promise<SemanticIndex>{
-    if(this.closed)return Promise.reject(Error('BuiltinAI is closed'))
+    if(this.closed)return Promise.reject(closedError())
     const fixed=this.indexOptions(options)
     return SemanticIndex.load(path,this.indexEmbedder(fixed.embeddingId),fixed)
   }
   /** Extract a verbatim answer from locally retrieved chunks, or abstain. */
   async ask(index:SemanticIndex,question:string,options:AskOptions={}):Promise<GroundedAnswer>{
-    if(this.closed)throw Error('BuiltinAI is closed')
+    if(this.closed)throw closedError()
     const {limit,minScore,minMargin}=validateAsk(question,options)
     options.signal?.throwIfAborted()
     const hits=await index.search(question,{limit,minScore,signal:options.signal})
@@ -367,6 +367,7 @@ export class BuiltinAI {
   // Text that does not fit the context is summarized in parts sized from the measured token ratio, then the part summaries are combined.
   private async summarizeGenerative(text:string,options:GenerateOptions,depth:number):Promise<string>{
     const system=options.system??'Summarize the supplied text accurately and concisely. Return only the summary.'
+    options={temperature:0,...options}
     try{return await this.generate(text,{...options,system})}
     catch(e){
       if(!(e instanceof ContextOverflowError)||depth>=3)throw e
@@ -375,12 +376,12 @@ export class BuiltinAI {
       const chars=Math.max(400,Math.floor(text.length/e.promptTokens*usable*0.85))
       const {onText:_onText,onComplete:_onComplete,...quiet}=options
       const parts=[]
-      for(const chunk of textChunks(text,chars))parts.push(await this.generate(chunk.text,{...quiet,maxTokens:partSummaryTokens,system:'Summarize this part of a longer document accurately and concisely, keeping key facts, names and numbers. Return only the summary.'}))
+      for(const chunk of textChunks(text,chars))parts.push(await this.generate(chunk.text,{...quiet,temperature:quiet.temperature??0,maxTokens:partSummaryTokens,system:'Summarize this part of a longer document accurately and concisely, keeping key facts, names and numbers. Return only the summary.'}))
       return this.summarizeGenerative(parts.join('\n\n'),options,depth+1)
     }
   }
   translate(text:string,options:GenerateOptions & SpecializedOptions & {to:string;from?:string}):Promise<string>{
-    if(this.closed)return Promise.reject(new Error('BuiltinAI is closed'))
+    if(this.closed)return Promise.reject(closedError())
     try{
       assertText(text,'Text')
       if(options===undefined)throw new InvalidInputError('translate requires options with a target language, e.g. translate(text, {to: "fr"})')
@@ -405,14 +406,18 @@ export class BuiltinAI {
         return joinChunks(parts,chunks)
       })()
     }
-    const system=generation.system??'Translate the supplied text into '+to+'. Preserve meaning and formatting. Return only the translation.'
+    // Small models follow an instruction in the user turn far more reliably than one in the system prompt alone.
+    const system=generation.system??'You are a professional translator. You always answer in '+to+'.'
+    const instruct=(input:string)=>'Translate the following text into '+to+'. Preserve meaning and formatting. Return only the '+to+' translation.\n\n'+input
+    generation.temperature??=0
     const chunks=textChunks(text,generativeTranslationChars)
-    if(chunks.length===1)return this.generate(text,{...generation,system})
+    if(chunks.length===1)return this.generate(instruct(text),{...generation,system})
     // Long text: translate paragraph/sentence groups so neither the context nor maxTokens cuts the output short.
+    // Output can need more tokens than the source (German, repetition), so allow about one token per source character.
     return (async()=>{
       const parts=[]
       for(const chunk of chunks){
-        parts.push(await this.generate(chunk.text,{...generation,system,maxTokens:generation.maxTokens??Math.max(defaultMaxTokens,Math.ceil(chunk.text.length/2))}))
+        parts.push(await this.generate(instruct(chunk.text),{...generation,system,maxTokens:generation.maxTokens??Math.max(defaultMaxTokens,chunk.text.length)}))
         generation.onText?.(chunk.separator)
       }
       return joinChunks(parts,chunks)
@@ -424,7 +429,7 @@ export class BuiltinAI {
     return this.task('describe',image,{max_new_tokens:64},options,value=>firstText(value,'generated_text'))
   }
   async transcribe(audio:string|Float32Array,options:TaskOptions & {language?:string}={}):Promise<string>{
-    if(this.closed)throw new Error('BuiltinAI is closed')
+    if(this.closed)throw closedError()
     options.signal?.throwIfAborted()
     if(typeof audio==='string')await assertLocalFile(audio,'Audio file')
     const samples=typeof audio==='string'?decodeWav(await readFile(audio)):audio
@@ -457,7 +462,7 @@ export class BuiltinAI {
   }
   async extract<const S extends Schema>(text:string,schema:S,options:GenerateOptions={}):Promise<SchemaResult<S>>{
     validateSchema(schema)
-    const answer=await this.generate(text,{...options,schema,system:options.system??'Return only JSON that matches the requested schema. Extract facts without inventing missing values.'})
+    const answer=await this.generate(text,{temperature:0,...options,schema,system:options.system??'Return only JSON that matches the requested schema. Extract facts without inventing missing values.'})
     return parseStructured(answer,schema)
   }
   async call<const S extends Schema>(prompt:string,tool:Tool<S>,options:GenerateOptions={}):Promise<{name:string;arguments:SchemaResult<S>;result:unknown}>{
@@ -480,13 +485,13 @@ export class BuiltinAI {
     this.plugins.set(name,handler as (input:unknown,engine:BuiltinAI)=>unknown|Promise<unknown>);return this
   }
   async run<T=unknown>(name:string,input:unknown):Promise<T>{
-    if(this.closed)throw new Error('BuiltinAI is closed')
+    if(this.closed)throw closedError()
     const plugin=this.plugins.get(name);if(!plugin)throw new Error('Unknown plugin: '+name)
     return await plugin(input,this) as T
   }
   close():Promise<void>{
     this.closed=true
-    this.lifetime.abort(new Error('BuiltinAI is closed'))
+    this.lifetime.abort(closedError())
     return this.closePromise??=this.queue.idle().then(async()=>{try{await this.backend.close()}finally{await this.tasks.close()}})
   }
 }
@@ -524,6 +529,7 @@ export function textChunks(text:string,max:number):{text:string;separator:string
   return out
 }
 const joinChunks=(parts:string[],chunks:{separator:string}[])=>parts.map((part,i)=>part+chunks[i].separator).join('')
+const closedError=()=>new BuiltinAIError('BUILTIN_AI_CLOSED','BuiltinAI is closed')
 function checkStrategy(strategy:unknown){
   if(strategy!==undefined&&strategy!=='generative'&&strategy!=='specialized')throw new InvalidInputError('strategy must be "generative" or "specialized"')
 }

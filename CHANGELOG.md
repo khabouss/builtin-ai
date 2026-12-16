@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.1
+
+### Fixed
+- Generative translation puts the instruction in the user turn; with the default 0.5B model, long or repetitive passages often came back untranslated (8/15 → 11/15 in our check; the 1.5B `quality` model translated 15/15).
+- Long translations no longer stop mid-sentence: each part may use about one output token per source character.
+- `summarize`, `translate` and `extract` default to `temperature: 0`, so the same input gives the same output. Pass `temperature` to override.
+- Invalid `maxTokens`/`temperature`/`grammar` now throw `InvalidInputError`, and calls after `close()` throw a `BuiltinAIError` with code `BUILTIN_AI_CLOSED`.
+
 ## 1.1.0
 
 ### Added

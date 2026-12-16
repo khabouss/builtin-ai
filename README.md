@@ -68,6 +68,7 @@ Errors you can catch: `InvalidInputError` (bad arguments, raised before any down
 ## Troubleshooting
 
 - **Output is cut off.** Raise `maxTokens` (CLI `--max-tokens`); the CLI prints a note when the limit was hit.
+- **Translation quality.** The default 0.5B model can leave hard passages untranslated; `performance: 'quality'` (1.5B, 1.1 GB) translated every sample in our checks, and `from` + `to` uses a dedicated translation model.
 - **Long documents.** `summarize` and `translate` split long input automatically (summaries of parts are combined; translations are rejoined with the original paragraphs). For `generate`/`chat`, chunk the input yourself or raise `contextSize`.
 - **`ContextOverflowError`.** The prompt plus `maxTokens` does not fit `contextSize`. Shorten or chunk the input, or raise `contextSize` (the Qwen models support up to 32768).
 - **Server returns 503 "Model is still downloading".** On first start the server downloads models in the background; retry after the `retry-after` seconds. Run `builtin-ai pull` beforehand to avoid it.

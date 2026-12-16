@@ -300,7 +300,7 @@ test('long translations are split so neither context nor maxTokens truncates the
  const para='This sentence is going to be translated into another language. '.repeat(30).trim()
  const text=para+'\n\n'+para
  const out=await ai.translate(text,{to:'French'})
- assert.ok(seen.length>=4);assert.ok(seen.every(s=>s.prompt.length<=1200&&s.maxTokens>=256))
+ assert.ok(seen.length>=4);assert.ok(seen.every(s=>s.prompt.length<=1200+200&&s.maxTokens>=256))
  assert.match(out,/\n\n/)
  const specialized=await ai.translate(text,{from:'en',to:'fr'})
  assert.ok(calls.filter(c=>c==='translate').length>=8);assert.match(specialized,/\n\n/)
@@ -317,3 +317,17 @@ test('download progress is printed only for interactive terminals and can be sil
  }finally{process.stderr.isTTY=tty}
 })
 function LocalAIFor(options={}){return new BuiltinAI({backend:{async generate(){return ''},async close(){}},...options})}
+
+test('deterministic defaults, translation instruction in the user turn, typed closed error',async t=>{
+ const seen=[]
+ const {ai}=await engine(t,async(_p,prompt,options)=>{seen.push({prompt,options});return options.schema?'{"a":1}':'ok'})
+ await ai.translate('Hello',{to:'German'})
+ assert.match(seen[0].prompt,/^Translate the following text into German\./);assert.match(seen[0].prompt,/Hello$/);assert.equal(seen[0].options.temperature,0)
+ await ai.summarize('Some text.');assert.equal(seen[1].options.temperature,0)
+ await ai.extract('x',{type:'object',properties:{a:{type:'integer'}},required:['a']});assert.equal(seen[2].options.temperature,0)
+ await ai.summarize('Some text.',{temperature:0.7});assert.equal(seen[3].options.temperature,0.7)
+ await ai.generate('hi');assert.equal(seen[4].options.temperature,undefined)
+ await assert.rejects(ai.generate('hi',{maxTokens:'5'}),{name:'InvalidInputError'})
+ await ai.close()
+ await assert.rejects(ai.generate('hi'),{code:'BUILTIN_AI_CLOSED'})
+})
