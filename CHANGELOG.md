@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.3
+
+### Documentation
+- README build badges now show the real status: CI (Linux, Windows) and macOS separately.
+
 ## 1.1.2
 
 ### Documentation

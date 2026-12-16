@@ -5,8 +5,8 @@
 `npm install builtin-ai` and your Node.js app can chat, extract JSON, search your documents, answer questions about them, classify, translate, transcribe speech, talk back and caption images, all on the CPU, inside your own process. No API key, no per-token bill, and your data never leaves the machine.
 
 [![npm](https://img.shields.io/npm/v/builtin-ai)](https://www.npmjs.com/package/builtin-ai)
-[![CI](https://github.com/khabouss/builtin-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/khabouss/builtin-ai/actions/workflows/ci.yml)
-[![macOS](https://github.com/khabouss/builtin-ai/actions/workflows/macos.yml/badge.svg)](https://github.com/khabouss/builtin-ai/actions/workflows/macos.yml)
+[![CI](https://github.com/khabouss/builtin-ai/workflows/CI/badge.svg)](https://github.com/khabouss/builtin-ai/actions/workflows/ci.yml)
+[![macOS](https://github.com/khabouss/builtin-ai/workflows/CI%20(macOS)/badge.svg)](https://github.com/khabouss/builtin-ai/actions/workflows/macos.yml)
 [![license](https://img.shields.io/npm/l/builtin-ai)](LICENSE)
 [![node](https://img.shields.io/node/v/builtin-ai)](https://nodejs.org)
 
