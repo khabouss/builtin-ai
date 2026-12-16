@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.2
+
+### Documentation
+- Rewrote the README introduction: what it does, where it works well and where it doesn't, measured timings, and a comparison with cloud APIs and local model servers.
+- Troubleshooting for install timeouts on slow connections.
+
 ## 1.1.1
 
 ### Fixed

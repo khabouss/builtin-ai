@@ -1,36 +1,122 @@
 # builtin-ai
 
-**AI as a native dependency, not an external service.**
+**AI as a dependency, not a service.**
 
-A CPU-first TypeScript SDK and CLI for running AI models entirely inside a Node.js process. No cloud inference provider, API key, Python, Docker, or standalone server required. Models are downloaded once and cached locally. The optional local HTTP server speaks the common parts of the OpenAI API.
+`npm install builtin-ai` and your Node.js app can chat, extract JSON, search your documents, answer questions about them, classify, translate, transcribe speech, talk back and caption images, all on the CPU, inside your own process. No API key, no per-token bill, and your data never leaves the machine.
 
 [![npm](https://img.shields.io/npm/v/builtin-ai)](https://www.npmjs.com/package/builtin-ai)
+[![CI](https://github.com/khabouss/builtin-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/khabouss/builtin-ai/actions/workflows/ci.yml)
+[![license](https://img.shields.io/npm/l/builtin-ai)](LICENSE)
+[![node](https://img.shields.io/node/v/builtin-ai)](https://nodejs.org)
 
-> Version 1.0. Model quality, memory use and cross-platform support depend on your hardware and workload; validate on your own data.
+```ts
+import { BuiltinAI } from 'builtin-ai'
+
+const ai = new BuiltinAI()
+
+await ai.generate('Write a friendly one-line welcome message.')
+await ai.extract('Order 3 blue shirts for Alice', {
+  type: 'object',
+  properties: { customer: { type: 'string' }, quantity: { type: 'integer' }, color: { type: 'string' } },
+  required: ['customer', 'quantity', 'color']
+} as const)                          // → { customer: 'Alice', quantity: 3, color: 'blue' }, typed from the schema
+
+const docs = ai.createIndex()
+await docs.upsert([{ id: 'leave', text: 'Full-time staff get 25 days of paid vacation per year.' }])
+await ai.ask(docs, 'How many vacation days do I get?')   // → answer '25', cited to document 'leave' with character offsets
+
+await ai.transcribe('./memo.wav')
+await ai.close()
+```
+
+## Why builtin-ai
+
+- **Private by design.** Prompts, documents and audio are processed in your process. Nothing is uploaded, there's no telemetry, and it works offline once the models are cached.
+- **No infrastructure.** No Python, Docker, GPU, daemon or separate server, just an npm dependency.
+- **No running costs.** Pay once in disk space and CPU time instead of per request.
+- **One API for 10 jobs.** Chat, structured output, embeddings and semantic search, grounded Q&A, classification, summaries, translation, speech-to-text, text-to-speech and image captions. Each task uses a model sized for it, so you don't run a large language model where a small task model will do.
+- **Drop-in OpenAI server.** `builtin-ai serve`, then point any OpenAI client at `http://127.0.0.1:11435/v1`. It works with the official `openai` SDK for chat, streaming, JSON schema output and embeddings.
+- **Correct output, not just plausible output.**
+  - `extract` constrains generation with a grammar, then validates the result against your JSON schema.
+  - `ask` only returns answers that appear word for word in your documents, or says there isn't enough evidence.
+  - The calculator does exact arithmetic instead of trusting the model with numbers.
+- **Built for real apps.** Streaming, abort signals, a bounded queue, typed errors raised before any download, resumable hash-verified model downloads, and TypeScript types inferred from your schemas.
+
+## What it's good at, and what it isn't
+
+The models are small so they can run on an ordinary CPU. That's the trade-off, so here's where it lands:
+
+| Works well | Use something bigger for |
+| --- | --- |
+| Pulling structured data out of text (names, quantities, dates) into validated JSON | Hard multi-step reasoning, math word problems, writing complex code |
+| Semantic search and quoting answers from your own documents | Long, polished creative writing |
+| Sorting text into categories, routing tickets, tagging | Translating long or nuanced text with the default small model (use `performance: 'quality'` or a dedicated pair) |
+| Short summaries, short translations, chat assistants for simple tasks | Serving many users at once: one engine runs one request at a time |
+| Transcribing clear speech, reading text aloud, simple image captions | Detailed image understanding or noisy, multi-speaker audio |
+| Prototypes, offline and edge apps, privacy-sensitive data | Anything where a wrong answer is costly and nobody checks it |
+
+Use the default 0.5B chat model for speed, or `performance: 'quality'` (1.5B) for better answers at about twice the memory.
+
+## Real numbers
+
+Measured on a 20-core x64 Linux machine, CPU only, models already downloaded, default settings:
+
+| Task | Time |
+| --- | ---: |
+| Short answer (`generate`, 8 tokens) | ~0.3 s |
+| Embed a sentence | ~2 ms |
+| Answer a question from your documents (`ask`) | ~90 ms |
+| Search, then generate an answer (RAG round trip) | ~0.5 s |
+| Zero-shot classification | ~0.16 s |
+| Transcribe 4.4 s of speech | ~1.3 s |
+| Speak a sentence (4 s of audio) | ~4 s |
+
+First-time costs, paid once:
+- The install is about **1.2 GB** of `node_modules` (llama.cpp and ONNX runtimes, including optional GPU binaries; see the [CPU-only recipe](#cpu-only-installation-recipe-linux-glibc-x64-preview) for a smaller install).
+- The chat model is a **491 MB** download; the other models are listed [below](#what-each-feature-downloads).
+
+Your hardware will give different numbers; the repository's `npm run bench` measures your own.
+
+## How it compares
+
+| | builtin-ai | Cloud AI API | Local model server (Ollama and similar) |
+| --- | --- | --- | --- |
+| Setup | `npm install` | API key and billing | Install and run a separate service |
+| Data leaves your machine | No | Yes | No |
+| Works offline | Yes | No | Yes |
+| Cost per request | None | Per token | None |
+| Model size and quality | Small, CPU-friendly | Largest | Your choice, up to large models on a GPU |
+| Beyond chat (speech, search, QA, captions) | Built in, one API | Separate endpoints | Chat, embeddings and some vision models |
+
+If you need the biggest models or GPU throughput, a model server or a cloud API is the better tool. builtin-ai is for when you want AI features to ship inside your app like any other library.
 
 ## Quick start
 
-Requires Node.js 22.18+ on a supported CPU platform. Plan for about **1.2 GB** of `node_modules` and, separately, the model downloads below.
+Requires Node.js 22.18+. The test suite runs on Linux, macOS and Windows in CI; real-model testing so far has been on Linux x64, so please report problems on other platforms.
 
 ```sh
-ONNXRUNTIME_NODE_INSTALL=skip npm install builtin-ai
-npx builtin-ai pull                                                  # ~0.5 GB chat model, resumable
+npm install builtin-ai
+npx builtin-ai pull                                    # ~0.5 GB chat model, resumable
 npx builtin-ai generate "Explain gravity in one sentence."
-npx builtin-ai chat                                                # interactive conversation
+npx builtin-ai chat                                    # interactive conversation
 ```
+
+Tip: prefix the install with `ONNXRUNTIME_NODE_INSTALL=skip` to skip the optional CUDA download that onnxruntime would otherwise try to fetch.
 
 ```ts
 import { BuiltinAI } from 'builtin-ai'
 
 const ai = new BuiltinAI()
 try {
-  console.log(await ai.generate('Explain gravity in one sentence.'))
+  for await (const token of ai.stream('Explain gravity in one sentence.')) process.stdout.write(token)
 } finally {
   await ai.close()
 }
 ```
 
-The first call to each feature downloads its model (progress is shown in interactive terminals; pass `quiet: true` to hide it). Downloads resume if interrupted; nothing is sent anywhere else. To build from source instead: `ONNXRUNTIME_NODE_INSTALL=skip npm ci && npm run build && npm link`.
+The first call to each feature downloads its model. Progress shows in interactive terminals; pass `quiet: true` to hide it. Downloads resume if interrupted and are verified against pinned SHA-256 hashes. Nothing is sent anywhere else.
+
+To build from source: `ONNXRUNTIME_NODE_INSTALL=skip npm ci && npm run build && npm link`.
 
 ## What each feature downloads
 
