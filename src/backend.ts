@@ -31,6 +31,10 @@ export interface Backend {
   close(): Promise<void>
 }
 export const defaultMaxTokens=256
+/** setChatHistory replaces the session's system prompt; keep options.system unless the history carries its own. */
+export function sessionHistory(history:ChatHistoryItem[],system?:string):ChatHistoryItem[]{
+  return system===undefined||history.some(item=>item.type==='system')?history:[{type:'system',text:system},...history]
+}
 // Chat templates add role markers around every message plus a default system prompt; reserve room for both.
 const templateTokensPerMessage=10,templateTokensBase=48
 /** Lazy native runtime with a single loaded model and a reused context, serialized by the SDK. */
@@ -73,7 +77,7 @@ export class LlamaBackend implements Backend {
       await sequence.clearHistory()
       const session = new LlamaChatSession({contextSequence: sequence, systemPrompt: options.system, autoDisposeSequence: false})
       try {
-        if(options.history) session.setChatHistory(options.history)
+        if(options.history) session.setChatHistory(sessionHistory(options.history,options.system))
         // Count exactly what the chat template will feed the model; node-llama-cpp would otherwise drop the oldest input silently.
         let promptTokens:number
         try{
