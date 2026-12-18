@@ -10,6 +10,7 @@ import {BuiltinAI,ModelStore,VerifiedStore,models,InvalidInputError,ModelNotCach
 import {serve} from '../dist/server.js'
 import {downloadResumable,partialPath} from '../dist/download.js'
 import {cacheDirectory} from '../dist/models.js'
+import {sessionHistory} from '../dist/backend.js'
 
 async function folder(t){const dir=await mkdtemp(join(tmpdir(),'builtin-ai-fix-'));t.after(()=>rm(dir,{recursive:true,force:true}));return dir}
 async function engine(t,generate=async()=>'ok',options={}){
@@ -330,4 +331,12 @@ test('deterministic defaults, translation instruction in the user turn, typed cl
  await assert.rejects(ai.generate('hi',{maxTokens:'5'}),{name:'InvalidInputError'})
  await ai.close()
  await assert.rejects(ai.generate('hi'),{code:'BUILTIN_AI_CLOSED'})
+})
+
+test('generate and extract keep options.system when a history is passed too',()=>{
+ const history=[{type:'user',text:'earlier'},{type:'model',response:['reply']}]
+ assert.deepEqual(sessionHistory(history,'be brief'),[{type:'system',text:'be brief'},...history])
+ const own=[{type:'system',text:'from history'},...history]
+ assert.equal(sessionHistory(own,'be brief'),own)
+ assert.equal(sessionHistory(history,undefined),history)
 })
