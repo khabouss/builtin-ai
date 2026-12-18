@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1.5
 
 ### Fixed
 - `generate()` and `extract()` silently dropped the `system` prompt whenever a `history` was passed with it: the history replaced the session's system prompt, while the context-size check still counted it. The system prompt is now kept, unless the history carries its own system message (which still takes precedence). `chat()` was not affected.
